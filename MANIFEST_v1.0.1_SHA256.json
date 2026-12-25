@@ -1,0 +1,468 @@
+{
+  "release": "v1.0.1",
+  "title": "Rift's Promise - Main Pawn Romance & Narrative Expansion",
+  "author": "Castlevania666",
+  "generated_utc": "2026-12-25T19:31:06Z",
+  "file_count": 91,
+  "zip_file": "DD2_Rifts_Promise_v1.0.1_Fluffy.zip",
+  "zip_sha256": "d1c218cf8b75ea557bf0f1ee5a8a79d725c3c3c5e67b3361596d851942d87ffd",
+  "zip_bytes": 796475,
+  "composite_sha256": "82f9b84e2f11ca17bce418d7af4608bccc153c6e35e1195a9d5ca3463f194835",
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 12050,
+      "sha256": "59a17e886804a618470fc5308b363d3636d879c0996b25b101bf05a4a80d8dea"
+    },
+    {
+      "path": "modinfo.ini",
+      "bytes": 299,
+      "sha256": "8ea1126e2b34fc23cd63527e3881a4d6b4faf9d6b539c329c876cca086d91a4c"
+    },
+    {
+      "path": "natives/stm/gui/ui01/common/item/johanneromance/ring_mothers_promise_v2.tex.760230703",
+      "bytes": 99896,
+      "sha256": "061743e0bd33146f05f8f26c3a10343fde1245078e31eae5c91628521c1f9eda"
+    },
+    {
+      "path": "reframework/autorun/00_JohanneRomance_LoadCapture.lua",
+      "bytes": 16589,
+      "sha256": "4ff9a67ebe950a6cde9510050cb6800281ce13ea38c239160b8162de256842da"
+    },
+    {
+      "path": "reframework/autorun/JohanneRomance/affinity.lua",
+      "bytes": 228445,
+      "sha256": "290cb2ec5600d52cf0389191bebe423f54d23dd96a6b68331e1f491b263e5a4a"
+    },
+    {
+      "path": "reframework/autorun/JohanneRomance/affinity_audit.lua",
+      "bytes": 3841,
+      "sha256": "5173e517505187def83c66144f570917ad60739f19892724c94eaf71ec0c7629"
+    },
+    {
+      "path": "reframework/autorun/JohanneRomance/affinity_inactivity.lua",
+      "bytes": 6348,
+      "sha256": "40401cf377e067bb3111938c11fb534039a550d223b6872f3ec9e3fd3a2f30e1"
+    },
+    {
+      "path": "reframework/autorun/JohanneRomance/affinity_lock.lua",
+      "bytes": 17322,
+      "sha256": "064b75563d2d8cac69b9af01657ae489244b6142274551acd9c9d6d794b331df"
+    },
+    {
+      "path": "reframework/autorun/JohanneRomance/ambush_native.lua",
+      "bytes": 44450,
+      "sha256": "864badcb4f9f4dea821f947cef130815eec40f8e7d32aae499ca877e8be57de3"
+    },
+    {
+      "path": "reframework/autorun/JohanneRomance/bootstrap.lua",
+      "bytes": 7770,
+      "sha256": "e1edb9ccb907cd21e00bc44fc8dda849d7aa9f5b7775f4c17a7eb70eb79aa2ae"
+    },
+    {
+      "path": "reframework/autorun/JohanneRomance/bridal_carry.lua",
+      "bytes": 4747,
+      "sha256": "d23f2be9ace9e586873141b105085a9db0fd1d7d12b94b794cc92a54d0ca1738"
+    },
+    {
+      "path": "reframework/autorun/JohanneRomance/camp.lua",
+      "bytes": 1965,
+      "sha256": "8af6b29bc59c322d0350482af3877d636333df37597e155b71b1587a49aa63ad"
+    },
+    {
+      "path": "reframework/autorun/JohanneRomance/camp_approach.lua",
+      "bytes": 16483,
+      "sha256": "007af46ada107e89051327648b7215aa6d1b10276c01b51311a6c0d992bf1446"
+    },
+    {
+      "path": "reframework/autorun/JohanneRomance/camp_dispatch.lua",
+      "bytes": 4227,
+      "sha256": "5b83d6ca2b80da845dadb7c361616f8823d166fef240d109d86934ea3086d89f"
+    },
+    {
+      "path": "reframework/autorun/JohanneRomance/camp_romance.lua",
+      "bytes": 29556,
+      "sha256": "6dab4be32b51b2fcebc924dd510de6419e84476c46885310d87ea1967af792db"
+    },
+    {
+      "path": "reframework/autorun/JohanneRomance/chronicle_ui.lua",
+      "bytes": 21452,
+      "sha256": "895dc1d44f1bb99dceb70f3fc63371a51c91ed05c05ad9d49df92b60c0d1704e"
+    },
+    {
+      "path": "reframework/autorun/JohanneRomance/cleanup.lua",
+      "bytes": 16812,
+      "sha256": "21f6f424d77c318a545bedb7073de68fc7f786209bba3b1981774ef1d5c05cb5"
+    },
+    {
+      "path": "reframework/autorun/JohanneRomance/cleanup_native.lua",
+      "bytes": 10226,
+      "sha256": "4d86596a0fbd67f0c2307af1e1eb547f4ccaa9d828d45ccf275aff182f9d06f3"
+    },
+    {
+      "path": "reframework/autorun/JohanneRomance/content.lua",
+      "bytes": 38263,
+      "sha256": "d21aae3411ea29a98f4562707f3f71437e147223f3cd72947c6e10cd1120039a"
+    },
+    {
+      "path": "reframework/autorun/JohanneRomance/core.lua",
+      "bytes": 95979,
+      "sha256": "38e6f4dd83a0f9722a5df9ab2345729712d7c58ff3b48e75a3a3dcde258011fb"
+    },
+    {
+      "path": "reframework/autorun/JohanneRomance/decision_receipt.lua",
+      "bytes": 21413,
+      "sha256": "ba9352de8c09dd8894130f174f64eddedc1df8fda7e4c9cc80f9d73557bd96ae"
+    },
+    {
+      "path": "reframework/autorun/JohanneRomance/dependencies.lua",
+      "bytes": 1234,
+      "sha256": "f89e927162d18e53e5c6b5a493e7c8f0e2b328ab3bf57fc0542877f97156d337"
+    },
+    {
+      "path": "reframework/autorun/JohanneRomance/diagnostics.lua",
+      "bytes": 4870,
+      "sha256": "6abece76bf052df0132c4b32d1e462454904b5d2affebca0fcc6a9d11b91bc74"
+    },
+    {
+      "path": "reframework/autorun/JohanneRomance/dialogue_affinity.lua",
+      "bytes": 2449,
+      "sha256": "610e2a7f65e0ac6f50a76e25a8a104ac5902a352956555d70d2294ddd963dbc3"
+    },
+    {
+      "path": "reframework/autorun/JohanneRomance/dialogue_layout.lua",
+      "bytes": 6531,
+      "sha256": "be1c0aebfe0464a6f3543c1551b36f6f95b84ffd8ed69bcf2eee155fe79cd6ae"
+    },
+    {
+      "path": "reframework/autorun/JohanneRomance/dialogue_probe.lua",
+      "bytes": 4369,
+      "sha256": "696b0562023ed1ba5c5c7e46926d367d7445d5cf2e2ec598072e40505af36cc8"
+    },
+    {
+      "path": "reframework/autorun/JohanneRomance/dragon.lua",
+      "bytes": 1252,
+      "sha256": "8c9fc314622e779dc338b2998856c2b7fa6fc944eecd6b80ec5b36e0cba631ec"
+    },
+    {
+      "path": "reframework/autorun/JohanneRomance/dragon_native.lua",
+      "bytes": 5357,
+      "sha256": "6e16b6a2a316990683e8b1fa82047a487174d53f9788d5a3011d813cef461fef"
+    },
+    {
+      "path": "reframework/autorun/JohanneRomance/endgame.lua",
+      "bytes": 43878,
+      "sha256": "2079e96b1111a3a5e127986a8c1c756b7fe37d12240d900d86394cc5fe278492"
+    },
+    {
+      "path": "reframework/autorun/JohanneRomance/epic.lua",
+      "bytes": 6586,
+      "sha256": "4818be0c40d0a6df39121c705fef11e60df4aa31b350a6e59ec6cfa37eba4b07"
+    },
+    {
+      "path": "reframework/autorun/JohanneRomance/expansion.lua",
+      "bytes": 15343,
+      "sha256": "3c1e1501b1bd4ed706971f40e2f3f561c05762a45f1517656882316272810ac1"
+    },
+    {
+      "path": "reframework/autorun/JohanneRomance/expansion_state.lua",
+      "bytes": 8923,
+      "sha256": "263af81ab63f4dad56f8c687a1802492b563d226639231450cc197cfee8bb06c"
+    },
+    {
+      "path": "reframework/autorun/JohanneRomance/experience.lua",
+      "bytes": 3896,
+      "sha256": "965d1e668d79e67cd538e51af2deeade2f0eda0e7628e1206586bcdafa040265"
+    },
+    {
+      "path": "reframework/autorun/JohanneRomance/free_hug.lua",
+      "bytes": 25765,
+      "sha256": "d47c02783e8c2a40a979e98ad05e215dc6c4729f9529c87a4529340735fa99e8"
+    },
+    {
+      "path": "reframework/autorun/JohanneRomance/gifts.lua",
+      "bytes": 5914,
+      "sha256": "d12016ea4eb9ea75e2810be98ae41e4bbbab9bced9bebf47e63a329f402d92f0"
+    },
+    {
+      "path": "reframework/autorun/JohanneRomance/harve_approach.lua",
+      "bytes": 8452,
+      "sha256": "2fb6b5d67953e2e3b2db609fceca3dc593b2f9d1749781faa0be72740139d0ca"
+    },
+    {
+      "path": "reframework/autorun/JohanneRomance/hunt.lua",
+      "bytes": 7230,
+      "sha256": "397e9fa0cbd60b515f163813ec98c92ce370b10ecfea6d794e0f69569ad56a90"
+    },
+    {
+      "path": "reframework/autorun/JohanneRomance/interludes.lua",
+      "bytes": 16634,
+      "sha256": "dc3b50eb5e40ff87a995c596c7d65504061f9cf27e768e701e42a57cb1e8fd8f"
+    },
+    {
+      "path": "reframework/autorun/JohanneRomance/journal.lua",
+      "bytes": 56758,
+      "sha256": "b143508e0d664be709c741f37c4df17f19a0640f40dc5b915901f1778aea9354"
+    },
+    {
+      "path": "reframework/autorun/JohanneRomance/journal_engine.lua",
+      "bytes": 29401,
+      "sha256": "c06bbf0319ad80b27827c991db775bea26f66895685fff033a5d1d9eb03e6adb"
+    },
+    {
+      "path": "reframework/autorun/JohanneRomance/journal_repair.lua",
+      "bytes": 28098,
+      "sha256": "9c421d196c2a216f550133b93ec190692ce7be65a1b7a84639e5c6d0ba109ed4"
+    },
+    {
+      "path": "reframework/autorun/JohanneRomance/journal_watch.lua",
+      "bytes": 12422,
+      "sha256": "317183fd3e4fde10f97be431dc1c3f9fbf6b1ddb12440872b8d4bb421bee6db7"
+    },
+    {
+      "path": "reframework/autorun/JohanneRomance/journey.lua",
+      "bytes": 90495,
+      "sha256": "058e8792bbe120aef36a231c5f307721c14777412f3ca628532cf90392c1331d"
+    },
+    {
+      "path": "reframework/autorun/JohanneRomance/kiss_embrace.lua",
+      "bytes": 105042,
+      "sha256": "8838183d606cb9c2a2b1fc60155dd4a20b4dce589df57b648ce0b440b63e96be"
+    },
+    {
+      "path": "reframework/autorun/JohanneRomance/lip_servo.lua",
+      "bytes": 8474,
+      "sha256": "b3139cc18f0234848ef89b7338331d249bab5615304bdcde5f5a056eefee433b"
+    },
+    {
+      "path": "reframework/autorun/JohanneRomance/locale.lua",
+      "bytes": 39321,
+      "sha256": "046ed0803ed41efb73508282f77405f70a0f7f08359496a2fc79b60f7d1b3e50"
+    },
+    {
+      "path": "reframework/autorun/JohanneRomance/love_buff.lua",
+      "bytes": 14966,
+      "sha256": "129a122a0b65708df3c27f3f47f3c9a2bcce8642652710d4710f54d3743b9758"
+    },
+    {
+      "path": "reframework/autorun/JohanneRomance/love_buff_native.lua",
+      "bytes": 20501,
+      "sha256": "f4433f42fc31410b02a86de26b0388a36ceb95a00ea07e2c19ffcdb9ec0e1abf"
+    },
+    {
+      "path": "reframework/autorun/JohanneRomance/medusa_clock.lua",
+      "bytes": 6596,
+      "sha256": "51c5bc3728fedc99e48eeaa163a0f544f6be02e64d20e603c04f44858e4f78df"
+    },
+    {
+      "path": "reframework/autorun/JohanneRomance/medusa_content.lua",
+      "bytes": 53422,
+      "sha256": "9b239bf91907964e4a21b4cbd6290aca1a185b898244ba7765727c05ed71f6c6"
+    },
+    {
+      "path": "reframework/autorun/JohanneRomance/medusa_dialogue.lua",
+      "bytes": 11457,
+      "sha256": "5b7d5825c51b8f2178669852046bace3b9f9a6b523475b372908c39ec011d3b7"
+    },
+    {
+      "path": "reframework/autorun/JohanneRomance/medusa_encounter.lua",
+      "bytes": 27967,
+      "sha256": "604968135b6199033be93efd7a79f712a80e3689745d9993a47545642fa183e9"
+    },
+    {
+      "path": "reframework/autorun/JohanneRomance/medusa_encounter_native.lua",
+      "bytes": 213571,
+      "sha256": "9d8e7c002d7cdfe4b013d568578202b6d2b67c105d51b9d0574fd854613ac466"
+    },
+    {
+      "path": "reframework/autorun/JohanneRomance/medusa_encounter_probe.lua",
+      "bytes": 13554,
+      "sha256": "f210a1abb8514075fdb37edeafcae2b29284f2df9f955bfb12f2417098219d3a"
+    },
+    {
+      "path": "reframework/autorun/JohanneRomance/medusa_hud.lua",
+      "bytes": 11716,
+      "sha256": "45bb942c58dc09c94ad9930444e807e7d831dac052a035ac8c7fbe4b29b18546"
+    },
+    {
+      "path": "reframework/autorun/JohanneRomance/medusa_mission.lua",
+      "bytes": 75605,
+      "sha256": "a3a6a5cd0bb5cacfb17bebdbe7560d76646cf4eb34db3e90a743b306b50870b9"
+    },
+    {
+      "path": "reframework/autorun/JohanneRomance/medusa_native.lua",
+      "bytes": 188629,
+      "sha256": "13b7c3df073d9b179acaa0fe64287db708ab305c666542461131d238ce226ad3"
+    },
+    {
+      "path": "reframework/autorun/JohanneRomance/medusa_probe.lua",
+      "bytes": 14421,
+      "sha256": "6df40385c1ce6de04707b29f72d0d8072b5b5dbc896ccb8e91d28b512524bb79"
+    },
+    {
+      "path": "reframework/autorun/JohanneRomance/medusa_receipts.lua",
+      "bytes": 3258,
+      "sha256": "91b1c37cdc63b9832e2ab4840b8a7ea4a244176359028d7e579540a89679cf0d"
+    },
+    {
+      "path": "reframework/autorun/JohanneRomance/medusa_recovery.lua",
+      "bytes": 8872,
+      "sha256": "f29f547528b399a4d7308a613e9fc25da67f5f95282d2cf3aaf12bbda5b3812a"
+    },
+    {
+      "path": "reframework/autorun/JohanneRomance/medusa_stone.lua",
+      "bytes": 18707,
+      "sha256": "c7182be1f27e41113810c7c5d43da60af87ff0ed2a5646b8bfc94b4cdd365fd2"
+    },
+    {
+      "path": "reframework/autorun/JohanneRomance/medusa_stone_tint.lua",
+      "bytes": 6234,
+      "sha256": "ceb6c29b291921be39e05d0f1c53efaa0ab1f10b298a5adf08e8ccffae1884c6"
+    },
+    {
+      "path": "reframework/autorun/JohanneRomance/meeting.lua",
+      "bytes": 10235,
+      "sha256": "ad8d9b8379bfdc30d91dee9ba81d2810321e22524924bc670b80034412dd282a"
+    },
+    {
+      "path": "reframework/autorun/JohanneRomance/module_settings.lua",
+      "bytes": 1865,
+      "sha256": "77e7e3bb7d44e0373b27e0e8db6fbab73750c98bba0ad4bc016ef2fb2d1ed13d"
+    },
+    {
+      "path": "reframework/autorun/JohanneRomance/moral_content.lua",
+      "bytes": 187537,
+      "sha256": "ced059631d7b949f585c2500d95f1c5b44d57057358c82c30592470e3cd78476"
+    },
+    {
+      "path": "reframework/autorun/JohanneRomance/morals.lua",
+      "bytes": 50976,
+      "sha256": "c0777bfadc4c0d573d5e9e04855c486c18669b2f0bbe26cdb6185d2b83c9e21f"
+    },
+    {
+      "path": "reframework/autorun/JohanneRomance/mothers_ring.lua",
+      "bytes": 6915,
+      "sha256": "a357f7c646827af942d5d87b161706f5414f5776e147018c0ab06a4ed36c4f7c"
+    },
+    {
+      "path": "reframework/autorun/JohanneRomance/narrative_draw.lua",
+      "bytes": 2612,
+      "sha256": "c5ca98d57a02b2961dea2db8bd058969b1b4a4edfa2f5edce69f11ab0d7f0caf"
+    },
+    {
+      "path": "reframework/autorun/JohanneRomance/native.lua",
+      "bytes": 201872,
+      "sha256": "2efd67d1019168553b67ec84d2eadbd0466979b4fc0b028ea98976769e8d084c"
+    },
+    {
+      "path": "reframework/autorun/JohanneRomance/ng_plus.lua",
+      "bytes": 20093,
+      "sha256": "6aada1444c59d352d9e56642761b9a3a2c43f1c5fe9c762c210ea515f5d174b4"
+    },
+    {
+      "path": "reframework/autorun/JohanneRomance/pawn_gift.lua",
+      "bytes": 26894,
+      "sha256": "049b94b8631a5f5ff8f8fb43ed2d79e86744d331d4af18874af03f7e70a479ed"
+    },
+    {
+      "path": "reframework/autorun/JohanneRomance/personal.lua",
+      "bytes": 54736,
+      "sha256": "5609206efddb5e39723316953cab26fe1d5cb03e0deeef7b593656209c3ff103"
+    },
+    {
+      "path": "reframework/autorun/JohanneRomance/personal_content.lua",
+      "bytes": 75196,
+      "sha256": "6aebeba7d1eb6374f380026c0d57fd248920f6e00e086d1bd57bd139f24fcb95"
+    },
+    {
+      "path": "reframework/autorun/JohanneRomance/personal_places.lua",
+      "bytes": 10305,
+      "sha256": "7c07f44a2de6161944aeffefbbf938601e388396d27d8967139fc399e3488cad"
+    },
+    {
+      "path": "reframework/autorun/JohanneRomance/post_dialogue.lua",
+      "bytes": 24780,
+      "sha256": "66bf196a8b8e64b3a2612eaaaadbe6b857866d4ede218794b96b82b41032a98a"
+    },
+    {
+      "path": "reframework/autorun/JohanneRomance/progress.lua",
+      "bytes": 14740,
+      "sha256": "9f9b7acc2c4a9961d3dd6d82250824d8759ba9534beddbbd20998663594384b1"
+    },
+    {
+      "path": "reframework/autorun/JohanneRomance/quest_scenes.lua",
+      "bytes": 3271,
+      "sha256": "2b33f86d7e83e50371cc935d0c7c2e243a74d673aa8b0faf8dc53aff5937f2c9"
+    },
+    {
+      "path": "reframework/autorun/JohanneRomance/radial_menu.lua",
+      "bytes": 64603,
+      "sha256": "c9a920a45e2f5419f045a763ae27cd6644d13d41fdf680ee60e87cbae63a1228"
+    },
+    {
+      "path": "reframework/autorun/JohanneRomance/recovery.lua",
+      "bytes": 1348,
+      "sha256": "45583d34669525cdfb03e1ff29b715ac1f3b5f54b1a6db366a4ac1e08cd07d74"
+    },
+    {
+      "path": "reframework/autorun/JohanneRomance/relationship.lua",
+      "bytes": 28678,
+      "sha256": "1277523eb4d344343a99bfa5cebc24f99cab76dec881a047faf32846b59ad90f"
+    },
+    {
+      "path": "reframework/autorun/JohanneRomance/ring_item.lua",
+      "bytes": 9378,
+      "sha256": "828828d7a6f4042818ce08483e852848f096d0c52d12adcf324d5ada199ba150"
+    },
+    {
+      "path": "reframework/autorun/JohanneRomance/ring_native.lua",
+      "bytes": 25432,
+      "sha256": "c2c6885660167582826b77cf389fa778a864e9bd725a7d5e4e21154c329770bf"
+    },
+    {
+      "path": "reframework/autorun/JohanneRomance/save_guard.lua",
+      "bytes": 15507,
+      "sha256": "c7646bc049d8a98cdecabd0c9e2548ad21a2aed9e05c17c81332aecffdc58e70"
+    },
+    {
+      "path": "reframework/autorun/JohanneRomance/save_sync.lua",
+      "bytes": 153764,
+      "sha256": "31f3f9a07898e5bf27f1d1c0b12c5a72514196556f5dd9ff1c261aabac5219b5"
+    },
+    {
+      "path": "reframework/autorun/JohanneRomance/scene_pause.lua",
+      "bytes": 1640,
+      "sha256": "219ef389dfc8b20af6ebec8d864d38396bf51471e6f8e8ac2d5b4778b45b2a64"
+    },
+    {
+      "path": "reframework/autorun/JohanneRomance/state_codec.lua",
+      "bytes": 10657,
+      "sha256": "c92353a62bb4f55929c3cd8f64a424405b5d8d186a09c673c19421c5ef706f2d"
+    },
+    {
+      "path": "reframework/autorun/JohanneRomance/story.lua",
+      "bytes": 81704,
+      "sha256": "204320ce2faf3104d20e7423f89bf27434ae6dc450bcac8227dd9c853d517e9f"
+    },
+    {
+      "path": "reframework/autorun/JohanneRomance/text.lua",
+      "bytes": 597,
+      "sha256": "d43c3c14c4aafe153b90a439a81d98596272eb686b49c1bd2996a84dbdd9e097"
+    },
+    {
+      "path": "reframework/autorun/JohanneRomance/warm_embrace.lua",
+      "bytes": 9261,
+      "sha256": "d27a5d775f1857fb9c4db09c604c2c4738c789bb672b801bc82414e68637bc2c"
+    },
+    {
+      "path": "reframework/autorun/Johanne_Affinity.lua",
+      "bytes": 247,
+      "sha256": "b5d838ee2047a226adf0ac39a2f6193fabfa4bcbb1d7939bf8c427cb48666800"
+    },
+    {
+      "path": "reframework/autorun/Johanne_Romance.lua",
+      "bytes": 175588,
+      "sha256": "8d13821b19fc234b2c34631543325be4f90dc5dd4ce9e8d25d5e528756674363"
+    }
+  ]
+}

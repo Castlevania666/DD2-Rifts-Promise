@@ -1,0 +1,41 @@
+All Rights Reserved
+
+Copyright (c) 2026 Castlevania666
+
+This repository and its accompanying release archives ("Rift's Promise - Main
+Pawn Romance & Narrative Expansion" for Dragon's Dogma 2) are published solely
+for personal, non-commercial download and in-game use by players.
+
+No permission is granted to any person or entity to copy, extract, fork, modify,
+translate, adapt, mirror, re-upload, redistribute, sublicense, or reuse any
+portion of this project — in whole or in part — without the author's explicit
+prior written permission.
+
+Protected original works include, without limitation:
+- The storyline, quest design, chapter progression, pacing, and branching
+  narrative paths (including Romance, Deep Friendship, and Medusa arcs).
+- All English and Italian dialogue scripts, moral reflections, camp/tavern/home
+  interactions, endgame/Unmoored World dialogue, and UI localization texts.
+- All bespoke Lua scripts, event triggers, gameplay rules, procedural
+  interaction choreography, standalone Pawn Chronicle engine, and HUD layouts.
+- All custom textures and visual assets bundled with this release.
+
+Human authorship & AI transparency:
+AI tools were used strictly as a technical development aid to help turn the
+author's creative ideas into a concrete, playable mod. The creative vision,
+storyline, characterization, branching choices, dialogue design, pacing, and
+gameplay rules are entirely the author's own creation.
+
+Third-party interfaces & trademarks:
+This mod interacts solely with REFramework and standard Dragon's Dogma 2 / RE
+Engine runtime interfaces verified independently through in-game inspection.
+Dragon's Dogma 2, RE Engine, and related trademarks remain the property of
+Capcom Co., Ltd. REFramework remains the property of its respective author(s).
+Standard engine class names, method names, and game identifiers belong to the
+game runtime and are not claimed by this license.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHOR BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY ARISING FROM THE
+USE OF THIS PROJECT.
