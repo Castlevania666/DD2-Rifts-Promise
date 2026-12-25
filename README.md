@@ -73,26 +73,26 @@ The Arisen's personality is also shaped by your choices. Love, friendship, compa
 
 ---
 
-### Narrative Quality & Creative Direction (Internal Editorial Assessment)
+### Narrative Quality & Creative Direction
 
-During development, the project underwent an initial **GPT-6.3 Astra High Narrative Director Pass** (resulting in **19 targeted editorial revisions**), followed by the consolidated **RC-01 final acceptance review**:
+Before the `v1.0.0` release freeze, a dedicated AI-assisted editorial review evaluated the project across eleven narrative and integration areas *(internal qualitative development assessments, not external review scores)*:
 
-| Narrative & Creative Dimension | Initial Astra Pass | Final Post-Editorial (RC-01) |
-|---|---:|---:|
-| Main Pawn identity & characterization | 9/10 | **9.5/10** |
-| Romantic progression | 9/10 | **9.5/10** |
-| Emotional depth | 9/10 | **9.5/10** |
-| Medusa's characterization | 9/10 | **9/10** |
-| Player freedom of interpretation | 8/10 | **9/10** |
-| Path A narrative consistency (Romance) | 8.5/10 | **9/10** |
-| Path B identity & Pawn autonomy (Friendship) | 8/10 | **9/10** |
-| Moral conversations (41 topics) | 8/10 | **9/10** |
-| Repeatable dialogue & daily interactions | 8.5/10 | **9/10** |
-| Italian & English localization | 8.5/10 | **9.5/10** |
-| Endgame / Unmoored World continuity | 8/10 | **9.5/10** |
-| **Overall qualitative editorial assessment** | **8.6/10** | **9.2/10** |
+| Area | Score | Summary |
+|---|---:|---|
+| **Main Pawn Identity & Characterization** | **9.5 / 10** | Distinct personal history, memories of the Rift, and autonomous initiative consistent with DD2 lore across both Romance and Friendship. |
+| **Romantic Progression** | **9.5 / 10** | Multi-chapter questline, interludes, thresholds, personal confidences, and procedural intimate scenes woven cleanly into natural gameplay pacing. |
+| **Emotional Depth** | **9.5 / 10** | The theme of freely chosen love beyond the Rift's bond fulfilled across keepsakes, trials, breakup branches, and post-cataclysm reflection. |
+| **Antagonist Characterization (Medusa)** | **9.0 / 10** | Lucid, cruel, and deeply aware of Pawn nature, with distinct confrontational nuances across each narrative route. |
+| **Player Freedom of Interpretation** | **9.0 / 10** | Caution, hesitation, skepticism, restraint, explicit refusal, breakup, and earned reconciliation always honor the player's actual intent. |
+| **Primary Route Coherence (Route A)** | **9.0 / 10** | Rest triggers, ambush encounter, rescue sequence, and Harve resolution tightly aligned in both storytelling and gameplay flow. |
+| **Alternate Route Autonomy (Route B)** | **9.0 / 10** | Self-contained path when your Pawn acts independently, coherent even without prior romance chapters, with a dedicated non-romantic epilogue. |
+| **Moral Confrontations** | **9.0 / 10** | 41 Main Quest reflections (2,208 EN/IT sequences) preserving choice memory, post-completion variants, and Endgame availability. |
+| **Daily & Repeatable Interactions** | **9.0 / 10** | Contextual radial wheel, spontaneous Pawn-initiated moments, hugs, kisses, gifts, and the *Power of Love* blessing balanced with natural cooldowns. |
+| **English & Italian Localization** | **9.5 / 10** | Full bilingual parity across 2,760 verified pages, dynamic Pawn names, and all Arisen/Pawn gender combinations. |
+| **Endgame & Save Persistence** | **9.5 / 10** | Multi-tier continuity across the Dark World and Unmoored World with cold-boot SaveSync alignment and New Game Plus support. |
 
-*Note: These are internal qualitative AI-assisted editorial development assessments conducted during production, not published external review scores.*
+> **Overall Internal Editorial Assessment:** **9.2 / 10**  
+> *Internal qualitative development assessment — not an external review score.*
 
 > *In many commercial RPGs, companion relationships are optional systems that exist alongside the main adventure. Here, the relationship itself becomes an adventure.*
 
@@ -191,7 +191,7 @@ Press `Insert` → `Script Generated UI` → `Romance Affinity v1.0.1` → selec
 - **Affinità dinamica della Pedina Principale:** salvataggi in combattimento, liberazione da prese, cure, cameratismo al campo, assist su mostri atterrati e protezioni anti-decadimento.
 - **Espansione narrativa Romance & Devozione:** questline multi-capitolo tra *Villaggio senza nome*, *Selva Sacra*, *Harve* e *Nera'Battahl Windrift*, passato e identità della Pedina, climax con Medusa (sparizione, imboscata, soccorso e conseguenze permanenti) a due percorsi distinti, scelta tra **Romance** o **Amicizia profonda**, **41 riflessioni morali** (`2.208` combinazioni IT/EN), **`2.760` pagine** revisionate, dialoghi spontanei in campo/taverna/casa, ruota contestuale con regali, abbracci caldi e baci procedurali, buff *Potere dell'Amore*, continuità nel *Dark World / Unmoored World* e **New Game Plus (NG+)**.
 - **Cronaca della Pedina standalone (`v1.0.1`):** motore 100% clean-room integrato (`88` script Lua, `91` file verificati), **zero hook su `QuestLogManager`**, banner HUD centrati via `draw` (`6.5s`, in coda durante i dialoghi), lettore **`F7`** navigabile con **`↑ / ↓`** (o **`← / →`**) senza mouse, bottoni **`< Precedente` / `Successivo >`** aprendo `Insert`, e voce **`Diario Missioni`** sulla ruota radiale appena la prima quest è attiva.
-- **Valutazione editoriale interna (assistita da IA):** passata da **8,6/10** complessivo (pass iniziale *GPT-6.3 Astra High*) a **9,2/10** complessivo post-revisione RC-01 (**9,5/10** su identità Pedina, progressione romantica, profondità emotiva, localizzazione IT/EN e continuità Endgame; **9/10** su Medusa, libertà Arisen, percorsi A/B, confronti morali e dialoghi ripetibili). *Valutazioni qualitative interne di sviluppo, non recensioni esterne.*
+- **Valutazione editoriale interna (assistita da IA):** **9,2 / 10** complessivo (**9,5 / 10** su identità della Pedina, progressione romantica, profondità emotiva, localizzazione EN/IT e continuità Endgame/persistenza; **9,0 / 10** su antagonista Medusa, libertà interpretativa dell'Arisen, coerenza percorso A, autonomia percorso B, confronti morali e interazioni giornaliere/ripetibili). *Valutazione qualitativa interna di sviluppo, non una recensione esterna.*
 
 ### Download e Installazione
 Scarica **`DD2_Rifts_Promise_v1.0.1_Fluffy.zip`** dalla sezione **Releases → `v1.0.1`** (file hash: `MANIFEST_v1.0.1_SHA256.json`).
