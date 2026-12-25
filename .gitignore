@@ -28,3 +28,7 @@ reframework_crash.dmp
 
 # Local release archives (attach built zips to GitHub Releases instead)
 *.zip
+
+# Local reference / audit folders (never commit or package)
+antiscam folder (user Sonnika)/
+*antiscam*
