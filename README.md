@@ -1,5 +1,9 @@
 # Rift's Promise — Dragon's Dogma 2 Main Pawn Romance & Narrative Expansion (REFramework Mod)
 
+<p align="center">
+  <img src="media/cover.png" alt="Rift's Promise — Dragon's Dogma 2 Main Pawn Romance & Narrative Expansion" width="100%" />
+</p>
+
 **Rift's Promise — Main Pawn Romance & Narrative Expansion (v1.0.1)** is a standalone **Dragon's Dogma 2** **REFramework** mod (English & Italiano) with **zero external mod frameworks required** — featuring Dynamic Main Pawn Affinity, a multi-chapter branching Romance & Deep Friendship storyline, 41 moral reflections, a contextual Radial Wheel, a clean-room Standalone Pawn Chronicle (`F7`), and full New Game Plus (NG+) continuity.
 
 > *Your Main Pawn has crossed worlds to stand beside you — now that bond finally has weight, memory, and consequence.*
@@ -8,10 +12,91 @@
 
 ---
 
+## Screenshots
+
+| Contextual Radial Wheel | Standalone Pawn Chronicle (`F7`) |
+| :---: | :---: |
+| <img src="media/radial_wheel.png" alt="Contextual Radial Wheel showing Affinity, Talk, Gifts and Quest Journal" width="100%" /> | <img src="media/pawn_chronicle.jpg" alt="Standalone Pawn Chronicle reader opened with F7" width="100%" /> |
+| *Affinity, Talk, Gifts & Quest Journal (zero overrides when single option)* | *Keyboard-first chapter reader (`F7`, `↑/↓`) — EN & IT* |
+
+| Spontaneous Warm Embrace | Procedural Romantic Kiss |
+| :---: | :---: |
+| <img src="media/warm_embrace.png" alt="Spontaneous Warm Embrace with Main Pawn" width="100%" /> | <img src="media/romantic_kiss.png" alt="Procedural Romantic Kiss with Main Pawn" width="100%" /> |
+| *Affectionate camp, tavern & home interactions* | *Procedural kiss animation (Romance ending / Dark World)* |
+
+---
+
 ## English
 
-### Overview
-**Rift's Promise — Main Pawn Romance & Narrative Expansion** transforms the relationship between your Arisen and your Main Pawn into both a reactive gameplay system and a full, grounded narrative expansion — seamlessly integrated into *Dragon's Dogma 2* with **zero external mod frameworks required** (REFramework only).
+### From an Affinity Mod to a Studio-Scale Narrative Expansion
+
+What originally began as a dynamic affinity overhaul has grown into an extensive, interconnected narrative expansion for *Dragon's Dogma 2*.
+
+Your bond with your Main Pawn is no longer just a hidden number or a passive mechanic. It becomes a branching story shaped by your actions, your promises, your failures, and the experiences you share:
+
+- **An authored multi-chapter questline** spanning *Nameless Village*, *Sacred Arbor*, *Harve*, and *Nera'Battahl Windrift*.
+- **A deeply developed personal history for your Main Pawn**, exploring childhood, family, loss, memories, identity, freedom, and the nature of the Rift itself.
+- **Intimate conversations, personal confessions, shared experiences, promises, gifts**, and meaningful romantic progression.
+- **Two distinct branching narrative paths** shaped by the player's decisions, each with its own motivations, dialogue, events, and emotional resolution.
+- **An extensive storyline involving Medusa**, featuring an unexpected disappearance, a unique ambush encounter, a rescue mission, and consequences that can permanently reshape your relationship.
+- **Trials of shared survival against legendary beasts**, where the Arisen and their Pawn fight as equals, protecting one another.
+- **41 moral conversation topics** connected to the events and decisions of the main game across Vermund and Battahl.
+- **Romance, meaningful friendships, voluntary separation, reconciliation, and irreversible consequences** when certain promises or responsibilities are abandoned.
+- **Context-sensitive interactions**, spontaneous camp/tavern/home declarations, gifts, warm embraces, procedural kisses, and the **Power of Love** system.
+- **Dedicated narrative continuity extending into the Dark World / Unmoored World**, with dialogue reflecting what you and your Pawn have actually experienced together.
+- **Persistent narrative decisions**, save/load synchronization, historical save compatibility, and **New Game Plus (NG+)** integration.
+
+### A Companion With a Will of Their Own
+
+Perhaps the most important evolution of this project is that your Main Pawn now has a story that can exist independently of romance.
+
+Your Pawn has memories, fears, hopes, unresolved questions, and personal reasons to continue their journey. You may choose to stand beside them, grow closer, make promises, and eventually build a romantic relationship — or you may neglect their hopes, withdraw from a promise, or decide that friendship is all you can offer.
+
+The story does not simply end because you choose not to pursue romance. Your Pawn can make decisions of their own, pursue answers independently, and confront the consequences of those decisions.
+
+The Arisen's personality is also shaped by your choices. Love, friendship, compassion, anger, hesitation, scepticism, remorse, and emotional distance all influence the story you experience. **Friendship is not treated as an inferior ending, and love is not an automatic reward for completing a quest.** The characters remember what actually happened between them.
+
+> *The central theme of this expansion is the difference between being destined to serve someone and freely choosing to love them.*
+
+---
+
+### The Scale Behind the Project (`v1.0.1`)
+
+- **`88` standalone production Lua scripts** (`91` verified release files including the custom ring icon texture, `modinfo.ini`, and `README.md`).
+- **`272+` targeted and regression test checks** passing on both **Lua 5.3** and **Lua 5.4** runtimes.
+- **`2,208` rendered moral dialogue combinations** examined across **41 topics** (IT/EN).
+- **`2,760` verified dialogue pages** aligned across **19 editorial revisions**.
+- **`240` rendered variations of the Medusa confrontation** examined for narrative and contextual consistency.
+- **`105` context-sensitive affectionate and relationship dialogue entries** across recurring camp interactions, private locations, and established relationships.
+- **Complete Italian and English localization**, including gender-sensitive dialogue and dynamic Main Pawn names.
+- **Zero external mod frameworks required** — only **REFramework**.
+
+---
+
+### Narrative Quality & Creative Direction (Internal Editorial Assessment)
+
+During development, the project underwent an initial **GPT-6.3 Astra High Narrative Director Pass** (resulting in **19 targeted editorial revisions**), followed by the consolidated **RC-01 final acceptance review**:
+
+| Narrative & Creative Dimension | Initial Astra Pass | Final Post-Editorial (RC-01) |
+|---|---:|---:|
+| Main Pawn identity & characterization | 9/10 | **9.5/10** |
+| Romantic progression | 9/10 | **9.5/10** |
+| Emotional depth | 9/10 | **9.5/10** |
+| Medusa's characterization | 9/10 | **9/10** |
+| Player freedom of interpretation | 8/10 | **9/10** |
+| Path A narrative consistency (Romance) | 8.5/10 | **9/10** |
+| Path B identity & Pawn autonomy (Friendship) | 8/10 | **9/10** |
+| Moral conversations (41 topics) | 8/10 | **9/10** |
+| Repeatable dialogue & daily interactions | 8.5/10 | **9/10** |
+| Italian & English localization | 8.5/10 | **9.5/10** |
+| Endgame / Unmoored World continuity | 8/10 | **9.5/10** |
+| **Overall qualitative editorial assessment** | **8.6/10** | **9.2/10** |
+
+*Note: These are internal qualitative AI-assisted editorial development assessments conducted during production, not published external review scores.*
+
+> *In many commercial RPGs, companion relationships are optional systems that exist alongside the main adventure. Here, the relationship itself becomes an adventure.*
+
+---
 
 ### Two Integrated Modules (Independently Toggleable)
 
@@ -23,20 +108,15 @@ Every journey leaves a mark. Your Main Pawn's affinity evolves naturally through
 - **Smart safeguards:** reversible native writer, strict actor/save identity validation, and protection against accidental affinity loss during transitions.
 
 #### 2. Authored Romance & Devotion Narrative Expansion
-A complete, character-driven arc written specifically for the Arisen and their Main Pawn:
-- **Multi-chapter authored questline** spanning *Nameless Village*, *Sacred Arbor*, *Harve*, and *Nera'Battahl Windrift*.
-- **Two-path Medusa climax:** distinct narrative branches depending on how your journey unfolds, leading to a meaningful resolution.
-- **True choice — Romance or Deep Friendship:** choose a devoted romantic bond or an unbreakable friendship; the world, interactions, and ending dialogue respect your decision.
-- **41 moral conversation topics:** reactive reflections tied to key vanilla quests across Vermund and Battahl.
-- **Living camp, tavern & home interactions:** spontaneous Pawn-initiated declarations, quiet evening moments, and contextual **Radial Wheel** actions featuring gifts, warm embraces, and procedural kisses.
-- **Power of Love buff:** earned through heartfelt moments and reflected directly in combat survivability.
-- **Endgame continuity (Dark World & Unmoored World):** contextual dialogue variants tailored to where you are, the time of day, and the state of your bond.
-- **New Game Plus (NG+) continuity:** cleanly preserves and transitions campaign state into your next cycle.
+Both modules can be toggled independently at any time inside the REFramework menu (`Insert` → `Script Generated UI` → `Romance Affinity v1.0.1`).
+
+---
 
 ### Standalone Pawn Chronicle Engine (`v1.0.1`)
+
 Built completely from scratch as a **100% clean-room, self-contained chronicle**:
 - **Zero external quest frameworks** and **zero hooks on `app.QuestLogManager`**.
-- **Crisp centered HUD update banners** rendered via REFramework's `draw` surface (cleanly positioned below the *Power of Love* bar, queued safely while dialogues are open and shown immediately once the dialogue ends).
+- **Crisp centered HUD update banners** rendered via REFramework's `draw` surface (cleanly positioned below the *Power of Love* bar, `6.5s` display, queued safely while dialogues are open and shown immediately once the dialogue ends).
 - **`F7` Pawn Chronicle Reader (keyboard-first):**
   - Press **`F7`** to open or close the chronicle anytime in gameplay (also closes cleanly if the `Insert` overlay is open).
   - Use **`↑ / ↓`** (or **`← / →`**) to browse all active, completed, and interrupted chapters with wrap-around — no mouse required.
@@ -44,6 +124,8 @@ Built completely from scratch as a **100% clean-room, self-contained chronicle**
   - Under REFramework's `Insert` overlay, mouse **`< Previous`**, **`Next >`**, and **`Close`** buttons are also available.
 - **Contextual Radial Wheel integration:** as soon as the first quest starts, **`Quest Journal`** (`Diario Missioni`) appears on the Radial Wheel whenever the wheel opens.
 - **Full save compatibility:** `10/10` quest state parity with existing `v1.0.0` saves and automatic Cold-Boot SaveSync alignment.
+
+---
 
 ### Requirements
 - **REFramework** for *Dragon's Dogma 2* — **that's it.**
@@ -103,12 +185,13 @@ Press `Insert` → `Script Generated UI` → `Romance Affinity v1.0.1` → selec
 
 ## Italiano
 
-### Panoramica
-**Rift's Promise — Main Pawn Romance & Narrative Expansion (v1.0.1)** trasforma il legame tra Arisen e Pedina Principale in un'esperienza reattiva, persistente e profondamente narrativa, con **zero dipendenze esterne** (richiede **solo REFramework**).
+### Panoramica e scala del progetto
+**Rift's Promise — Main Pawn Romance & Narrative Expansion (v1.0.1)** trasforma il legame tra Arisen e Pedina Principale in un'espansione narrativa completa e reattiva per *Dragon's Dogma 2*, con **zero dipendenze esterne** (richiede **solo REFramework**).
 
 - **Affinità dinamica della Pedina Principale:** salvataggi in combattimento, liberazione da prese, cure, cameratismo al campo, assist su mostri atterrati e protezioni anti-decadimento.
-- **Espansione narrativa Romance & Devozione:** questline multi-capitolo tra *Villaggio senza nome*, *Selva Sacra*, *Harve* e *Nera'Battahl Windrift*, climax con Medusa a due percorsi distinti, scelta tra **Romance** o **Amicizia profonda**, **41 riflessioni morali**, dialoghi spontanei in campo/taverna/casa, ruota contestuale con regali, abbracci caldi e baci procedurali, buff *Potere dell'Amore*, continuità nel *Dark World / Unmoored World* e **New Game Plus (NG+)**.
-- **Cronaca della Pedina standalone (`v1.0.1`):** motore 100% clean-room integrato, **zero hook su `QuestLogManager`**, banner HUD centrati via `draw` (in coda durante i dialoghi), lettore **`F7`** navigabile con **`↑ / ↓`** (o **`← / →`**) senza mouse, bottoni **`< Precedente` / `Successivo >`** aprendo `Insert`, e voce **`Diario Missioni`** sulla ruota radiale appena la prima quest è attiva.
+- **Espansione narrativa Romance & Devozione:** questline multi-capitolo tra *Villaggio senza nome*, *Selva Sacra*, *Harve* e *Nera'Battahl Windrift*, passato e identità della Pedina, climax con Medusa (sparizione, imboscata, soccorso e conseguenze permanenti) a due percorsi distinti, scelta tra **Romance** o **Amicizia profonda**, **41 riflessioni morali** (`2.208` combinazioni IT/EN), **`2.760` pagine** revisionate, dialoghi spontanei in campo/taverna/casa, ruota contestuale con regali, abbracci caldi e baci procedurali, buff *Potere dell'Amore*, continuità nel *Dark World / Unmoored World* e **New Game Plus (NG+)**.
+- **Cronaca della Pedina standalone (`v1.0.1`):** motore 100% clean-room integrato (`88` script Lua, `91` file verificati), **zero hook su `QuestLogManager`**, banner HUD centrati via `draw` (`6.5s`, in coda durante i dialoghi), lettore **`F7`** navigabile con **`↑ / ↓`** (o **`← / →`**) senza mouse, bottoni **`< Precedente` / `Successivo >`** aprendo `Insert`, e voce **`Diario Missioni`** sulla ruota radiale appena la prima quest è attiva.
+- **Valutazione editoriale interna (assistita da IA):** passata da **8,6/10** complessivo (pass iniziale *GPT-6.3 Astra High*) a **9,2/10** complessivo post-revisione RC-01 (**9,5/10** su identità Pedina, progressione romantica, profondità emotiva, localizzazione IT/EN e continuità Endgame; **9/10** su Medusa, libertà Arisen, percorsi A/B, confronti morali e dialoghi ripetibili). *Valutazioni qualitative interne di sviluppo, non recensioni esterne.*
 
 ### Download e Installazione
 Scarica **`DD2_Rifts_Promise_v1.0.1_Fluffy.zip`** dalla sezione **Releases → `v1.0.1`** (file hash: `MANIFEST_v1.0.1_SHA256.json`).
