@@ -161,6 +161,9 @@ Extract the `reframework/` and `natives/` folders from `DD2_Rifts_Promise_v1.0.4
 
 ## FAQ
 
+**Is this the same project formerly titled "Beyond the Rift" or "Romance Affinity"?**  
+Yes. Prior to `v1.0.1`, this expansion was briefly shared under the earlier title *Beyond the Rift — Main Pawn Romance Narrative Expansion* (and internally *Romance Affinity — Main Pawn*). From `v1.0.1` onward, it was rebuilt as a 100% standalone clean-room release titled **Rift's Promise**, officially hosted and maintained here on GitHub.
+
 **Can I install or update to `v1.0.4` mid-playthrough on an existing save?**  
 Yes. It supports existing saves (including `v1.0.0` playthroughs with `10/10` exact quest-state parity) as well as full New Game Plus (NG+) continuity. For the most natural pacing, starting earlier in a playthrough is recommended.
 
@@ -225,6 +228,7 @@ Press `Insert` → **Script Generated UI** → **Romance Affinity v1.0.4** → s
 - **Funzionalità principali:** Affinità dinamica (combattimento, prese, mostri grandi, decadimento graduale, toggle separato), questline in **4 Capitoli** (*Villaggio senza nome*, *Selva Sacra*, *Harve*, *Medusa* con **Percorso A** e **Percorso B**), **5 livelli emotivi** e **41 riflessioni morali** (`2.208` combinazioni IT/EN, `2.760` pagine verificate), ruota contestuale + iniziativa spontanea della Pedina (Normale, Norgan, Unmoored World), animazioni procedurali **FK/IK** con lip-servo, *Bridal Carry* & *Free Hug*, anello *Mother's Promise* e buff *Potere dell'Amore* (riduzione *Loss Gauge*), continuità Endgame e **New Game Plus**.
 - **Cronaca della Pedina standalone (`v1.0.4`):** **`88` script Lua modulari** (`91` file verificati), **zero hook su `app.QuestLogManager`**, banner HUD centrati via `draw` (`6.5s`, in coda durante i dialoghi), lettore **`F7`** navigabile con **`↑ / ↓`** (o **`← / →`**) senza mouse, bottoni **`< Precedente` / `Successivo >`** aprendo `Insert`, voce **`Diario Missioni`** sulla ruota radiale appena la prima quest è attiva e badge discreto **`[A TEMPO HHh MMm]`** con countdown cromatico sulle promesse a tempo.
 - **Valutazione editoriale interna (assistita da IA):** **`9,2 / 10`** complessivo (**`9,5 / 10`** su identità della Pedina, progressione romantica, profondità emotiva, localizzazione EN/IT e continuità Endgame/persistenza; **`9,0 / 10`** su Medusa, libertà interpretativa dell'Arisen, percorso A, percorso B, confronti morali e interazioni giornaliere/ripetibili). *Valutazione qualitativa interna di sviluppo, non una recensione esterna.*
+- **FAQ — È lo stesso progetto chiamato in precedenza *"Beyond the Rift"* o *"Romance Affinity"*?** Sì: prima della `v1.0.1` questa espansione era stata condivisa con il titolo precedente *Beyond the Rift — Main Pawn Romance Narrative Expansion* (e internamente *Romance Affinity — Main Pawn*). Dalla `v1.0.1` in poi è stata ricostruita al 100% come release standalone indipendente con il nome **Rift's Promise** (*Promessa della Faglia*), ospitata e aggiornata ufficialmente qui su GitHub.
 
 **Segnalazione bug (obbligatorio):** se riscontri un problema, **non chiudere il gioco e non ricaricare**: apri `Insert` → **Script Generated UI** → **Romance Affinity v1.0.4** → **`Diagnostica e impostazioni avanzate [può contenere spoiler]`** → **`Esporta diagnostica (sola lettura del gioco)`** e allega `reframework/data/JohanneRomance_diagnostics.json` (preferibilmente compresso in `.zip`). Le segnalazioni prive di diagnostica esportata non possono essere verificate né risolte.
 

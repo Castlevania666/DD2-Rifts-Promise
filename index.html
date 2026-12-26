@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Rift's Promise — Dragon's Dogma 2 Main Pawn Romance &amp; Narrative Expansion</title>
   <meta name="description" content="A grounded, lore-faithful standalone narrative and relationship expansion for your Main Pawn in Dragon's Dogma 2 (REFramework). Four chapters, two divergent climax routes, 41 moral confrontations, procedural FK/IK hugs and kisses, standalone F7 Pawn Chronicle with timed countdown badges, Endgame &amp; NG+ continuity. Full English &amp; Italian localization." />
-  <meta name="keywords" content="Dragon's Dogma 2, DD2, Rift's Promise, Main Pawn Romance, Pawn Affinity, REFramework, Fluffy Mod Manager, Narrative Expansion, Quest Journal, RPG Mod" />
+  <meta name="keywords" content="Dragon's Dogma 2, DD2, Rift's Promise, Promessa della Faglia, Romance Affinity, Beyond the Rift, Main Pawn Romance, Pawn Affinity, REFramework, Fluffy Mod Manager, Narrative Expansion, Quest Journal, RPG Mod" />
   <meta name="author" content="Castlevania666" />
   <meta name="robots" content="index, follow" />
   <meta name="theme-color" content="#0b0908" />
@@ -32,7 +32,12 @@
     "@context": "https://schema.org",
     "@type": "SoftwareApplication",
     "name": "Rift's Promise — Main Pawn Romance & Narrative Expansion",
-    "alternateName": "DD2 Rift's Promise",
+    "alternateName": [
+      "DD2 Rift's Promise",
+      "Promessa della Faglia",
+      "Romance Affinity — Main Pawn",
+      "Beyond the Rift — Main Pawn Romance Narrative Expansion"
+    ],
     "softwareVersion": "1.0.4",
     "operatingSystem": "Windows",
     "applicationCategory": "GameApplication",
@@ -59,6 +64,62 @@
       "priceCurrency": "USD"
     },
     "description": "A standalone Dragon's Dogma 2 REFramework narrative and relationship expansion featuring dynamic combat affinity, four authored chapters with two divergent climax routes, 41 moral confrontations, procedural FK/IK hugs and kisses, a standalone F7 Pawn Chronicle with timed countdown badges, and Endgame / New Game Plus continuity."
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Is this the same project formerly titled \"Beyond the Rift\" or \"Romance Affinity\"?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. Prior to v1.0.1, this expansion was briefly shared under the earlier title Beyond the Rift — Main Pawn Romance Narrative Expansion (and internally Romance Affinity — Main Pawn). From v1.0.1 onward, it was rebuilt as a 100% standalone clean-room release titled Rift's Promise (Promessa della Faglia), officially hosted and maintained on GitHub."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can I install or update to v1.0.4 mid-playthrough on an existing save?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. It supports existing saves (including v1.0.0 playthroughs with full quest-state parity) as well as New Game Plus (NG+) continuity. For the most natural pacing, starting earlier in a playthrough is recommended."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Do I need any external quest, dialogue, or script framework?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No. REFramework is the ONLY requirement. Rift's Promise ships with its own 100% clean-room Standalone Pawn Chronicle Engine (v1.0.4) with zero external quest libraries or animation packs required."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Does it work with any Arisen or Main Pawn gender, and how do I switch language?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. Dialogue dynamically adapts to your Main Pawn's name and both Arisen and Pawn genders. Press Insert -> Script Generated UI -> Romance Affinity v1.0.4 to switch between English and Italiano at any time."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How do the Radial Wheel and F7 Pawn Chronicle work?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "The contextual Radial Wheel opens on F over your Main Pawn in safe camps, taverns, and homes whenever at least one extra contextual action is available alongside Talk. Once the first quest is active, Quest Journal appears on the wheel, and pressing F7 always opens the Standalone Pawn Chronicle (browse chapters with Up/Down or Left/Right; active timed promises show a discreet [TIMED HHh MMm] countdown badge)."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Is Rift's Promise safe for my save and safe to uninstall?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. Vanilla save files are never modified directly. All mod data lives in dedicated JSON files under reframework/data/ and is aligned cleanly via Cold-Boot SaveSync. To disable the Romance module cleanly, toggle it off inside the REFramework menu first, then disable or remove the mod files."
+        }
+      }
+    ]
   }
   </script>
 
@@ -972,6 +1033,42 @@
       border-radius: 4px;
     }
 
+    /* FAQ */
+    .faq-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 20px;
+    }
+
+    .faq-card {
+      background: var(--bg-panel);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius);
+      padding: 24px 26px;
+      transition: border-color 0.25s ease, transform 0.25s ease;
+    }
+
+    .faq-card:hover {
+      border-color: var(--border-gold);
+      transform: translateY(-2px);
+    }
+
+    .faq-card h3 {
+      font-size: 1.02rem;
+      color: var(--gold-bright);
+      margin-bottom: 10px;
+      line-height: 1.35;
+    }
+
+    .faq-card p {
+      font-size: 0.92rem;
+      color: var(--text-secondary);
+    }
+
+    .faq-card strong {
+      color: var(--text-primary);
+    }
+
     /* Footer */
     footer {
       border-top: 1px solid var(--border-subtle);
@@ -1025,7 +1122,7 @@
       section { padding: 62px 0; }
       .hero { min-height: calc(88vh - 68px); padding: 290px 0 36px; }
       .manifesto-box, .steps-panel { padding: 26px 22px; }
-      .chapters-grid, .gallery-grid, .features-grid, .ratings-grid, .dl-grid, .steps-list {
+      .chapters-grid, .gallery-grid, .features-grid, .ratings-grid, .dl-grid, .steps-list, .faq-grid {
         grid-template-columns: 1fr;
       }
       .metrics-grid { grid-template-columns: repeat(2, 1fr); }
@@ -1049,6 +1146,7 @@
         <li><a href="#gallery" data-i18n="nav_gallery">Gallery</a></li>
         <li><a href="#editorial" data-i18n="nav_editorial">Editorial</a></li>
         <li><a href="#install" data-i18n="nav_install">Install</a></li>
+        <li><a href="#faq" data-i18n="nav_faq">FAQ</a></li>
       </ul>
       <div class="nav-actions">
         <div class="lang-toggle" role="group" aria-label="Language switcher">
@@ -1375,6 +1473,45 @@
         </div>
       </div>
     </section>
+
+    <div class="section-divider"></div>
+
+    <!-- FAQ -->
+    <section id="faq">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker" data-i18n="faq_kicker">Questions &amp; Continuity</span>
+          <h2 data-i18n="faq_title">Frequently Asked Questions</h2>
+          <p data-i18n="faq_lead">Essential answers on project continuity, compatibility, save safety, and gameplay.</p>
+        </div>
+        <div class="faq-grid">
+          <article class="faq-card">
+            <h3 data-i18n="faq1_q">Is this the same project formerly titled “Beyond the Rift” or “Romance Affinity”?</h3>
+            <p data-i18n="faq1_a">Yes. Prior to <code>v1.0.1</code>, this expansion was briefly shared under the earlier title <em>Beyond the Rift — Main Pawn Romance Narrative Expansion</em> (and internally <em>Romance Affinity — Main Pawn</em>). From <code>v1.0.1</code> onward, it was rebuilt as a 100% standalone clean-room release titled <strong>Rift's Promise</strong> (<em>Promessa della Faglia</em>), officially hosted and maintained here on GitHub.</p>
+          </article>
+          <article class="faq-card">
+            <h3 data-i18n="faq2_q">Can I install or update to v1.0.4 mid-playthrough on an existing save?</h3>
+            <p data-i18n="faq2_a">Yes. It supports existing saves (including <code>v1.0.0</code> playthroughs with full quest-state parity) as well as <strong>New Game Plus (NG+)</strong> continuity. Starting earlier in a playthrough is recommended for the most natural pacing.</p>
+          </article>
+          <article class="faq-card">
+            <h3 data-i18n="faq3_q">Do I need any external quest, dialogue, or script framework?</h3>
+            <p data-i18n="faq3_a">No. <strong>REFramework is the ONLY requirement.</strong> <em>Rift's Promise</em> ships with its own 100% clean-room Standalone Pawn Chronicle Engine (<code>v1.0.4</code>), with zero external quest libraries or animation packs required.</p>
+          </article>
+          <article class="faq-card">
+            <h3 data-i18n="faq4_q">Does it work with any Arisen or Main Pawn gender, and how do I switch language?</h3>
+            <p data-i18n="faq4_a">Yes. Dialogue dynamically adapts to your Main Pawn's name and all Arisen/Pawn gender combinations. Press <code>Insert</code> → <strong>Script Generated UI</strong> → <strong>Romance Affinity v1.0.4</strong> to switch between <strong>English</strong> and <strong>Italiano</strong> at any time.</p>
+          </article>
+          <article class="faq-card">
+            <h3 data-i18n="faq5_q">How do the Radial Wheel and F7 Pawn Chronicle work?</h3>
+            <p data-i18n="faq5_a">The contextual Radial Wheel opens on <code>F</code> near your Main Pawn in safe camps, taverns, and homes whenever at least one extra contextual action is available alongside <em>Talk</em>. Once the first quest is active, <strong>Quest Journal</strong> appears on the wheel, and <code>F7</code> always opens the Pawn Chronicle directly (<code>↑ / ↓</code> or <code>← / →</code> to browse; active timed promises show a discreet <code>[TIMED HHh MMm]</code> countdown badge).</p>
+          </article>
+          <article class="faq-card">
+            <h3 data-i18n="faq6_q">Is it safe for my save and safe to uninstall?</h3>
+            <p data-i18n="faq6_a">Yes. Vanilla save files are never edited directly. All mod data lives in dedicated JSON files under <code>reframework/data/</code> and is aligned cleanly via Cold-Boot SaveSync. To disable Romance cleanly, toggle it off inside the REFramework menu first, then disable or remove the mod files.</p>
+          </article>
+        </div>
+      </div>
+    </section>
   </main>
 
   <!-- Fullscreen Lightbox -->
@@ -1407,7 +1544,7 @@
       const I18N = {
         en: {
           nav_story: "Story", nav_chapters: "Chapters", nav_features: "Features",
-          nav_gallery: "Gallery", nav_editorial: "Editorial", nav_install: "Install",
+          nav_gallery: "Gallery", nav_editorial: "Editorial", nav_install: "Install", nav_faq: "FAQ",
           nav_dl: "Download v1.0.4",
           hero_eyebrow: "Dragon's Dogma 2 • Standalone Narrative Expansion • v1.0.4",
           hero_title: "Rift's Promise",
@@ -1489,11 +1626,26 @@
           s2_t: "Enable the Mod", s2_d: "Drag <code>DD2_Rifts_Promise_v1.0.4_Fluffy.zip</code> into Fluffy Mod Manager, refresh, and toggle ON (or extract <code>reframework/</code> &amp; <code>natives/</code> next to <code>DD2.exe</code>).",
           s3_t: "Cold Boot & Language", s3_d: "Launch the game from scratch. Press <code>Insert</code> → <strong>Script Generated UI</strong> → <strong>Romance Affinity v1.0.4</strong> to choose <strong>English / Italiano</strong>.",
           s4_t: "Open the Pawn Chronicle", s4_d: "Press <code>F7</code> anytime in gameplay (browse chapters with <code>↑ / ↓</code>). Need help? Export diagnostics and open a thread on <a href=\"https://github.com/Castlevania666/DD2-Rifts-Promise/discussions\" target=\"_blank\" rel=\"noopener\">GitHub Discussions</a>.",
+          faq_kicker: "Questions & Continuity",
+          faq_title: "Frequently Asked Questions",
+          faq_lead: "Essential answers on project continuity, compatibility, save safety, and gameplay.",
+          faq1_q: "Is this the same project formerly titled “Beyond the Rift” or “Romance Affinity”?",
+          faq1_a: "Yes. Prior to <code>v1.0.1</code>, this expansion was briefly shared under the earlier title <em>Beyond the Rift — Main Pawn Romance Narrative Expansion</em> (and internally <em>Romance Affinity — Main Pawn</em>). From <code>v1.0.1</code> onward, it was rebuilt as a 100% standalone clean-room release titled <strong>Rift's Promise</strong> (<em>Promessa della Faglia</em>), officially hosted and maintained here on GitHub.",
+          faq2_q: "Can I install or update to v1.0.4 mid-playthrough on an existing save?",
+          faq2_a: "Yes. It supports existing saves (including <code>v1.0.0</code> playthroughs with full quest-state parity) as well as <strong>New Game Plus (NG+)</strong> continuity. Starting earlier in a playthrough is recommended for the most natural pacing.",
+          faq3_q: "Do I need any external quest, dialogue, or script framework?",
+          faq3_a: "No. <strong>REFramework is the ONLY requirement.</strong> <em>Rift's Promise</em> ships with its own 100% clean-room Standalone Pawn Chronicle Engine (<code>v1.0.4</code>), with zero external quest libraries or animation packs required.",
+          faq4_q: "Does it work with any Arisen or Main Pawn gender, and how do I switch language?",
+          faq4_a: "Yes. Dialogue dynamically adapts to your Main Pawn's name and all Arisen/Pawn gender combinations. Press <code>Insert</code> → <strong>Script Generated UI</strong> → <strong>Romance Affinity v1.0.4</strong> to switch between <strong>English</strong> and <strong>Italiano</strong> at any time.",
+          faq5_q: "How do the Radial Wheel and F7 Pawn Chronicle work?",
+          faq5_a: "The contextual Radial Wheel opens on <code>F</code> near your Main Pawn in safe camps, taverns, and homes whenever at least one extra contextual action is available alongside <em>Talk</em>. Once the first quest is active, <strong>Quest Journal</strong> appears on the wheel, and <code>F7</code> always opens the Pawn Chronicle directly (<code>↑ / ↓</code> or <code>← / →</code> to browse; active timed promises show a discreet <code>[TIMED HHh MMm]</code> countdown badge).",
+          faq6_q: "Is it safe for my save and safe to uninstall?",
+          faq6_a: "Yes. Vanilla save files are never edited directly. All mod data lives in dedicated JSON files under <code>reframework/data/</code> and is aligned cleanly via Cold-Boot SaveSync. To disable Romance cleanly, toggle it off inside the REFramework menu first, then disable or remove the mod files.",
           footer_rights: "All Rights Reserved."
         },
         it: {
           nav_story: "Storia", nav_chapters: "Capitoli", nav_features: "Sistemi",
-          nav_gallery: "Galleria", nav_editorial: "Qualità", nav_install: "Installa",
+          nav_gallery: "Galleria", nav_editorial: "Qualità", nav_install: "Installa", nav_faq: "FAQ",
           nav_dl: "Scarica v1.0.4",
           hero_eyebrow: "Dragon's Dogma 2 • Espansione Narrativa Standalone • v1.0.4",
           hero_title: "Promessa della Faglia",
@@ -1575,6 +1727,21 @@
           s2_t: "Attiva la Mod", s2_d: "Trascina <code>DD2_Rifts_Promise_v1.0.4_Fluffy.zip</code> in Fluffy Mod Manager, aggiorna e attiva (oppure estrai <code>reframework/</code> e <code>natives/</code> accanto a <code>DD2.exe</code>).",
           s3_t: "Cold Boot & Lingua", s3_d: "Avvia il gioco da zero. Premi <code>Insert</code> → <strong>Script Generated UI</strong> → <strong>Romance Affinity v1.0.4</strong> per scegliere <strong>Italiano / English</strong>.",
           s4_t: "Apri la Cronaca della Pedina", s4_d: "Premi <code>F7</code> in qualsiasi momento (usa <code>↑ / ↓</code> per cambiare capitolo). Serve aiuto? Esporta la diagnostica e scrivi su <a href=\"https://github.com/Castlevania666/DD2-Rifts-Promise/discussions\" target=\"_blank\" rel=\"noopener\">GitHub Discussions</a>.",
+          faq_kicker: "Domande & Continuità",
+          faq_title: "Domande Frequenti (FAQ)",
+          faq_lead: "Risposte essenziali su continuità del progetto, compatibilità, sicurezza dei salvataggi e gameplay.",
+          faq1_q: "È lo stesso progetto chiamato in precedenza “Beyond the Rift” o “Romance Affinity”?",
+          faq1_a: "Sì. Prima della <code>v1.0.1</code> questa espansione era stata condivisa con il titolo precedente <em>Beyond the Rift — Main Pawn Romance Narrative Expansion</em> (e internamente <em>Romance Affinity — Main Pawn</em>). Dalla <code>v1.0.1</code> in poi è stata ricostruita al 100% come release standalone indipendente con il nome <strong>Rift's Promise</strong> (<em>Promessa della Faglia</em>), ospitata e aggiornata ufficialmente qui su GitHub.",
+          faq2_q: "Posso installare o aggiornare alla v1.0.4 a partita già avviata?",
+          faq2_a: "Sì. Supporta i salvataggi esistenti (incluse le partite <code>v1.0.0</code> con piena parità degli stati quest) e la continuità in <strong>New Game Plus (NG+)</strong>. Per un ritmo narrativo più naturale è comunque consigliato iniziarla presto.",
+          faq3_q: "Servono framework esterni per quest, dialoghi o animazioni?",
+          faq3_a: "No. <strong>REFramework è l'UNICO requisito.</strong> <em>Rift's Promise</em> include un motore <strong>Cronaca della Pedina</strong> standalone sviluppato interamente da zero (<code>v1.0.4</code>), senza librerie quest o pacchetti animazioni esterni.",
+          faq4_q: "Funziona con qualsiasi genere di Arisen o Pedina, e come si cambia lingua?",
+          faq4_a: "Sì. I dialoghi si adattano dinamicamente al nome della tua Pedina e a tutte le combinazioni di genere. Premi <code>Insert</code> → <strong>Script Generated UI</strong> → <strong>Romance Affinity v1.0.4</strong> per passare tra <strong>Italiano</strong> ed <strong>English</strong> in qualsiasi momento.",
+          faq5_q: "Come funzionano la Ruota Radiale e la Cronaca della Pedina (F7)?",
+          faq5_a: "La Ruota Radiale contestuale si apre con <code>F</code> vicino alla Pedina in accampamenti, locande e case quando c'è almeno un'azione aggiuntiva oltre a <em>Parla</em>. Appena la prima quest è attiva compare <strong>Diario Missioni</strong>, e <code>F7</code> apre sempre direttamente la Cronaca (<code>↑ / ↓</code> o <code>← / →</code> per scorrere; le promesse a tempo mostrano il badge discreto <code>[A TEMPO HHh MMm]</code>).",
+          faq6_q: "È sicura per i salvataggi e facile da disinstallare?",
+          faq6_a: "Sì. I salvataggi vanilla non vengono mai modificati direttamente. Tutti i dati vivono in file JSON dedicati dentro <code>reframework/data/</code> e sono allineati dal SaveSync al Cold Boot. Per disattivare il modulo Romance in modo pulito, usa prima il toggle nel menu REFramework e poi rimuovi i file della mod.",
           footer_rights: "Tutti i diritti riservati."
         }
       };
