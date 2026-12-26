@@ -295,14 +295,27 @@
       transform: translateY(-2px);
     }
 
+    .sr-only {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      padding: 0;
+      margin: -1px;
+      overflow: hidden;
+      clip: rect(0, 0, 0, 0);
+      white-space: nowrap;
+      border: 0;
+    }
+
     /* Hero */
     .hero {
       position: relative;
-      min-height: 92vh;
+      margin-top: 68px;
+      min-height: calc(100vh - 68px);
       display: flex;
       flex-direction: column;
-      justify-content: space-between;
-      padding: 86px 0 54px;
+      justify-content: flex-end;
+      padding: clamp(390px, 56vh, 560px) 0 42px;
       overflow: hidden;
     }
 
@@ -316,9 +329,9 @@
       width: 100%;
       height: 100%;
       object-fit: cover;
-      object-position: center 30%;
-      filter: brightness(0.84) contrast(1.06) saturate(1.04);
-      transform: scale(1.01);
+      object-position: center top;
+      filter: brightness(0.96) contrast(1.03) saturate(1.03);
+      transform: none;
     }
 
     .hero-bg::after {
@@ -326,11 +339,11 @@
       position: absolute;
       inset: 0;
       background:
-        linear-gradient(180deg, rgba(11, 9, 8, 0.96) 0%, rgba(11, 9, 8, 0.90) 17%, rgba(11, 9, 8, 0.42) 30%, rgba(11, 9, 8, 0.05) 45%, rgba(11, 9, 8, 0.08) 64%, rgba(11, 9, 8, 0.86) 85%, #0b0908 100%),
-        radial-gradient(ellipse 80% 55% at 50% 50%, transparent 40%, rgba(11, 9, 8, 0.62) 100%);
+        linear-gradient(180deg, rgba(11, 9, 8, 0.18) 0%, rgba(11, 9, 8, 0.0) 8%, rgba(11, 9, 8, 0.0) 54%, rgba(11, 9, 8, 0.78) 76%, rgba(11, 9, 8, 0.96) 91%, #0b0908 100%),
+        radial-gradient(ellipse 85% 65% at 50% 42%, transparent 50%, rgba(11, 9, 8, 0.45) 100%);
     }
 
-    .hero-top, .hero-bottom {
+    .hero-bottom {
       position: relative;
       z-index: 2;
       max-width: 860px;
@@ -339,54 +352,62 @@
       width: 100%;
     }
 
-    .hero-clear {
-      min-height: clamp(230px, 34vh, 360px);
+    html[lang="it"] .hero-fallback-title {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      padding: 0;
+      margin: -1px;
+      overflow: hidden;
+      clip: rect(0, 0, 0, 0);
+      white-space: nowrap;
+      border: 0;
     }
 
     .eyebrow {
       display: inline-block;
-      font-size: 0.76rem;
+      font-size: 0.74rem;
       font-weight: 600;
-      letter-spacing: 0.24em;
+      letter-spacing: 0.22em;
       text-transform: uppercase;
       color: var(--gold-bright);
-      padding: 6px 16px;
+      padding: 5px 15px;
       border: 1px solid var(--border-gold);
       border-radius: 999px;
-      background: rgba(18, 15, 13, 0.72);
+      background: rgba(18, 15, 13, 0.76);
       backdrop-filter: blur(8px);
-      margin-bottom: 22px;
+      margin-bottom: 12px;
     }
 
     .hero h1 {
-      font-size: clamp(2.8rem, 6.8vw, 5.2rem);
+      font-size: clamp(1.75rem, 3.1vw, 2.55rem);
       font-weight: 800;
       letter-spacing: 0.1em;
-      line-height: 1.06;
+      line-height: 1.08;
       text-transform: uppercase;
       background: linear-gradient(180deg, #fff5dc 0%, #e7be69 65%, #b58c38 100%);
       -webkit-background-clip: text;
       -webkit-text-fill-color: transparent;
-      filter: drop-shadow(0 6px 26px rgba(0, 0, 0, 0.8));
-      margin-bottom: 14px;
+      filter: drop-shadow(0 4px 18px rgba(0, 0, 0, 0.9));
+      margin-bottom: 6px;
     }
 
     .hero-subtitle {
       font-family: "Cinzel", Georgia, serif;
-      font-size: clamp(1rem, 2vw, 1.3rem);
+      font-size: clamp(0.84rem, 1.25vw, 1.02rem);
       letter-spacing: 0.12em;
       text-transform: uppercase;
       color: var(--text-primary);
-      text-shadow: 0 2px 14px rgba(0, 0, 0, 0.9);
-      margin-bottom: 20px;
+      text-shadow: 0 2px 12px rgba(0, 0, 0, 0.95);
+      margin-bottom: 14px;
     }
 
     .hero-quote {
-      font-size: clamp(1.02rem, 1.6vw, 1.18rem);
+      font-size: clamp(1rem, 1.5vw, 1.14rem);
       font-style: italic;
       color: var(--text-secondary);
       max-width: 680px;
-      margin: 0 auto 34px;
+      margin: 0 auto 22px;
       text-shadow: 0 2px 12px rgba(0, 0, 0, 0.95);
     }
 
@@ -395,7 +416,7 @@
       flex-wrap: wrap;
       justify-content: center;
       gap: 14px;
-      margin-bottom: 28px;
+      margin-bottom: 20px;
     }
 
     .trust-row {
@@ -1037,8 +1058,7 @@
 
     @media (max-width: 680px) {
       section { padding: 62px 0; }
-      .hero { min-height: 88vh; padding: 82px 0 44px; }
-      .hero-clear { min-height: 190px; }
+      .hero { min-height: calc(88vh - 68px); padding: 270px 0 36px; }
       .manifesto-box, .steps-panel { padding: 26px 22px; }
       .chapters-grid, .gallery-grid, .features-grid, .ratings-grid, .dl-grid, .steps-list {
         grid-template-columns: 1fr;
@@ -1079,15 +1099,14 @@
   <main id="top">
     <section class="hero">
       <div class="hero-bg">
-        <img src="media/cover.png" alt="Rift's Promise — Dragon's Dogma 2 Main Pawn Romance and Narrative Expansion" />
+        <img id="heroPoster" src="media/cover.png" alt="Rift's Promise — Dragon's Dogma 2 Main Pawn Romance and Narrative Expansion" />
       </div>
-      <div class="container hero-top">
-        <span class="eyebrow" data-i18n="hero_eyebrow">Dragon's Dogma 2 • Standalone Narrative Expansion • v1.0.4</span>
-        <h1 data-i18n="hero_title">Rift's Promise</h1>
-        <p class="hero-subtitle" data-i18n="hero_subtitle">Main Pawn Romance &amp; Narrative Expansion</p>
-      </div>
-      <div class="hero-clear" aria-hidden="true"></div>
       <div class="container hero-bottom">
+        <div class="hero-fallback-title">
+          <span class="eyebrow" data-i18n="hero_eyebrow">Dragon's Dogma 2 • Standalone Narrative Expansion • v1.0.4</span>
+          <h1 data-i18n="hero_title">Rift's Promise</h1>
+          <p class="hero-subtitle" data-i18n="hero_subtitle">Main Pawn Romance &amp; Narrative Expansion</p>
+        </div>
         <p class="hero-quote" data-i18n="hero_quote">“The difference between being destined to serve someone — and freely choosing to love them.”</p>
         <div class="hero-cta">
           <a href="https://github.com/Castlevania666/DD2-Rifts-Promise/releases/download/v1.0.4/DD2_Rifts_Promise_v1.0.4_Fluffy.zip" class="btn btn-gold" data-i18n="hero_btn_primary">Download v1.0.4 (.zip)</a>
@@ -1605,9 +1624,17 @@
         else if ((navigator.language || "").toLowerCase().startsWith("it")) currentLang = "it";
       } catch (_) {}
 
+      const heroPoster = document.getElementById("heroPoster");
+
       const applyLang = (lang) => {
         currentLang = lang === "it" ? "it" : "en";
         document.documentElement.lang = currentLang;
+        if (heroPoster) {
+          heroPoster.src = currentLang === "it" ? "media/cover_it.jpg" : "media/cover.png";
+          heroPoster.alt = currentLang === "it"
+            ? "Promessa della Faglia — Una trama romantica tra Pedina e Arisen (Dragon's Dogma 2)"
+            : "Rift's Promise — Dragon's Dogma 2 Main Pawn Romance and Narrative Expansion";
+        }
         document.querySelectorAll("[data-i18n]").forEach((el) => {
           const key = el.getAttribute("data-i18n");
           if (I18N[currentLang][key] !== undefined) {

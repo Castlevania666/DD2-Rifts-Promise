@@ -209,6 +209,10 @@ Press `Insert` → **Script Generated UI** → **Romance Affinity v1.0.4** → s
 
 ## Note (Italiano)
 
+<p align="center">
+  <img src="media/cover_it.jpg" alt="Promessa della Faglia — Una trama romantica tra Pedina e Arisen (Dragon's Dogma 2)" width="100%" />
+</p>
+
 **Rift's Promise — Main Pawn Romance & Narrative Expansion (v1.0.4)** include localizzazione **completa in Italiano e Inglese** selezionabile direttamente dal menu REFramework (`Insert` → **Romance Affinity v1.0.4**). Richiede **esclusivamente REFramework** (zero dipendenze esterne) ed è compatibile con **Fluffy Mod Manager** e installazione manuale.
 
 - **Funzionalità principali:** Affinità dinamica (combattimento, prese, mostri grandi, decadimento graduale, toggle separato), questline in **4 Capitoli** (*Villaggio senza nome*, *Selva Sacra*, *Harve*, *Medusa* con **Percorso A** e **Percorso B**), **5 livelli emotivi** e **41 riflessioni morali** (`2.208` combinazioni IT/EN, `2.760` pagine verificate), ruota contestuale + iniziativa spontanea della Pedina (Normale, Norgan, Unmoored World), animazioni procedurali **FK/IK** con lip-servo, *Bridal Carry* & *Free Hug*, anello *Mother's Promise* e buff *Potere dell'Amore* (riduzione *Loss Gauge*), continuità Endgame e **New Game Plus**.
