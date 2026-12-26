@@ -1,0 +1,1637 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rift's Promise — Dragon's Dogma 2 Main Pawn Romance &amp; Narrative Expansion</title>
+  <meta name="description" content="A grounded, lore-faithful standalone narrative and relationship expansion for your Main Pawn in Dragon's Dogma 2 (REFramework). Four chapters, two divergent climax routes, 41 moral confrontations, procedural FK/IK hugs and kisses, standalone F7 Pawn Chronicle with timed countdown badges, Endgame &amp; NG+ continuity. Full English &amp; Italian localization." />
+  <meta name="keywords" content="Dragon's Dogma 2, DD2, Rift's Promise, Main Pawn Romance, Pawn Affinity, REFramework, Fluffy Mod Manager, Narrative Expansion, Quest Journal, RPG Mod" />
+  <meta name="author" content="Castlevania666" />
+  <meta name="robots" content="index, follow" />
+  <meta name="theme-color" content="#0b0908" />
+  <link rel="canonical" href="https://castlevania666.github.io/DD2-Rifts-Promise/" />
+
+  <!-- Open Graph / Social Preview -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Rift's Promise" />
+  <meta property="og:title" content="Rift's Promise — Dragon's Dogma 2 Main Pawn Romance &amp; Narrative Expansion" />
+  <meta property="og:description" content="Four authored chapters, two divergent routes, 41 moral confrontations, dynamic combat affinity, procedural FK/IK embraces &amp; kisses, standalone F7 Pawn Chronicle, Endgame &amp; NG+ continuity. REFramework only (EN / IT)." />
+  <meta property="og:url" content="https://castlevania666.github.io/DD2-Rifts-Promise/" />
+  <meta property="og:image" content="https://castlevania666.github.io/DD2-Rifts-Promise/media/social_preview.jpg" />
+  <meta property="og:image:alt" content="Rift's Promise — Dragon's Dogma 2 Main Pawn Romance and Narrative Expansion" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Rift's Promise — Dragon's Dogma 2 Narrative Expansion" />
+  <meta name="twitter:description" content="Transform your Main Pawn into a companion with memory, agency, and weight. Standalone REFramework mod (v1.0.3) in English &amp; Italian." />
+  <meta name="twitter:image" content="https://castlevania666.github.io/DD2-Rifts-Promise/media/social_preview.jpg" />
+
+  <!-- Structured Data (JSON-LD) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Rift's Promise — Main Pawn Romance & Narrative Expansion",
+    "alternateName": "DD2 Rift's Promise",
+    "softwareVersion": "1.0.3",
+    "operatingSystem": "Windows",
+    "applicationCategory": "GameApplication",
+    "genre": "Action RPG Expansion Mod",
+    "author": {
+      "@type": "Person",
+      "name": "Castlevania666",
+      "url": "https://github.com/Castlevania666"
+    },
+    "url": "https://castlevania666.github.io/DD2-Rifts-Promise/",
+    "downloadUrl": "https://github.com/Castlevania666/DD2-Rifts-Promise/releases/download/v1.0.3/DD2_Rifts_Promise_v1.0.3_Fluffy.zip",
+    "image": "https://castlevania666.github.io/DD2-Rifts-Promise/media/social_preview.jpg",
+    "screenshot": [
+      "https://castlevania666.github.io/DD2-Rifts-Promise/media/radial_wheel.png",
+      "https://castlevania666.github.io/DD2-Rifts-Promise/media/pawn_chronicle.jpg",
+      "https://castlevania666.github.io/DD2-Rifts-Promise/media/warm_embrace.png",
+      "https://castlevania666.github.io/DD2-Rifts-Promise/media/romantic_kiss.png"
+    ],
+    "inLanguage": ["en", "it"],
+    "isAccessibleForFree": true,
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "USD"
+    },
+    "description": "A standalone Dragon's Dogma 2 REFramework narrative and relationship expansion featuring dynamic combat affinity, four authored chapters with two divergent climax routes, 41 moral confrontations, procedural FK/IK hugs and kisses, a standalone F7 Pawn Chronicle with timed countdown badges, and Endgame / New Game Plus continuity."
+  }
+  </script>
+
+  <!-- Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <style>
+    :root {
+      --bg-void: #0b0908;
+      --bg-obsidian: #120f0d;
+      --bg-panel: #191411;
+      --bg-panel-hover: #211a16;
+      --border-subtle: rgba(223, 179, 91, 0.18);
+      --border-gold: rgba(223, 179, 91, 0.45);
+      --gold: #dfb35b;
+      --gold-bright: #f4d799;
+      --gold-dim: #9c7936;
+      --crimson: #8f2d2d;
+      --crimson-glow: rgba(143, 45, 45, 0.35);
+      --text-primary: #f2ece1;
+      --text-secondary: #c2b8a8;
+      --text-muted: #8b8070;
+      --max-w: 1180px;
+      --radius: 10px;
+      --radius-lg: 16px;
+      --shadow-deep: 0 24px 60px rgba(0, 0, 0, 0.65);
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      background: var(--bg-void);
+      color: var(--text-primary);
+      font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    body {
+      background:
+        radial-gradient(ellipse 80% 50% at 50% -10%, rgba(223, 179, 91, 0.08), transparent 60%),
+        radial-gradient(ellipse 60% 40% at 85% 35%, rgba(143, 45, 45, 0.06), transparent 60%),
+        var(--bg-void);
+      color: var(--text-primary);
+      overflow-x: hidden;
+    }
+
+    h1, h2, h3, h4, .serif {
+      font-family: "Cinzel", Georgia, "Times New Roman", serif;
+      letter-spacing: 0.04em;
+      font-weight: 600;
+    }
+
+    a {
+      color: var(--gold-bright);
+      text-decoration: none;
+      transition: color 0.2s ease, opacity 0.2s ease;
+    }
+
+    a:hover {
+      color: #fff3d1;
+    }
+
+    img {
+      display: block;
+      max-width: 100%;
+    }
+
+    .container {
+      width: 100%;
+      max-width: var(--max-w);
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* Sticky Top Navigation */
+    .topbar {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      z-index: 100;
+      background: rgba(11, 9, 8, 0.78);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--border-subtle);
+      transition: background 0.25s ease, border-color 0.25s ease;
+    }
+
+    .topbar-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 68px;
+      gap: 16px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-family: "Cinzel", Georgia, serif;
+      font-size: 1.05rem;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      color: var(--gold-bright);
+      text-transform: uppercase;
+      white-space: nowrap;
+    }
+
+    .brand-mark {
+      width: 22px;
+      height: 22px;
+      display: inline-block;
+      border: 1.5px solid var(--gold);
+      transform: rotate(45deg);
+      position: relative;
+      box-shadow: 0 0 12px rgba(223, 179, 91, 0.35);
+    }
+
+    .brand-mark::after {
+      content: "";
+      position: absolute;
+      inset: 4px;
+      background: var(--gold);
+      opacity: 0.85;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 24px;
+      list-style: none;
+    }
+
+    .nav-links a {
+      font-size: 0.82rem;
+      font-weight: 500;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--text-secondary);
+    }
+
+    .nav-links a:hover {
+      color: var(--gold-bright);
+    }
+
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .lang-toggle {
+      display: inline-flex;
+      align-items: center;
+      background: rgba(25, 20, 17, 0.9);
+      border: 1px solid var(--border-subtle);
+      border-radius: 999px;
+      padding: 3px;
+      cursor: pointer;
+    }
+
+    .lang-btn {
+      background: transparent;
+      border: none;
+      color: var(--text-muted);
+      font-family: "Inter", sans-serif;
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      padding: 5px 10px;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .lang-btn.active {
+      background: linear-gradient(135deg, var(--gold), var(--gold-dim));
+      color: #120e09;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 9px;
+      padding: 13px 26px;
+      border-radius: 8px;
+      font-size: 0.88rem;
+      font-weight: 600;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      cursor: pointer;
+      transition: transform 0.2s ease, box-shadow 0.2s ease, background 0.2s ease, border-color 0.2s ease;
+      border: 1px solid transparent;
+      white-space: nowrap;
+    }
+
+    .btn-sm {
+      padding: 8px 16px;
+      font-size: 0.75rem;
+    }
+
+    .btn-gold {
+      background: linear-gradient(135deg, #f4d799 0%, #dfb35b 52%, #b08734 100%);
+      color: #140f08;
+      box-shadow: 0 8px 28px rgba(223, 179, 91, 0.28);
+    }
+
+    .btn-gold:hover {
+      color: #0b0804;
+      transform: translateY(-2px);
+      box-shadow: 0 12px 34px rgba(223, 179, 91, 0.42);
+    }
+
+    .btn-outline {
+      background: rgba(18, 15, 13, 0.72);
+      color: var(--gold-bright);
+      border-color: var(--border-gold);
+      backdrop-filter: blur(8px);
+    }
+
+    .btn-outline:hover {
+      background: rgba(223, 179, 91, 0.14);
+      border-color: var(--gold-bright);
+      transform: translateY(-2px);
+    }
+
+    /* Hero */
+    .hero {
+      position: relative;
+      min-height: 94vh;
+      display: flex;
+      align-items: flex-end;
+      padding: 120px 0 72px;
+      overflow: hidden;
+    }
+
+    .hero-bg {
+      position: absolute;
+      inset: 0;
+      z-index: 0;
+    }
+
+    .hero-bg img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 22%;
+      filter: brightness(0.76) contrast(1.06) saturate(1.04);
+      transform: scale(1.02);
+    }
+
+    .hero-bg::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background:
+        linear-gradient(180deg, rgba(11, 9, 8, 0.65) 0%, rgba(11, 9, 8, 0.18) 38%, rgba(11, 9, 8, 0.88) 82%, #0b0908 100%),
+        radial-gradient(ellipse 75% 60% at 50% 45%, transparent 35%, rgba(11, 9, 8, 0.72) 100%);
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 2;
+      max-width: 820px;
+      margin: 0 auto;
+      text-align: center;
+    }
+
+    .eyebrow {
+      display: inline-block;
+      font-size: 0.76rem;
+      font-weight: 600;
+      letter-spacing: 0.24em;
+      text-transform: uppercase;
+      color: var(--gold-bright);
+      padding: 6px 16px;
+      border: 1px solid var(--border-gold);
+      border-radius: 999px;
+      background: rgba(18, 15, 13, 0.72);
+      backdrop-filter: blur(8px);
+      margin-bottom: 22px;
+    }
+
+    .hero h1 {
+      font-size: clamp(2.8rem, 6.8vw, 5.2rem);
+      font-weight: 800;
+      letter-spacing: 0.1em;
+      line-height: 1.06;
+      text-transform: uppercase;
+      background: linear-gradient(180deg, #fff5dc 0%, #e7be69 65%, #b58c38 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      filter: drop-shadow(0 6px 26px rgba(0, 0, 0, 0.8));
+      margin-bottom: 14px;
+    }
+
+    .hero-subtitle {
+      font-family: "Cinzel", Georgia, serif;
+      font-size: clamp(1rem, 2vw, 1.3rem);
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--text-primary);
+      text-shadow: 0 2px 14px rgba(0, 0, 0, 0.9);
+      margin-bottom: 20px;
+    }
+
+    .hero-quote {
+      font-size: clamp(1.02rem, 1.6vw, 1.18rem);
+      font-style: italic;
+      color: var(--text-secondary);
+      max-width: 680px;
+      margin: 0 auto 34px;
+      text-shadow: 0 2px 12px rgba(0, 0, 0, 0.95);
+    }
+
+    .hero-cta {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 14px;
+      margin-bottom: 28px;
+    }
+
+    .trust-row {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 10px 22px;
+      font-size: 0.78rem;
+      font-weight: 500;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--text-secondary);
+    }
+
+    .trust-row span::before {
+      content: "◆";
+      color: var(--gold);
+      margin-right: 8px;
+      font-size: 0.68rem;
+      vertical-align: middle;
+    }
+
+    /* Section Base */
+    section {
+      padding: 88px 0;
+      position: relative;
+    }
+
+    .section-divider {
+      height: 1px;
+      max-width: var(--max-w);
+      margin: 0 auto;
+      background: linear-gradient(90deg, transparent, var(--border-gold), transparent);
+      opacity: 0.65;
+    }
+
+    .section-header {
+      text-align: center;
+      max-width: 720px;
+      margin: 0 auto 54px;
+    }
+
+    .section-kicker {
+      font-size: 0.74rem;
+      font-weight: 700;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 10px;
+      display: block;
+    }
+
+    .section-header h2 {
+      font-size: clamp(1.85rem, 3.6vw, 2.7rem);
+      color: var(--gold-bright);
+      line-height: 1.2;
+      margin-bottom: 14px;
+    }
+
+    .section-header p {
+      color: var(--text-secondary);
+      font-size: 1.02rem;
+    }
+
+    /* Scale Strip */
+    .metrics-strip {
+      padding: 0;
+      margin-top: -12px;
+      position: relative;
+      z-index: 3;
+    }
+
+    .metrics-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      background: linear-gradient(180deg, #1b1511, #130f0c);
+      border: 1px solid var(--border-gold);
+      border-radius: var(--radius-lg);
+      box-shadow: var(--shadow-deep);
+      overflow: hidden;
+    }
+
+    .metric-cell {
+      padding: 28px 20px;
+      text-align: center;
+      border-right: 1px solid var(--border-subtle);
+    }
+
+    .metric-cell:last-child {
+      border-right: none;
+    }
+
+    .metric-num {
+      font-family: "Cinzel", Georgia, serif;
+      font-size: clamp(1.9rem, 3vw, 2.5rem);
+      font-weight: 700;
+      color: var(--gold-bright);
+      line-height: 1.1;
+      margin-bottom: 6px;
+    }
+
+    .metric-label {
+      font-size: 0.76rem;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--text-secondary);
+    }
+
+    /* Manifesto */
+    .manifesto-box {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 46px 48px;
+      background: linear-gradient(160deg, rgba(28, 22, 18, 0.9), rgba(16, 13, 11, 0.96));
+      border: 1px solid var(--border-subtle);
+      border-left: 3px solid var(--gold);
+      border-radius: var(--radius-lg);
+      box-shadow: var(--shadow-deep);
+    }
+
+    .manifesto-box p {
+      color: var(--text-secondary);
+      font-size: 1.05rem;
+      margin-bottom: 18px;
+    }
+
+    .manifesto-box p:last-of-type {
+      margin-bottom: 0;
+    }
+
+    .manifesto-box strong {
+      color: var(--gold-bright);
+      font-weight: 600;
+    }
+
+    .manifesto-quote {
+      margin-top: 26px;
+      padding-top: 22px;
+      border-top: 1px solid var(--border-subtle);
+      font-family: "Cinzel", Georgia, serif;
+      font-size: 1.12rem;
+      color: var(--gold-bright);
+      text-align: center;
+      letter-spacing: 0.03em;
+    }
+
+    /* Chapters Grid */
+    .chapters-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 24px;
+    }
+
+    .chapter-card {
+      background: linear-gradient(165deg, var(--bg-panel), var(--bg-obsidian));
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-lg);
+      padding: 32px;
+      position: relative;
+      transition: transform 0.25s ease, border-color 0.25s ease, background 0.25s ease;
+    }
+
+    .chapter-card:hover {
+      transform: translateY(-4px);
+      border-color: var(--border-gold);
+      background: linear-gradient(165deg, var(--bg-panel-hover), var(--bg-obsidian));
+    }
+
+    .chapter-tag {
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 8px;
+      display: block;
+    }
+
+    .chapter-card h3 {
+      font-size: 1.38rem;
+      color: var(--text-primary);
+      margin-bottom: 12px;
+    }
+
+    .chapter-card p {
+      color: var(--text-secondary);
+      font-size: 0.96rem;
+    }
+
+    .chapter-card.climax {
+      border-color: rgba(143, 45, 45, 0.55);
+      background: linear-gradient(165deg, rgba(40, 20, 18, 0.75), var(--bg-obsidian));
+    }
+
+    .route-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 16px;
+    }
+
+    .pill {
+      font-size: 0.72rem;
+      font-weight: 600;
+      letter-spacing: 0.06em;
+      padding: 4px 11px;
+      border-radius: 999px;
+      background: rgba(223, 179, 91, 0.1);
+      border: 1px solid var(--border-subtle);
+      color: var(--gold-bright);
+    }
+
+    .pill.crimson {
+      background: rgba(143, 45, 45, 0.2);
+      border-color: rgba(190, 75, 75, 0.45);
+      color: #f3b5b5;
+    }
+
+    /* Features Grid */
+    .features-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 22px;
+    }
+
+    .feature-card {
+      background: var(--bg-panel);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius);
+      padding: 28px 24px;
+      transition: transform 0.25s ease, border-color 0.25s ease;
+    }
+
+    .feature-card:hover {
+      transform: translateY(-3px);
+      border-color: var(--border-gold);
+    }
+
+    .feature-icon {
+      width: 38px;
+      height: 38px;
+      border-radius: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: rgba(223, 179, 91, 0.1);
+      border: 1px solid var(--border-gold);
+      color: var(--gold-bright);
+      font-family: "Cinzel", serif;
+      font-weight: 700;
+      font-size: 0.95rem;
+      margin-bottom: 16px;
+    }
+
+    .feature-card h3 {
+      font-size: 1.08rem;
+      color: var(--gold-bright);
+      margin-bottom: 10px;
+      line-height: 1.3;
+    }
+
+    .feature-card p {
+      color: var(--text-secondary);
+      font-size: 0.92rem;
+    }
+
+    /* Gallery */
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 24px;
+    }
+
+    .gallery-card {
+      background: var(--bg-panel);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      cursor: zoom-in;
+      transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+    }
+
+    .gallery-card:hover {
+      transform: translateY(-4px);
+      border-color: var(--border-gold);
+      box-shadow: var(--shadow-deep);
+    }
+
+    .gallery-img-wrap {
+      aspect-ratio: 16 / 9;
+      overflow: hidden;
+      background: #0d0b09;
+    }
+
+    .gallery-img-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.45s ease;
+    }
+
+    .gallery-card:hover .gallery-img-wrap img {
+      transform: scale(1.04);
+    }
+
+    .gallery-caption {
+      padding: 18px 22px;
+      border-top: 1px solid var(--border-subtle);
+    }
+
+    .gallery-caption h4 {
+      font-size: 1rem;
+      color: var(--gold-bright);
+      margin-bottom: 4px;
+    }
+
+    .gallery-caption p {
+      font-size: 0.86rem;
+      color: var(--text-secondary);
+    }
+
+    /* Lightbox */
+    .lightbox {
+      position: fixed;
+      inset: 0;
+      z-index: 999;
+      background: rgba(5, 4, 3, 0.94);
+      backdrop-filter: blur(10px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 32px;
+      cursor: zoom-out;
+    }
+
+    .lightbox.open {
+      display: flex;
+    }
+
+    .lightbox-inner {
+      max-width: 1120px;
+      max-height: 90vh;
+      text-align: center;
+    }
+
+    .lightbox-inner img {
+      max-height: 78vh;
+      width: auto;
+      margin: 0 auto 14px;
+      border-radius: var(--radius);
+      border: 1px solid var(--border-gold);
+      box-shadow: var(--shadow-deep);
+    }
+
+    .lightbox-caption {
+      color: var(--text-secondary);
+      font-size: 0.95rem;
+    }
+
+    .lightbox-close {
+      position: fixed;
+      top: 22px;
+      right: 26px;
+      background: rgba(25, 20, 17, 0.9);
+      color: var(--gold-bright);
+      border: 1px solid var(--border-gold);
+      border-radius: 999px;
+      width: 42px;
+      height: 42px;
+      font-size: 1.4rem;
+      line-height: 1;
+      cursor: pointer;
+    }
+
+    /* Editorial Assessment */
+    .score-banner {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto 38px;
+      max-width: 440px;
+      padding: 26px 32px;
+      background: linear-gradient(160deg, rgba(35, 27, 18, 0.9), rgba(17, 13, 10, 0.95));
+      border: 1px solid var(--border-gold);
+      border-radius: var(--radius-lg);
+      text-align: center;
+    }
+
+    .score-big {
+      font-family: "Cinzel", Georgia, serif;
+      font-size: 3.1rem;
+      font-weight: 800;
+      color: var(--gold-bright);
+      line-height: 1.05;
+    }
+
+    .score-big span {
+      font-size: 1.4rem;
+      color: var(--text-muted);
+    }
+
+    .score-sub {
+      font-size: 0.78rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-top: 6px;
+    }
+
+    .score-note {
+      font-size: 0.8rem;
+      font-style: italic;
+      color: var(--text-muted);
+      margin-top: 6px;
+    }
+
+    .ratings-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+    }
+
+    .rating-card {
+      background: var(--bg-panel);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius);
+      padding: 18px 20px;
+    }
+
+    .rating-top {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 8px;
+    }
+
+    .rating-name {
+      font-size: 0.88rem;
+      font-weight: 600;
+      color: var(--text-primary);
+    }
+
+    .rating-val {
+      font-family: "Cinzel", Georgia, serif;
+      font-size: 0.96rem;
+      font-weight: 700;
+      color: var(--gold-bright);
+      white-space: nowrap;
+    }
+
+    .rating-bar {
+      height: 5px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.07);
+      overflow: hidden;
+      margin-bottom: 9px;
+    }
+
+    .rating-bar > div {
+      height: 100%;
+      border-radius: 999px;
+      background: linear-gradient(90deg, var(--gold-dim), var(--gold-bright));
+    }
+
+    .rating-desc {
+      font-size: 0.8rem;
+      color: var(--text-muted);
+      line-height: 1.45;
+    }
+
+    /* Install & Downloads */
+    .dl-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 22px;
+      margin-bottom: 38px;
+    }
+
+    .dl-card {
+      background: linear-gradient(165deg, var(--bg-panel), var(--bg-obsidian));
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-lg);
+      padding: 28px 24px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 18px;
+    }
+
+    .dl-card.primary {
+      border-color: var(--border-gold);
+      box-shadow: 0 0 36px rgba(223, 179, 91, 0.1);
+    }
+
+    .dl-badge {
+      display: inline-block;
+      font-size: 0.68rem;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 8px;
+    }
+
+    .dl-card h3 {
+      font-size: 1.24rem;
+      color: var(--text-primary);
+      margin-bottom: 8px;
+    }
+
+    .dl-card p {
+      font-size: 0.88rem;
+      color: var(--text-secondary);
+    }
+
+    .dl-links {
+      display: flex;
+      flex-direction: column;
+      gap: 9px;
+    }
+
+    .steps-panel {
+      background: var(--bg-panel);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-lg);
+      padding: 36px 38px;
+    }
+
+    .warning-banner {
+      padding: 14px 18px;
+      border-radius: var(--radius);
+      background: rgba(143, 45, 45, 0.16);
+      border: 1px solid rgba(190, 75, 75, 0.45);
+      color: #f4d6d6;
+      font-size: 0.9rem;
+      margin-bottom: 26px;
+    }
+
+    .steps-list {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 22px 32px;
+      list-style: none;
+    }
+
+    .step-item {
+      display: flex;
+      gap: 16px;
+      align-items: flex-start;
+    }
+
+    .step-num {
+      flex: 0 0 34px;
+      height: 34px;
+      border-radius: 50%;
+      border: 1px solid var(--border-gold);
+      color: var(--gold-bright);
+      font-family: "Cinzel", Georgia, serif;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.95rem;
+      background: rgba(223, 179, 91, 0.08);
+    }
+
+    .step-item h4 {
+      font-family: "Inter", sans-serif;
+      font-size: 0.95rem;
+      font-weight: 600;
+      color: var(--text-primary);
+      margin-bottom: 4px;
+    }
+
+    .step-item p {
+      font-size: 0.87rem;
+      color: var(--text-secondary);
+    }
+
+    code {
+      font-family: ui-monospace, SFMono-Regular, Consolas, monospace;
+      font-size: 0.84em;
+      background: rgba(223, 179, 91, 0.1);
+      color: var(--gold-bright);
+      padding: 2px 6px;
+      border-radius: 4px;
+    }
+
+    /* Footer */
+    footer {
+      border-top: 1px solid var(--border-subtle);
+      background: #080605;
+      padding: 42px 0;
+      margin-top: 32px;
+    }
+
+    .footer-inner {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 18px;
+    }
+
+    .footer-copy {
+      font-size: 0.84rem;
+      color: var(--text-muted);
+    }
+
+    .footer-copy strong {
+      color: var(--text-secondary);
+    }
+
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      font-size: 0.82rem;
+    }
+
+    .footer-links a {
+      color: var(--text-secondary);
+    }
+
+    .footer-links a:hover {
+      color: var(--gold-bright);
+    }
+
+    /* Responsive */
+    @media (max-width: 980px) {
+      .nav-links { display: none; }
+      .metrics-grid { grid-template-columns: repeat(2, 1fr); }
+      .metric-cell:nth-child(2) { border-right: none; }
+      .metric-cell:nth-child(1), .metric-cell:nth-child(2) { border-bottom: 1px solid var(--border-subtle); }
+      .features-grid, .ratings-grid, .dl-grid { grid-template-columns: repeat(2, 1fr); }
+    }
+
+    @media (max-width: 680px) {
+      section { padding: 62px 0; }
+      .hero { min-height: 88vh; padding: 106px 0 54px; }
+      .manifesto-box, .steps-panel { padding: 26px 22px; }
+      .chapters-grid, .gallery-grid, .features-grid, .ratings-grid, .dl-grid, .steps-list {
+        grid-template-columns: 1fr;
+      }
+      .metrics-grid { grid-template-columns: repeat(2, 1fr); }
+      .topbar-inner .btn-sm { display: none; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Top Navigation -->
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a href="#top" class="brand">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span>Rift's Promise</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="#story" data-i18n="nav_story">Story</a></li>
+        <li><a href="#chapters" data-i18n="nav_chapters">Chapters</a></li>
+        <li><a href="#features" data-i18n="nav_features">Features</a></li>
+        <li><a href="#gallery" data-i18n="nav_gallery">Gallery</a></li>
+        <li><a href="#editorial" data-i18n="nav_editorial">Editorial</a></li>
+        <li><a href="#install" data-i18n="nav_install">Install</a></li>
+      </ul>
+      <div class="nav-actions">
+        <div class="lang-toggle" role="group" aria-label="Language switcher">
+          <button type="button" class="lang-btn active" data-lang="en">EN</button>
+          <button type="button" class="lang-btn" data-lang="it">IT</button>
+        </div>
+        <a href="https://github.com/Castlevania666/DD2-Rifts-Promise/releases/download/v1.0.3/DD2_Rifts_Promise_v1.0.3_Fluffy.zip" class="btn btn-gold btn-sm" data-i18n="nav_dl">Download v1.0.3</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Cinematic Hero -->
+  <main id="top">
+    <section class="hero">
+      <div class="hero-bg">
+        <img src="media/cover.png" alt="Rift's Promise — Dragon's Dogma 2 Main Pawn Romance and Narrative Expansion" />
+      </div>
+      <div class="container hero-content">
+        <span class="eyebrow" data-i18n="hero_eyebrow">Dragon's Dogma 2 • Standalone Narrative Expansion • v1.0.3</span>
+        <h1>Rift's Promise</h1>
+        <p class="hero-subtitle" data-i18n="hero_subtitle">Main Pawn Romance &amp; Narrative Expansion</p>
+        <p class="hero-quote" data-i18n="hero_quote">“The difference between being destined to serve someone — and freely choosing to love them.”</p>
+        <div class="hero-cta">
+          <a href="https://github.com/Castlevania666/DD2-Rifts-Promise/releases/download/v1.0.3/DD2_Rifts_Promise_v1.0.3_Fluffy.zip" class="btn btn-gold" data-i18n="hero_btn_primary">Download v1.0.3 (.zip)</a>
+          <a href="https://github.com/Castlevania666/DD2-Rifts-Promise/releases/latest" class="btn btn-outline" target="_blank" rel="noopener" data-i18n="hero_btn_secondary">Releases &amp; SHA-256</a>
+        </div>
+        <div class="trust-row">
+          <span data-i18n="trust_1">REFramework Only</span>
+          <span data-i18n="trust_2">English &amp; Italiano</span>
+          <span data-i18n="trust_3">Standalone F7 Chronicle</span>
+          <span data-i18n="trust_4">Save-Safe &amp; NG+</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Scale Metrics Strip -->
+    <div class="metrics-strip">
+      <div class="container">
+        <div class="metrics-grid">
+          <div class="metric-cell">
+            <div class="metric-num">88</div>
+            <div class="metric-label" data-i18n="m1_label">Modular Lua Scripts</div>
+          </div>
+          <div class="metric-cell">
+            <div class="metric-num">41</div>
+            <div class="metric-label" data-i18n="m2_label">Moral Confrontations</div>
+          </div>
+          <div class="metric-cell">
+            <div class="metric-num">2,760</div>
+            <div class="metric-label" data-i18n="m3_label">Verified EN / IT Pages</div>
+          </div>
+          <div class="metric-cell">
+            <div class="metric-num">4 + 2</div>
+            <div class="metric-label" data-i18n="m4_label">Chapters &amp; Climax Routes</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Director's Manifesto -->
+    <section id="story">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker" data-i18n="story_kicker">The Vision</span>
+          <h2 data-i18n="story_title">A Companion With a Will of Their Own</h2>
+          <p data-i18n="story_lead">Your Main Pawn crosses worlds to bleed beside you. This expansion finally gives that bond memory, voice, agency, and lasting consequence.</p>
+        </div>
+        <div class="manifesto-box">
+          <p data-i18n="story_p1">In <em>Dragon's Dogma 2</em>, the vanilla game offers almost no space for your relationship with your Main Pawn to grow into something deeply personal. <strong>Rift's Promise</strong> transforms them from a silent combat asset into a true RPG companion shaped by your victories, your hesitations, and every choice along the road.</p>
+          <p data-i18n="story_p2">You may grow closer, keep promises, and build a genuine romance — or withdraw, hesitate, offer only friendship, or even part ways and later earn reconciliation. <strong>Friendship is never treated as an inferior ending, and love is never an automatic reward for finishing a quest.</strong> Your companion remembers what actually passed between you.</p>
+          <div class="manifesto-quote" data-i18n="story_quote">“In many RPGs, companion relationships sit beside the adventure. Here, the relationship itself becomes the adventure.”</div>
+        </div>
+      </div>
+    </section>
+
+    <div class="section-divider"></div>
+
+    <!-- The Four Chapters -->
+    <section id="chapters">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker" data-i18n="ch_kicker">Multi-Act Storyline</span>
+          <h2 data-i18n="ch_title">Four Chapters. Every Choice Remembered.</h2>
+          <p data-i18n="ch_lead">Tracked seamlessly in the built-in <strong>Pawn Chronicle</strong> (<code>F7</code>), with discreet timed countdown badges on 48-hour promises and zero external quest frameworks.</p>
+        </div>
+        <div class="chapters-grid">
+          <article class="chapter-card">
+            <span class="chapter-tag" data-i18n="ch1_tag">Chapter I • 48h Promise</span>
+            <h3 data-i18n="ch1_title">Nameless Village</h3>
+            <p data-i18n="ch1_desc">Follow fragments of a forgotten past to a quiet house where your Main Pawn first dares to ask what belongs to them beyond the Arisen's command.</p>
+          </article>
+          <article class="chapter-card">
+            <span class="chapter-tag" data-i18n="ch2_tag">Chapter II • 48h Promise</span>
+            <h3 data-i18n="ch2_title">Sacred Arbor</h3>
+            <p data-i18n="ch2_desc">Beneath the elven canopy, share a quiet turning point and a meaningful gift where unspoken devotion first begins to take shape.</p>
+          </article>
+          <article class="chapter-card">
+            <span class="chapter-tag" data-i18n="ch3_tag">Chapter III • 48h Promise</span>
+            <h3 data-i18n="ch3_title">Harve</h3>
+            <p data-i18n="ch3_desc">Standing where the broken tower meets the sea, decide whether what you share is duty, friendship, or a promise worth risking a future for.</p>
+          </article>
+          <article class="chapter-card climax">
+            <span class="chapter-tag" data-i18n="ch4_tag">Chapter IV • Climax</span>
+            <h3 data-i18n="ch4_title">Medusa &amp; The Choice</h3>
+            <p data-i18n="ch4_desc">Confront the cavern of stone in Battahl and face the weight of every choice you made — through the full romantic ordeal or an autonomous alternate path where your Pawn departs on their own terms.</p>
+            <div class="route-pills">
+              <span class="pill crimson" data-i18n="ch4_route_a">Route A — Devotion &amp; Rescue</span>
+              <span class="pill" data-i18n="ch4_route_b">Route B — Autonomous Path</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <div class="section-divider"></div>
+
+    <!-- Six Core Features -->
+    <section id="features">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker" data-i18n="feat_kicker">Core Systems</span>
+          <h2 data-i18n="feat_title">Engineered to Feel Indistinguishable From Base DD2</h2>
+          <p data-i18n="feat_lead">No cluttered menus. No out-of-character gimmicks. Every system honors the tone, pacing, and immersion of Vermund and Battahl.</p>
+        </div>
+        <div class="features-grid">
+          <article class="feature-card">
+            <div class="feature-icon">I</div>
+            <h3 data-i18n="f1_title">Dynamic Combat Affinity</h3>
+            <p data-i18n="f1_desc">Organic bond growth driven by rescues, grab breaks, large monster kills, and prolonged hardships — plus gradual inactivity decay and an independent toggle.</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-icon">II</div>
+            <h3 data-i18n="f2_title">Standalone F7 Pawn Chronicle</h3>
+            <p data-i18n="f2_desc">Keyboard-first reader (<code>F7</code>, <code>↑/↓</code>) with discreet <code>[TIMED HHh MMm]</code> countdown badges, centered HUD banners, and Radial Wheel <em>Quest Journal</em> access. Zero <code>QuestLogManager</code> hooks.</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-icon">III</div>
+            <h3 data-i18n="f3_title">41 Moral Confrontations</h3>
+            <p data-i18n="f3_desc">2,208 verified EN/IT dialogue sequences tied to key Main Quest decisions, across five emotional tiers with full Arisen &amp; Pawn gender adaptation.</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-icon">IV</div>
+            <h3 data-i18n="f4_title">Procedural FK/IK Intimacy</h3>
+            <p data-i18n="f4_desc">Contextual Radial Wheel, spontaneous Pawn-initiated moments, custom embraces and kisses with live height/lip alignment, auto-sheathing, <em>Bridal Carry</em> &amp; <em>Free Hug</em>.</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-icon">V</div>
+            <h3 data-i18n="f5_title">Mother's Promise &amp; Power of Love</h3>
+            <p data-i18n="f5_desc">Earn a bespoke keepsake ring with custom native artwork and unlock the lore-friendly <em>Power of Love</em> blessing reducing Loss Gauge buildup in combat.</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-icon">VI</div>
+            <h3 data-i18n="f6_title">Endgame &amp; New Game Plus</h3>
+            <p data-i18n="f6_desc">Full narrative continuity in Norgan (Dark World) and the Unmoored World, cold-boot SaveSync alignment, and clean, reversible campaign transitions into NG+.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <div class="section-divider"></div>
+
+    <!-- In-Game Gallery -->
+    <section id="gallery">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker" data-i18n="gal_kicker">In-Game Showcase</span>
+          <h2 data-i18n="gal_title">Captured Live in Vermund &amp; Battahl</h2>
+          <p data-i18n="gal_lead">Click any screenshot to inspect it in fullscreen.</p>
+        </div>
+        <div class="gallery-grid">
+          <figure class="gallery-card" data-lightbox="media/radial_wheel.png" data-caption-en="Contextual Radial Wheel — Affinity, Talk, Gifts &amp; Quest Journal (zero override on single option)." data-caption-it="Ruota Radiale contestuale — Affinità, Conversa, Doni e Diario Missioni (zero override con opzione singola).">
+            <div class="gallery-img-wrap">
+              <img src="media/radial_wheel.png" alt="Contextual Radial Wheel in Dragon's Dogma 2 showing Affinity, Talk, Gifts and Quest Journal" loading="lazy" />
+            </div>
+            <figcaption class="gallery-caption">
+              <h4 data-i18n="g1_title">Contextual Radial Wheel</h4>
+              <p data-i18n="g1_desc">Seamless access to gifts, moral topics, affection, and Quest Journal in camps, taverns, and homes.</p>
+            </figcaption>
+          </figure>
+          <figure class="gallery-card" data-lightbox="media/pawn_chronicle.jpg" data-caption-en="Standalone Pawn Chronicle (F7) — keyboard-first chapter browser with timed countdown badges in EN &amp; IT." data-caption-it="Cronaca della Pedina standalone (F7) — lettore da tastiera con badge [A TEMPO] e countdown in IT &amp; EN.">
+            <div class="gallery-img-wrap">
+              <img src="media/pawn_chronicle.jpg" alt="Standalone Pawn Chronicle quest journal overlay opened with F7" loading="lazy" />
+            </div>
+            <figcaption class="gallery-caption">
+              <h4 data-i18n="g2_title">Standalone Pawn Chronicle (F7)</h4>
+              <p data-i18n="g2_desc">Keyboard-first chapter reader with discreet <code>[TIMED HHh MMm]</code> countdown badges and full EN/IT parity.</p>
+            </figcaption>
+          </figure>
+          <figure class="gallery-card" data-lightbox="media/warm_embrace.png" data-caption-en="Spontaneous Warm Embrace — custom procedural FK/IK alignment across any Arisen and Pawn proportions." data-caption-it="Abbraccio caloroso spontaneo — allineamento procedurale FK/IK per qualsiasi proporzione di Arisen e Pedina.">
+            <div class="gallery-img-wrap">
+              <img src="media/warm_embrace.png" alt="Spontaneous Warm Embrace with Main Pawn in Dragon's Dogma 2" loading="lazy" />
+            </div>
+            <figcaption class="gallery-caption">
+              <h4 data-i18n="g3_title">Spontaneous Warm Embrace</h4>
+              <p data-i18n="g3_desc">Natural physical affection during quiet evenings at camp, in inns, and inside private homes.</p>
+            </figcaption>
+          </figure>
+          <figure class="gallery-card" data-lightbox="media/romantic_kiss.png" data-caption-en="Procedural Romantic Kiss — live bone alignment, lip-servo fitting, and automatic weapon sheathing." data-caption-it="Bacio romantico procedurale — allineamento osseo live, lip-servo e rinfodero automatico delle armi.">
+            <div class="gallery-img-wrap">
+              <img src="media/romantic_kiss.png" alt="Procedural Romantic Kiss animation with Main Pawn in Dragon's Dogma 2" loading="lazy" />
+            </div>
+            <figcaption class="gallery-caption">
+              <h4 data-i18n="g4_title">Procedural Romantic Kiss</h4>
+              <p data-i18n="g4_desc">Exclusive to the Romance ending, featuring live height fitting and natural post-dialogue transitions.</p>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <div class="section-divider"></div>
+
+    <!-- Editorial Quality -->
+    <section id="editorial">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker" data-i18n="ed_kicker">Creative Direction</span>
+          <h2 data-i18n="ed_title">Narrative Quality &amp; Scale Assessment</h2>
+          <p data-i18n="ed_lead">Evaluated prior to release freeze across eleven narrative, structural, and technical-integration pillars.</p>
+        </div>
+        <div class="score-banner">
+          <div class="score-big">9.2<span> / 10</span></div>
+          <div class="score-sub" data-i18n="ed_overall">Overall Internal Editorial Assessment</div>
+          <div class="score-note" data-i18n="ed_disclaimer">Internal qualitative development assessment — not an external review score.</div>
+        </div>
+        <div class="ratings-grid">
+          <div class="rating-card"><div class="rating-top"><span class="rating-name" data-i18n="r1_n">Main Pawn Identity</span><span class="rating-val">9.5 / 10</span></div><div class="rating-bar"><div style="width:95%"></div></div><p class="rating-desc" data-i18n="r1_d">Distinct history, Rift memories, and lore-faithful initiative across Romance and Friendship.</p></div>
+          <div class="rating-card"><div class="rating-top"><span class="rating-name" data-i18n="r2_n">Romantic Progression</span><span class="rating-val">9.5 / 10</span></div><div class="rating-bar"><div style="width:95%"></div></div><p class="rating-desc" data-i18n="r2_d">Multi-chapter arc, interludes, thresholds, confidences, and natural gameplay pacing.</p></div>
+          <div class="rating-card"><div class="rating-top"><span class="rating-name" data-i18n="r3_n">Emotional Depth</span><span class="rating-val">9.5 / 10</span></div><div class="rating-bar"><div style="width:95%"></div></div><p class="rating-desc" data-i18n="r3_d">Freely chosen love fulfilled across keepsakes, trials, breakups, and post-cataclysm vows.</p></div>
+          <div class="rating-card"><div class="rating-top"><span class="rating-name" data-i18n="r4_n">English &amp; Italian Parity</span><span class="rating-val">9.5 / 10</span></div><div class="rating-bar"><div style="width:95%"></div></div><p class="rating-desc" data-i18n="r4_d">2,760 verified pages with dynamic Pawn names and full Arisen/Pawn gender adaptation.</p></div>
+          <div class="rating-card"><div class="rating-top"><span class="rating-name" data-i18n="r5_n">Endgame &amp; Persistence</span><span class="rating-val">9.5 / 10</span></div><div class="rating-bar"><div style="width:95%"></div></div><p class="rating-desc" data-i18n="r5_d">Dark World &amp; Unmoored World continuity, cold-boot SaveSync, and NG+ support.</p></div>
+          <div class="rating-card"><div class="rating-top"><span class="rating-name" data-i18n="r6_n">Medusa Antagonist</span><span class="rating-val">9.0 / 10</span></div><div class="rating-bar"><div style="width:90%"></div></div><p class="rating-desc" data-i18n="r6_d">Lucid, cruel, deeply aware of Pawn nature, with route-specific confrontational nuances.</p></div>
+          <div class="rating-card"><div class="rating-top"><span class="rating-name" data-i18n="r7_n">Player Freedom</span><span class="rating-val">9.0 / 10</span></div><div class="rating-bar"><div style="width:90%"></div></div><p class="rating-desc" data-i18n="r7_d">Caution, skepticism, refusal, breakup, and earned reconciliation always honored.</p></div>
+          <div class="rating-card"><div class="rating-top"><span class="rating-name" data-i18n="r8_n">Primary Route (A)</span><span class="rating-val">9.0 / 10</span></div><div class="rating-bar"><div style="width:90%"></div></div><p class="rating-desc" data-i18n="r8_d">Rest triggers, ambush encounter, rescue sequence, and Harve resolution tightly aligned.</p></div>
+          <div class="rating-card"><div class="rating-top"><span class="rating-name" data-i18n="r9_n">Alternate Route (B)</span><span class="rating-val">9.0 / 10</span></div><div class="rating-bar"><div style="width:90%"></div></div><p class="rating-desc" data-i18n="r9_d">Self-contained autonomous arc coherent even without prior romance chapters.</p></div>
+          <div class="rating-card"><div class="rating-top"><span class="rating-name" data-i18n="r10_n">Moral Confrontations</span><span class="rating-val">9.0 / 10</span></div><div class="rating-bar"><div style="width:90%"></div></div><p class="rating-desc" data-i18n="r10_d">41 Main Quest reflections (2,208 sequences) preserving choice memory into Endgame.</p></div>
+          <div class="rating-card"><div class="rating-top"><span class="rating-name" data-i18n="r11_n">Daily Interactions</span><span class="rating-val">9.0 / 10</span></div><div class="rating-bar"><div style="width:90%"></div></div><p class="rating-desc" data-i18n="r11_d">Radial wheel, spontaneous initiative, hugs, kisses, gifts, and Power of Love buff.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <div class="section-divider"></div>
+
+    <!-- Installation & Official Downloads -->
+    <section id="install">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker" data-i18n="inst_kicker">First-Time Setup</span>
+          <h2 data-i18n="inst_title">Ready to Play in Under 3 Minutes</h2>
+          <p data-i18n="inst_lead">Only REFramework is required. Zero external quest libraries, animation packs, or third-party script cores.</p>
+        </div>
+
+        <div class="dl-grid">
+          <div class="dl-card">
+            <div>
+              <span class="dl-badge" data-i18n="dl1_badge">Step 1 • Required</span>
+              <h3>REFramework</h3>
+              <p data-i18n="dl1_desc">The core scripting runtime for Dragon's Dogma 2. Extract <strong>only <code>dinput8.dll</code></strong> into your game folder (next to <code>DD2.exe</code>).</p>
+            </div>
+            <div class="dl-links">
+              <a href="https://github.com/praydog/REFramework/releases" target="_blank" rel="noopener" class="btn btn-outline btn-sm" data-i18n="dl1_btn1">Official Releases (GitHub)</a>
+              <a href="https://github.com/praydog/REFramework-nightly/releases" target="_blank" rel="noopener" class="btn btn-outline btn-sm" data-i18n="dl1_btn2">Nightly Builds (Post-Patch)</a>
+            </div>
+          </div>
+
+          <div class="dl-card">
+            <div>
+              <span class="dl-badge" data-i18n="dl2_badge">Step 2 • Recommended</span>
+              <h3>Fluffy Mod Manager</h3>
+              <p data-i18n="dl2_desc">Clean one-click install and uninstall manager. Extract outside <code>Program Files</code>, open <code>modmanager.exe</code>, and select Dragon's Dogma 2.</p>
+            </div>
+            <div class="dl-links">
+              <a href="https://fluffyquack.com/tools/modmanager.zip" target="_blank" rel="noopener" class="btn btn-outline btn-sm" data-i18n="dl2_btn1">Direct Download (modmanager.zip)</a>
+              <a href="https://www.nexusmods.com/site/mods/818" target="_blank" rel="noopener" class="btn btn-outline btn-sm" data-i18n="dl2_btn2">Nexus Mods Mirror</a>
+            </div>
+          </div>
+
+          <div class="dl-card primary">
+            <div>
+              <span class="dl-badge" data-i18n="dl3_badge">Step 3 • This Expansion</span>
+              <h3>Rift's Promise v1.0.3</h3>
+              <p data-i18n="dl3_desc">91 verified files with full EN/IT localization and SHA-256 integrity manifest. Drop directly into Fluffy Mod Manager or extract manually.</p>
+            </div>
+            <div class="dl-links">
+              <a href="https://github.com/Castlevania666/DD2-Rifts-Promise/releases/download/v1.0.3/DD2_Rifts_Promise_v1.0.3_Fluffy.zip" class="btn btn-gold btn-sm" data-i18n="dl3_btn1">Download v1.0.3 Fluffy .zip</a>
+              <a href="https://github.com/Castlevania666/DD2-Rifts-Promise/releases/download/v1.0.3/MANIFEST_v1.0.3_SHA256.json" class="btn btn-outline btn-sm" data-i18n="dl3_btn2">Verify SHA-256 Manifest</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="steps-panel">
+          <div class="warning-banner" data-i18n="warn_zip">
+            <strong>Important:</strong> On GitHub, <strong>do NOT click</strong> the green <code>Code → Download ZIP</code> button — always download <code>DD2_Rifts_Promise_v1.0.3_Fluffy.zip</code> from the button above or from <strong>Releases → Latest</strong>.
+          </div>
+          <ol class="steps-list">
+            <li class="step-item">
+              <div class="step-num">1</div>
+              <div>
+                <h4 data-i18n="s1_t">Install REFramework</h4>
+                <p data-i18n="s1_d">Extract only <code>dinput8.dll</code> beside <code>DD2.exe</code> (typically <code>Steam\steamapps\common\Dragons Dogma 2\</code>).</p>
+              </div>
+            </li>
+            <li class="step-item">
+              <div class="step-num">2</div>
+              <div>
+                <h4 data-i18n="s2_t">Enable the Mod</h4>
+                <p data-i18n="s2_d">Drag <code>DD2_Rifts_Promise_v1.0.3_Fluffy.zip</code> into Fluffy Mod Manager, refresh, and toggle ON (or extract <code>reframework/</code> &amp; <code>natives/</code> next to <code>DD2.exe</code>).</p>
+              </div>
+            </li>
+            <li class="step-item">
+              <div class="step-num">3</div>
+              <div>
+                <h4 data-i18n="s3_t">Cold Boot &amp; Language</h4>
+                <p data-i18n="s3_d">Launch the game from scratch. Press <code>Insert</code> → <strong>Script Generated UI</strong> → <strong>Romance Affinity v1.0.3</strong> to choose <strong>English / Italiano</strong>.</p>
+              </div>
+            </li>
+            <li class="step-item">
+              <div class="step-num">4</div>
+              <div>
+                <h4 data-i18n="s4_t">Open the Pawn Chronicle</h4>
+                <p data-i18n="s4_d">Press <code>F7</code> anytime in gameplay (browse chapters with <code>↑ / ↓</code>). Need help? Export diagnostics and open a thread on <a href="https://github.com/Castlevania666/DD2-Rifts-Promise/discussions" target="_blank" rel="noopener">GitHub Discussions</a>.</p>
+              </div>
+            </li>
+          </ol>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Fullscreen Lightbox -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Screenshot viewer">
+    <button type="button" class="lightbox-close" id="lightboxClose" aria-label="Close">&times;</button>
+    <div class="lightbox-inner">
+      <img id="lightboxImg" src="" alt="" />
+      <p class="lightbox-caption" id="lightboxCaption"></p>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container footer-inner">
+      <div class="footer-copy">
+        <strong>Rift's Promise</strong> — Copyright &copy; 2026 <strong>Castlevania666</strong>. <span data-i18n="footer_rights">All Rights Reserved.</span>
+      </div>
+      <nav class="footer-links" aria-label="Project links">
+        <a href="https://github.com/Castlevania666/DD2-Rifts-Promise" target="_blank" rel="noopener">GitHub Repository</a>
+        <a href="https://github.com/Castlevania666/DD2-Rifts-Promise/releases/latest" target="_blank" rel="noopener">Releases (v1.0.3)</a>
+        <a href="https://github.com/Castlevania666/DD2-Rifts-Promise/discussions" target="_blank" rel="noopener">Discussions</a>
+        <a href="https://github.com/Castlevania666/DD2-Rifts-Promise/issues" target="_blank" rel="noopener">Issues &amp; Bug Reports</a>
+        <a href="https://github.com/Castlevania666/DD2-Rifts-Promise/blob/main/LICENSE" target="_blank" rel="noopener">License</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      const I18N = {
+        en: {
+          nav_story: "Story", nav_chapters: "Chapters", nav_features: "Features",
+          nav_gallery: "Gallery", nav_editorial: "Editorial", nav_install: "Install",
+          nav_dl: "Download v1.0.3",
+          hero_eyebrow: "Dragon's Dogma 2 • Standalone Narrative Expansion • v1.0.3",
+          hero_subtitle: "Main Pawn Romance & Narrative Expansion",
+          hero_quote: "“The difference between being destined to serve someone — and freely choosing to love them.”",
+          hero_btn_primary: "Download v1.0.3 (.zip)",
+          hero_btn_secondary: "Releases & SHA-256",
+          trust_1: "REFramework Only", trust_2: "English & Italiano",
+          trust_3: "Standalone F7 Chronicle", trust_4: "Save-Safe & NG+",
+          m1_label: "Modular Lua Scripts", m2_label: "Moral Confrontations",
+          m3_label: "Verified EN / IT Pages", m4_label: "Chapters & Climax Routes",
+          story_kicker: "The Vision",
+          story_title: "A Companion With a Will of Their Own",
+          story_lead: "Your Main Pawn crosses worlds to bleed beside you. This expansion finally gives that bond memory, voice, agency, and lasting consequence.",
+          story_p1: "In <em>Dragon's Dogma 2</em>, the vanilla game offers almost no space for your relationship with your Main Pawn to grow into something deeply personal. <strong>Rift's Promise</strong> transforms them from a silent combat asset into a true RPG companion shaped by your victories, your hesitations, and every choice along the road.",
+          story_p2: "You may grow closer, keep promises, and build a genuine romance — or withdraw, hesitate, offer only friendship, or even part ways and later earn reconciliation. <strong>Friendship is never treated as an inferior ending, and love is never an automatic reward for finishing a quest.</strong> Your companion remembers what actually passed between you.",
+          story_quote: "“In many RPGs, companion relationships sit beside the adventure. Here, the relationship itself becomes the adventure.”",
+          ch_kicker: "Multi-Act Storyline",
+          ch_title: "Four Chapters. Every Choice Remembered.",
+          ch_lead: "Tracked seamlessly in the built-in <strong>Pawn Chronicle</strong> (<code>F7</code>), with discreet timed countdown badges on 48-hour promises and zero external quest frameworks.",
+          ch1_tag: "Chapter I • 48h Promise", ch1_title: "Nameless Village",
+          ch1_desc: "Follow fragments of a forgotten past to a quiet house where your Main Pawn first dares to ask what belongs to them beyond the Arisen's command.",
+          ch2_tag: "Chapter II • 48h Promise", ch2_title: "Sacred Arbor",
+          ch2_desc: "Beneath the elven canopy, share a quiet turning point and a meaningful gift where unspoken devotion first begins to take shape.",
+          ch3_tag: "Chapter III • 48h Promise", ch3_title: "Harve",
+          ch3_desc: "Standing where the broken tower meets the sea, decide whether what you share is duty, friendship, or a promise worth risking a future for.",
+          ch4_tag: "Chapter IV • Climax", ch4_title: "Medusa & The Choice",
+          ch4_desc: "Confront the cavern of stone in Battahl and face the weight of every choice you made — through the full romantic ordeal or an autonomous alternate path where your Pawn departs on their own terms.",
+          ch4_route_a: "Route A — Devotion & Rescue", ch4_route_b: "Route B — Autonomous Path",
+          feat_kicker: "Core Systems",
+          feat_title: "Engineered to Feel Indistinguishable From Base DD2",
+          feat_lead: "No cluttered menus. No out-of-character gimmicks. Every system honors the tone, pacing, and immersion of Vermund and Battahl.",
+          f1_title: "Dynamic Combat Affinity",
+          f1_desc: "Organic bond growth driven by rescues, grab breaks, large monster kills, and prolonged hardships — plus gradual inactivity decay and an independent toggle.",
+          f2_title: "Standalone F7 Pawn Chronicle",
+          f2_desc: "Keyboard-first reader (<code>F7</code>, <code>↑/↓</code>) with discreet <code>[TIMED HHh MMm]</code> countdown badges, centered HUD banners, and Radial Wheel <em>Quest Journal</em> access. Zero <code>QuestLogManager</code> hooks.",
+          f3_title: "41 Moral Confrontations",
+          f3_desc: "2,208 verified EN/IT dialogue sequences tied to key Main Quest decisions, across five emotional tiers with full Arisen & Pawn gender adaptation.",
+          f4_title: "Procedural FK/IK Intimacy",
+          f4_desc: "Contextual Radial Wheel, spontaneous Pawn-initiated moments, custom embraces and kisses with live height/lip alignment, auto-sheathing, <em>Bridal Carry</em> &amp; <em>Free Hug</em>.",
+          f5_title: "Mother's Promise & Power of Love",
+          f5_desc: "Earn a bespoke keepsake ring with custom native artwork and unlock the lore-friendly <em>Power of Love</em> blessing reducing Loss Gauge buildup in combat.",
+          f6_title: "Endgame & New Game Plus",
+          f6_desc: "Full narrative continuity in Norgan (Dark World) and the Unmoored World, cold-boot SaveSync alignment, and clean, reversible campaign transitions into NG+.",
+          gal_kicker: "In-Game Showcase",
+          gal_title: "Captured Live in Vermund & Battahl",
+          gal_lead: "Click any screenshot to inspect it in fullscreen.",
+          g1_title: "Contextual Radial Wheel", g1_desc: "Seamless access to gifts, moral topics, affection, and Quest Journal in camps, taverns, and homes.",
+          g2_title: "Standalone Pawn Chronicle (F7)", g2_desc: "Keyboard-first chapter reader with discreet <code>[TIMED HHh MMm]</code> countdown badges and full EN/IT parity.",
+          g3_title: "Spontaneous Warm Embrace", g3_desc: "Natural physical affection during quiet evenings at camp, in inns, and inside private homes.",
+          g4_title: "Procedural Romantic Kiss", g4_desc: "Exclusive to the Romance ending, featuring live height fitting and natural post-dialogue transitions.",
+          ed_kicker: "Creative Direction",
+          ed_title: "Narrative Quality & Scale Assessment",
+          ed_lead: "Evaluated prior to release freeze across eleven narrative, structural, and technical-integration pillars.",
+          ed_overall: "Overall Internal Editorial Assessment",
+          ed_disclaimer: "Internal qualitative development assessment — not an external review score.",
+          r1_n: "Main Pawn Identity", r1_d: "Distinct history, Rift memories, and lore-faithful initiative across Romance and Friendship.",
+          r2_n: "Romantic Progression", r2_d: "Multi-chapter arc, interludes, thresholds, confidences, and natural gameplay pacing.",
+          r3_n: "Emotional Depth", r3_d: "Freely chosen love fulfilled across keepsakes, trials, breakups, and post-cataclysm vows.",
+          r4_n: "English & Italian Parity", r4_d: "2,760 verified pages with dynamic Pawn names and full Arisen/Pawn gender adaptation.",
+          r5_n: "Endgame & Persistence", r5_d: "Dark World & Unmoored World continuity, cold-boot SaveSync, and NG+ support.",
+          r6_n: "Medusa Antagonist", r6_d: "Lucid, cruel, deeply aware of Pawn nature, with route-specific confrontational nuances.",
+          r7_n: "Player Freedom", r7_d: "Caution, skepticism, refusal, breakup, and earned reconciliation always honored.",
+          r8_n: "Primary Route (A)", r8_d: "Rest triggers, ambush encounter, rescue sequence, and Harve resolution tightly aligned.",
+          r9_n: "Alternate Route (B)", r9_d: "Self-contained autonomous arc coherent even without prior romance chapters.",
+          r10_n: "Moral Confrontations", r10_d: "41 Main Quest reflections (2,208 sequences) preserving choice memory into Endgame.",
+          r11_n: "Daily Interactions", r11_d: "Radial wheel, spontaneous initiative, hugs, kisses, gifts, and Power of Love buff.",
+          inst_kicker: "First-Time Setup",
+          inst_title: "Ready to Play in Under 3 Minutes",
+          inst_lead: "Only REFramework is required. Zero external quest libraries, animation packs, or third-party script cores.",
+          dl1_badge: "Step 1 • Required", dl1_desc: "The core scripting runtime for Dragon's Dogma 2. Extract <strong>only <code>dinput8.dll</code></strong> into your game folder (next to <code>DD2.exe</code>).",
+          dl1_btn1: "Official Releases (GitHub)", dl1_btn2: "Nightly Builds (Post-Patch)",
+          dl2_badge: "Step 2 • Recommended", dl2_desc: "Clean one-click install and uninstall manager. Extract outside <code>Program Files</code>, open <code>modmanager.exe</code>, and select Dragon's Dogma 2.",
+          dl2_btn1: "Direct Download (modmanager.zip)", dl2_btn2: "Nexus Mods Mirror",
+          dl3_badge: "Step 3 • This Expansion", dl3_desc: "91 verified files with full EN/IT localization and SHA-256 integrity manifest. Drop directly into Fluffy Mod Manager or extract manually.",
+          dl3_btn1: "Download v1.0.3 Fluffy .zip", dl3_btn2: "Verify SHA-256 Manifest",
+          warn_zip: "<strong>Important:</strong> On GitHub, <strong>do NOT click</strong> the green <code>Code → Download ZIP</code> button — always download <code>DD2_Rifts_Promise_v1.0.3_Fluffy.zip</code> from the button above or from <strong>Releases → Latest</strong>.",
+          s1_t: "Install REFramework", s1_d: "Extract only <code>dinput8.dll</code> beside <code>DD2.exe</code> (typically <code>Steam\\steamapps\\common\\Dragons Dogma 2\\</code>).",
+          s2_t: "Enable the Mod", s2_d: "Drag <code>DD2_Rifts_Promise_v1.0.3_Fluffy.zip</code> into Fluffy Mod Manager, refresh, and toggle ON (or extract <code>reframework/</code> &amp; <code>natives/</code> next to <code>DD2.exe</code>).",
+          s3_t: "Cold Boot & Language", s3_d: "Launch the game from scratch. Press <code>Insert</code> → <strong>Script Generated UI</strong> → <strong>Romance Affinity v1.0.3</strong> to choose <strong>English / Italiano</strong>.",
+          s4_t: "Open the Pawn Chronicle", s4_d: "Press <code>F7</code> anytime in gameplay (browse chapters with <code>↑ / ↓</code>). Need help? Export diagnostics and open a thread on <a href=\"https://github.com/Castlevania666/DD2-Rifts-Promise/discussions\" target=\"_blank\" rel=\"noopener\">GitHub Discussions</a>.",
+          footer_rights: "All Rights Reserved."
+        },
+        it: {
+          nav_story: "Storia", nav_chapters: "Capitoli", nav_features: "Sistemi",
+          nav_gallery: "Galleria", nav_editorial: "Qualità", nav_install: "Installa",
+          nav_dl: "Scarica v1.0.3",
+          hero_eyebrow: "Dragon's Dogma 2 • Espansione Narrativa Standalone • v1.0.3",
+          hero_subtitle: "Espansione Romance & Narrativa per la Pedina Principale",
+          hero_quote: "“La differenza tra essere destinati a servire qualcuno — e scegliere liberamente di amarlo.”",
+          hero_btn_primary: "Scarica v1.0.3 (.zip)",
+          hero_btn_secondary: "Releases & SHA-256",
+          trust_1: "Solo REFramework", trust_2: "Italiano & English",
+          trust_3: "Cronaca F7 Standalone", trust_4: "Save-Safe & NG+",
+          m1_label: "Script Lua Modulari", m2_label: "Confronti Morali",
+          m3_label: "Pagine IT / EN Verificate", m4_label: "Capitoli & Percorsi Finali",
+          story_kicker: "La Visione",
+          story_title: "Una Compagna Con una Volontà Propria",
+          story_lead: "La tua Pedina principale attraversa i mondi per sanguinare al tuo fianco. Questa espansione dà finalmente a quel legame memoria, voce, iniziativa e conseguenze reali.",
+          story_p1: "In <em>Dragon's Dogma 2</em> il gioco base lascia pochissimo spazio affinché il rapporto con la tua Pedina diventi qualcosa di profondamente personale. <strong>Rift's Promise</strong> la trasforma da semplice pedina da combattimento in una vera compagna RPG plasmata dalle tue vittorie, dalle tue esitazioni e da ogni scelta lungo il cammino.",
+          story_p2: "Puoi avvicinarti, mantenere le promesse e costruire un vero amore — oppure fermarti, esitare, scegliere un'amicizia sincera, o perfino separarti e poi riconciliarti. <strong>L'amicizia non è mai un finale inferiore, e l'amore non è mai una ricompensa automatica di fine quest.</strong> I personaggi ricordano davvero ciò che è successo tra voi.",
+          story_quote: "“In molti RPG le relazioni sono un extra accanto all'avventura. Qui, la relazione stessa diventa l'avventura.”",
+          ch_kicker: "Trama in Quattro Atti",
+          ch_title: "Quattro Capitoli. Ogni Scelta Ricordata.",
+          ch_lead: "Tracciata nella <strong>Cronaca della Pedina</strong> integrata (<code>F7</code>), con badge discreti a tempo sulle promesse di 48 ore e zero framework esterni.",
+          ch1_tag: "Capitolo I • Promessa 48h", ch1_title: "Villaggio senza nome",
+          ch1_desc: "Segui i frammenti di un passato dimenticato fino a una casa silenziosa, dove la tua Pedina osa chiedersi per la prima volta cosa le appartenga oltre il volere dell'Arisen.",
+          ch2_tag: "Capitolo II • Promessa 48h", ch2_title: "Selva Sacra",
+          ch2_desc: "Sotto le fronde degli elfi, condividi un punto di svolta silenzioso e un dono sincero in cui un legame ancora inespresso inizia a prendere forma.",
+          ch3_tag: "Capitolo III • Promessa 48h", ch3_title: "Harve",
+          ch3_desc: "Davanti al mare e alla torre spezzata, decidi se ciò che condividete è dovere, amicizia o una promessa per cui vale la pena rischiare il futuro.",
+          ch4_tag: "Capitolo IV • Climax", ch4_title: "Medusa e la Scelta",
+          ch4_desc: "Affronta la caverna di pietra a Battahl e le conseguenze di ogni tua scelta — lungo la prova romantica completa o il percorso alternativo autonomo in cui la Pedina agisce per conto proprio.",
+          ch4_route_a: "Percorso A — Devozione e Salvataggio", ch4_route_b: "Percorso B — Via Autonoma",
+          feat_kicker: "Sistemi Principali",
+          feat_title: "Progettata per Sembrare Parte del Gioco Base",
+          feat_lead: "Nessun menu invasivo. Nessuna trovata fuori dal lore. Ogni sistema rispetta il tono, il ritmo e l'immersione di Vermund e Battahl.",
+          f1_title: "Affinità Dinamica da Combattimento",
+          f1_desc: "Crescita organica guidata da salvataggi, liberazione da prese, mostri grandi abbattuti e sfide prolungate — con decadimento graduale e toggle indipendente.",
+          f2_title: "Cronaca della Pedina F7 Standalone",
+          f2_desc: "Lettore da tastiera (<code>F7</code>, <code>↑/↓</code>) con badge discreti <code>[A TEMPO HHh MMm]</code>, banner HUD centrati e voce <em>Diario Missioni</em> sulla ruota radiale. Zero hook su <code>QuestLogManager</code>.",
+          f3_title: "41 Confronti Morali",
+          f3_desc: "2.208 sequenze IT/EN verificate legate alle decisioni della quest principale, su cinque livelli emotivi con adattamento completo al genere di Arisen e Pedina.",
+          f4_title: "Intimità Procedurale FK/IK",
+          f4_desc: "Ruota radiale contestuale, iniziativa spontanea della Pedina, abbracci e baci procedurali con allineamento altezza/labbra live, rinfodero armi, <em>Bridal Carry</em> e <em>Free Hug</em>.",
+          f5_title: "Promessa della Madre & Potere dell'Amore",
+          f5_desc: "Ottieni un anello ricordo con artwork nativo dedicato e sblocca la benedizione <em>Potere dell'Amore</em>, che riduce l'accumulo della barra perdite in combattimento.",
+          f6_title: "Endgame & New Game Plus",
+          f6_desc: "Continuità narrativa completa a Norgan (Dark World) e nell'Unmoored World, allineamento SaveSync al Cold Boot e transizione pulita in New Game Plus.",
+          gal_kicker: "Galleria In-Game",
+          gal_title: "Catturato Live tra Vermund e Battahl",
+          gal_lead: "Clicca qualsiasi screenshot per ingrandirlo a schermo intero.",
+          g1_title: "Ruota Radiale Contestuale", g1_desc: "Accesso rapido a doni, riflessioni morali, gesti d'affetto e Diario Missioni in accampamenti, locande e case.",
+          g2_title: "Cronaca della Pedina (F7)", g2_desc: "Lettore da tastiera con badge discreti <code>[A TEMPO HHh MMm]</code>, countdown cromatico e parità IT/EN.",
+          g3_title: "Abbraccio Caloroso Spontaneo", g3_desc: "Affetto fisico naturale durante le serate tranquille al campo, nelle locande e nelle abitazioni private.",
+          g4_title: "Bacio Romantico Procedurale", g4_desc: "Esclusivo del finale Romance, con adattamento altezze in tempo reale e transizioni post-dialogo fluide.",
+          ed_kicker: "Direzione Creativa",
+          ed_title: "Valutazione Qualità Narrativa e Tecnica",
+          ed_lead: "Revisione qualitativa interna condotta prima del freeze su undici pilastri narrativi e di integrazione.",
+          ed_overall: "Valutazione Editoriale Interna Complessiva",
+          ed_disclaimer: "Valutazione qualitativa interna di sviluppo — non una recensione esterna.",
+          r1_n: "Identità della Pedina", r1_d: "Storia personale distinta, memorie della Faglia e iniziativa coerente con il lore.",
+          r2_n: "Progressione Romantica", r2_d: "Arco multi-capitolo, interludi, soglie, confidenze e ritmo di gioco naturale.",
+          r3_n: "Profondità Emotiva", r3_d: "Amore scelto liberamente tra ricordi, prove, separazioni e promesse post-cataclisma.",
+          r4_n: "Parità Italiano & Inglese", r4_d: "2.760 pagine verificate con nome dinamico e adattamento completo al genere.",
+          r5_n: "Endgame & Persistenza", r5_d: "Continuità Dark World e Unmoored World, SaveSync al Cold Boot e supporto NG+.",
+          r6_n: "Antagonista (Medusa)", r6_d: "Lucida, crudele e consapevole della natura delle Pedine, distinta per ogni percorso.",
+          r7_n: "Libertà del Giocatore", r7_d: "Prudenza, scetticismo, rifiuto, separazione e riconciliazione sempre rispettati.",
+          r8_n: "Percorso Principale (A)", r8_d: "Trigger di riposo, imboscata, salvataggio e finale a Harve perfettamente allineati.",
+          r9_n: "Percorso Alternativo (B)", r9_d: "Arco autonomo coerente anche senza capitoli romantici precedenti.",
+          r10_n: "Confronti Morali", r10_d: "41 riflessioni sulla Main Quest (2.208 sequenze) con memoria fino all'Endgame.",
+          r11_n: "Interazioni Quotidiane", r11_d: "Ruota radiale, iniziativa spontanea, abbracci, baci, doni e buff Potere dell'Amore.",
+          inst_kicker: "Prima Installazione",
+          inst_title: "Pronta a Giocare in Meno di 3 Minuti",
+          inst_lead: "Serve esclusivamente REFramework. Zero librerie quest esterne, zero pacchetti animazioni o core di terzi.",
+          dl1_badge: "Passo 1 • Obbligatorio", dl1_desc: "Il runtime script per Dragon's Dogma 2. Estrai <strong>solo <code>dinput8.dll</code></strong> nella cartella del gioco (accanto a <code>DD2.exe</code>).",
+          dl1_btn1: "Releases Ufficiali (GitHub)", dl1_btn2: "Nightly Builds (Post-Patch)",
+          dl2_badge: "Passo 2 • Consigliato", dl2_desc: "Gestore pulito di installazione e disinstallazione. Estrailo fuori da <code>Program Files</code>, apri <code>modmanager.exe</code> e scegli Dragon's Dogma 2.",
+          dl2_btn1: "Download Diretto (modmanager.zip)", dl2_btn2: "Pagina Nexus Mods",
+          dl3_badge: "Passo 3 • Questa Espansione", dl3_desc: "91 file verificati con localizzazione IT/EN completa e manifest SHA-256. Trascinalo in Fluffy Mod Manager oppure estrai manualmente.",
+          dl3_btn1: "Scarica v1.0.3 Fluffy .zip", dl3_btn2: "Verifica Manifest SHA-256",
+          warn_zip: "<strong>Importante:</strong> su GitHub <strong>NON cliccare</strong> il pulsante verde <code>Code → Download ZIP</code> — scarica sempre <code>DD2_Rifts_Promise_v1.0.3_Fluffy.zip</code> dal tasto qui sopra o dalla sezione <strong>Releases → Latest</strong>.",
+          s1_t: "Installa REFramework", s1_d: "Estrai solo <code>dinput8.dll</code> accanto a <code>DD2.exe</code> (di solito <code>Steam\\steamapps\\common\\Dragons Dogma 2\\</code>).",
+          s2_t: "Attiva la Mod", s2_d: "Trascina <code>DD2_Rifts_Promise_v1.0.3_Fluffy.zip</code> in Fluffy Mod Manager, aggiorna e attiva (oppure estrai <code>reframework/</code> e <code>natives/</code> accanto a <code>DD2.exe</code>).",
+          s3_t: "Cold Boot & Lingua", s3_d: "Avvia il gioco da zero. Premi <code>Insert</code> → <strong>Script Generated UI</strong> → <strong>Romance Affinity v1.0.3</strong> per scegliere <strong>Italiano / English</strong>.",
+          s4_t: "Apri la Cronaca della Pedina", s4_d: "Premi <code>F7</code> in qualsiasi momento (usa <code>↑ / ↓</code> per cambiare capitolo). Serve aiuto? Esporta la diagnostica e scrivi su <a href=\"https://github.com/Castlevania666/DD2-Rifts-Promise/discussions\" target=\"_blank\" rel=\"noopener\">GitHub Discussions</a>.",
+          footer_rights: "Tutti i diritti riservati."
+        }
+      };
+
+      let currentLang = "en";
+      try {
+        const saved = localStorage.getItem("rp_lang");
+        if (saved === "it" || saved === "en") currentLang = saved;
+        else if ((navigator.language || "").toLowerCase().startsWith("it")) currentLang = "it";
+      } catch (_) {}
+
+      const applyLang = (lang) => {
+        currentLang = lang === "it" ? "it" : "en";
+        document.documentElement.lang = currentLang;
+        document.querySelectorAll("[data-i18n]").forEach((el) => {
+          const key = el.getAttribute("data-i18n");
+          if (I18N[currentLang][key] !== undefined) {
+            el.innerHTML = I18N[currentLang][key];
+          }
+        });
+        document.querySelectorAll(".lang-btn").forEach((btn) => {
+          btn.classList.toggle("active", btn.getAttribute("data-lang") === currentLang);
+        });
+        try { localStorage.setItem("rp_lang", currentLang); } catch (_) {}
+      };
+
+      document.querySelectorAll(".lang-btn").forEach((btn) => {
+        btn.addEventListener("click", () => applyLang(btn.getAttribute("data-lang")));
+      });
+      applyLang(currentLang);
+
+      // Lightbox
+      const lb = document.getElementById("lightbox");
+      const lbImg = document.getElementById("lightboxImg");
+      const lbCap = document.getElementById("lightboxCaption");
+      const lbClose = document.getElementById("lightboxClose");
+
+      document.querySelectorAll(".gallery-card").forEach((card) => {
+        card.addEventListener("click", () => {
+          lbImg.src = card.getAttribute("data-lightbox");
+          lbImg.alt = card.querySelector("img").alt;
+          lbCap.textContent = card.getAttribute(currentLang === "it" ? "data-caption-it" : "data-caption-en");
+          lb.classList.add("open");
+        });
+      });
+
+      const closeLb = () => lb.classList.remove("open");
+      lb.addEventListener("click", (e) => { if (e.target === lb || e.target === lbClose) closeLb(); });
+      document.addEventListener("keydown", (e) => { if (e.key === "Escape") closeLb(); });
+    })();
+  </script>
+</body>
+</html>

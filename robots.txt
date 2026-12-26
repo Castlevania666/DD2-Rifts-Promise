@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://castlevania666.github.io/DD2-Rifts-Promise/sitemap.xml
