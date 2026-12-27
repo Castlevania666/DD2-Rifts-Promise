@@ -8,7 +8,7 @@
 
 <p align="center">
   <em>A grounded, lore-faithful narrative and relationship expansion for your Main Pawn in Dragon's Dogma 2.</em><br />
-  <sub>Full English & Italian Localization • Clean-Room Standalone Pawn Chronicle (<code>F7</code>) • Procedural FK/IK Animations • Endgame & NG+ Continuity</sub>
+  <sub>Full English & Italian Localization • From-Scratch Standalone Pawn Chronicle (<code>F7</code>) • Procedural FK/IK Animations • Endgame & NG+ Continuity</sub>
 </p>
 
 **Rift's Promise (v1.0.4)** is a standalone **Dragon's Dogma 2 Main Pawn romance expansion mod** for **REFramework** with **zero external mod frameworks required**.
@@ -38,7 +38,7 @@
 
 In *Dragon's Dogma 2*, your Main Pawn walks every mile at your side — bleeding for you, remembering the road, and slowly discovering a will of their own — yet the vanilla game offers almost no room for that bond to grow into something personal.
 
-**Rift's Promise — Main Pawn Romance & Narrative Expansion** transforms your Main Pawn from a silent combat asset into a companion with memory, agency, and weight. Built to feel indistinguishable from the base game, it weaves together dynamic combat-driven affinity, a multi-chapter narrative questline tracked inside a 100% clean-room Standalone Pawn Chronicle (`F7` and Radial Wheel), moral confrontations tied to your Main Quest choices, branching outcomes (including true Romance, lasting Friendship, Voluntary Separation, and Reconciliation), custom procedural FK/IK animations, and full continuity into the Dark World and the Unmoored World.
+**Rift's Promise — Main Pawn Romance & Narrative Expansion** transforms your Main Pawn from a silent combat asset into a companion with memory, agency, and weight. Built to feel indistinguishable from the base game, it weaves together dynamic combat-driven affinity, a multi-chapter narrative questline tracked inside a 100% from-scratch Standalone Pawn Chronicle (`F7` and Radial Wheel), moral confrontations tied to your Main Quest choices, branching outcomes (including true Romance, lasting Friendship, Voluntary Separation, and Reconciliation), custom procedural FK/IK animations, and full continuity into the Dark World and the Unmoored World.
 
 No intrusive menus. No out-of-character gimmicks. Every scene, choice, and silence respects the tone of Vermund and Battahl.
 
@@ -56,7 +56,7 @@ No intrusive menus. No out-of-character gimmicks. Every scene, choice, and silen
 - **Chapter II — Sacred Arbor:** Beneath the elven boughs, share a quiet turning point where unspoken feelings first take shape.
 - **Chapter III — Harve:** Standing where the broken tower meets the sea, decide whether what you share is duty, devotion, or a promise worth risking a future for.
 - **Chapter IV — Medusa & The Choice (Two Divergent Routes):** Face the cavern of stone in Battahl and deal with the consequences of every decision you made along the way — whether through the full romantic ordeal (**Route A**) or the alternate path where your Pawn chooses to depart on their own terms (**Route B**).
-- **100% Clean-Room Standalone Pawn Chronicle Engine (`v1.0.4`):** Self-contained quest tracking with **zero external quest frameworks** and **zero hooks on `app.QuestLogManager`**:
+- **100% From-Scratch Standalone Pawn Chronicle Engine (`v1.0.4`):** Self-contained quest tracking with **zero external quest frameworks** and **zero hooks on `app.QuestLogManager`**:
   - **Keyboard-first `F7` reader:** Open or close anytime in gameplay (also closes cleanly while the `Insert` overlay is open), browse all active, completed, and interrupted chapters with **`↑ / ↓`** (or **`← / →`**) — no mouse needed. Under `Insert`, mouse **`< Previous`**, **`Next >`**, and **`Close`** buttons are also available.
   - **Radial Wheel access:** As soon as the first quest starts, **`Quest Journal`** (`Diario Missioni`) appears on the contextual Radial Wheel whenever the wheel opens.
   - **Crisp centered HUD update banners:** Rendered via REFramework's `draw` surface cleanly below the *Power of Love* bar (`6.5s` display, safely queued while dialogues are open and shown immediately once the dialogue finishes).
@@ -101,7 +101,7 @@ In many commercial RPGs, companion relationships are optional systems that exist
 
 What originally began as an affinity overhaul grew into an extensive, interconnected RPG narrative expansion engineered with rigorous automated testing and save-state protection:
 
-- **`88` modular standalone Lua production scripts** (`91` verified release files including the custom ring icon texture, `modinfo.ini`, and `README.md`), featuring the 100% clean-room Standalone Pawn Chronicle Engine.
+- **`88` modular standalone Lua production scripts** (`91` verified release files including the custom ring icon texture, `modinfo.ini`, and `README.md`), featuring the 100% from-scratch Standalone Pawn Chronicle Engine.
 - **`41` moral conversation topics** (`2,208` verified EN/IT dialogue sequences) connected to the events and decisions of the Main Quest.
 - **`240` contextual variations** around the Medusa confrontation examined for narrative and contextual consistency.
 - **`105+` recurring relationship & affectionate dialogue entries** across camps, taverns, homes, and Endgame states.
@@ -164,7 +164,7 @@ Extract the `reframework/` and `natives/` folders from `DD2_Rifts_Promise_v1.0.4
 ## FAQ
 
 **Is this the same project as "Beyond the Rift", "Pawn Romance Mod — Quest Chain", "Pawn Affinity (Johanne edition)", or "Romance Affinity"?**  
-Yes. **Rift's Promise** supersedes the earlier standalone affinity mod *Pawn Affinity (Johanne edition)* — whose full dynamic combat affinity module is built in here with its own independent toggle — as well as the earlier titles *Beyond the Rift — Main Pawn Romance Narrative Expansion* and *Pawn Romance Mod — Quest Chain* (and internally *Romance Affinity — Main Pawn*). From `v1.0.1` onward, it was rebuilt as a 100% standalone clean-room release officially hosted and maintained here on GitHub.
+Yes. **Rift's Promise** supersedes the earlier standalone affinity mod *Pawn Affinity (Johanne edition)* — whose full dynamic combat affinity module is built in here with its own independent toggle — as well as the earlier titles *Beyond the Rift — Main Pawn Romance Narrative Expansion* and *Pawn Romance Mod — Quest Chain* (and internally *Romance Affinity — Main Pawn*). From `v1.0.1` onward, it was rebuilt as a 100% standalone from-scratch release officially hosted and maintained here on GitHub.
 
 **Can I install or update to `v1.0.4` mid-playthrough on an existing save?**  
 Yes. It supports existing saves (including `v1.0.0` playthroughs with `10/10` exact quest-state parity) as well as full New Game Plus (NG+) continuity. For the most natural pacing, starting earlier in a playthrough is recommended.
@@ -185,7 +185,7 @@ Press **`F7`** to open/close (works even if the `Insert` overlay is open), and u
 The radial-wheel *Kiss* option is exclusive to the **Romance** ending (not the Friendship ending). It unlocks in the Dark World / Unmoored World at high affinity (950+) with a 12–24h in-game cooldown. In the normal world, Pawn-initiated declarations occur spontaneously in safe camps, taverns, and homes while radial-wheel gifts remain available.
 
 **Do I need any external quest, dialogue, or script framework?**  
-No. **REFramework is the ONLY requirement.** This mod ships with its own 100% clean-room Standalone Pawn Chronicle Engine (`v1.0.4`).
+No. **REFramework is the ONLY requirement.** This mod ships with its own 100% from-scratch Standalone Pawn Chronicle Engine (`v1.0.4`).
 
 **Is it safe for my save / safe to uninstall?**  
 Yes. Vanilla save files are never edited directly. All mod data lives under `reframework/data/` and is aligned cleanly via Cold-Boot SaveSync.
@@ -246,7 +246,7 @@ Press `Insert` → **Script Generated UI** → **Romance Affinity v1.0.4** → s
 - **Human authorship & AI transparency:** While AI tools were used strictly as a technical development aid — without which this work would not have been possible — to turn the author's ideas into a concrete, playable mod, the creative vision, storyline, character arc, branching choices, dialogues, event design, pacing, and gameplay rules are entirely the author's own creation, not the product of AI.
 - **Permissions & All Rights Reserved:** Reusing, copying, extracting, adapting, translating, mirroring, re-uploading, or redistributing the story, dialogues, scripts, event triggers, gameplay mechanics, narrative sequences, or custom assets elsewhere is strictly prohibited without the author's explicit prior written permission. The scripts are protected not only because they contain the author's original texts, but also because they embody the bespoke events, interaction rules, progression structure, and narrative choreography of this mod. See [`LICENSE`](LICENSE) for full terms.
 - **Original narrative & localization:** All quest chapters, branching romance and friendship routes, moral reflections, camp/tavern/endgame dialogues, and full English & Italian texts are original works written specifically for this mod.
-- **Clean-room Standalone Pawn Chronicle & SaveSync engine:** The built-in Standalone Pawn Chronicle engine (`v1.0.4`), `draw`-based HUD banner integration, cold-boot SaveSync verification, and New Game Plus cycle handling are independently engineered from scratch — zero external quest frameworks, zero `app.QuestLogManager` hooks, and zero copied third-party script libraries.
+- **From-scratch Standalone Pawn Chronicle & SaveSync engine:** The built-in Standalone Pawn Chronicle engine (`v1.0.4`), `draw`-based HUD banner integration, cold-boot SaveSync verification, and New Game Plus cycle handling are independently engineered from scratch — zero external quest frameworks, zero `app.QuestLogManager` hooks, and zero copied third-party script libraries.
 - **Original gameplay & procedural systems:** The real-time combat/rescue affinity module, contextual radial wheel, procedural FK/IK embrace and kiss routines, *Bridal Carry* / *Free Hug*, *Power of Love* blessing, and custom ring icon texture are original implementations containing zero third-party code, animation packs, or copied assets.
 - **Native engine interfaces:** The mod interacts solely with **REFramework** and standard *Dragon's Dogma 2* / RE Engine runtime classes, methods, and fields verified through independent in-game inspection and public engine metadata. Native engine interfaces, class names, and game identifiers belong to the game's runtime and do not establish ownership by any third-party mod author.
 - **Community conduct:** Constructive feedback and good-faith technical inquiries (accompanied by exported diagnostics) are always welcome via GitHub Issues. Harassment, knowingly false accusations, or abusive messages will be blocked and reported.
