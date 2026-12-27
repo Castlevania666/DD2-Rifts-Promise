@@ -122,6 +122,19 @@
     ]
   }
   </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "VideoObject",
+    "name": "Rift's Promise — Dragon's Dogma 2 Main Pawn Romance & Narrative Expansion (Official Trailer)",
+    "description": "Official 1080p spoiler-free trailer for Rift's Promise (Promessa della Faglia), a standalone Dragon's Dogma 2 REFramework Main Pawn narrative and romance expansion.",
+    "thumbnailUrl": "https://castlevania666.github.io/DD2-Rifts-Promise/media/social_preview.jpg",
+    "uploadDate": "2026-12-27",
+    "duration": "PT1M15S",
+    "contentUrl": "https://youtu.be/jpbrKfjVvYI",
+    "embedUrl": "https://www.youtube-nocookie.com/embed/jpbrKfjVvYI"
+  }
+  </script>
 
   <!-- Typography -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -1069,6 +1082,42 @@
       color: var(--text-primary);
     }
 
+    /* Official Trailer */
+    .trailer-frame {
+      max-width: 960px;
+      margin: 0 auto;
+      aspect-ratio: 16 / 9;
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      border: 1px solid var(--border-gold);
+      box-shadow: 0 28px 70px rgba(0, 0, 0, 0.75), 0 0 42px rgba(223, 179, 91, 0.12);
+      background: #070505;
+    }
+
+    .trailer-frame iframe {
+      width: 100%;
+      height: 100%;
+      border: 0;
+      display: block;
+    }
+
+    .trailer-meta {
+      max-width: 960px;
+      margin: 16px auto 0;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      font-size: 0.86rem;
+      color: var(--text-secondary);
+    }
+
+    .trailer-meta a {
+      font-weight: 600;
+      letter-spacing: 0.04em;
+    }
+
     /* Footer */
     footer {
       border-top: 1px solid var(--border-subtle);
@@ -1140,6 +1189,7 @@
         <span>Rift's Promise</span>
       </a>
       <ul class="nav-links">
+        <li><a href="#trailer" data-i18n="nav_trailer">Trailer</a></li>
         <li><a href="#story" data-i18n="nav_story">Story</a></li>
         <li><a href="#chapters" data-i18n="nav_chapters">Chapters</a></li>
         <li><a href="#features" data-i18n="nav_features">Features</a></li>
@@ -1204,6 +1254,26 @@
         </div>
       </div>
     </div>
+
+    <!-- Official Trailer -->
+    <section id="trailer">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker" data-i18n="tr_kicker">Official Trailer</span>
+          <h2 data-i18n="tr_title">Watch the Story Unfold</h2>
+          <p data-i18n="tr_lead">A spoiler-free 75-second introduction to the memory, the Rift, and the choices ahead.</p>
+        </div>
+        <div class="trailer-frame">
+          <iframe src="https://www.youtube-nocookie.com/embed/jpbrKfjVvYI?rel=0" title="Rift's Promise — Dragon's Dogma 2 Official Trailer" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen loading="lazy"></iframe>
+        </div>
+        <div class="trailer-meta">
+          <span data-i18n="tr_meta">English narration • Optional English &amp; Italian subtitles (CC)</span>
+          <a href="https://youtu.be/jpbrKfjVvYI" target="_blank" rel="noopener" data-i18n="tr_yt">Watch on YouTube ↗</a>
+        </div>
+      </div>
+    </section>
+
+    <div class="section-divider"></div>
 
     <!-- Director's Manifesto -->
     <section id="story">
@@ -1543,7 +1613,7 @@
     (function () {
       const I18N = {
         en: {
-          nav_story: "Story", nav_chapters: "Chapters", nav_features: "Features",
+          nav_trailer: "Trailer", nav_story: "Story", nav_chapters: "Chapters", nav_features: "Features",
           nav_gallery: "Gallery", nav_editorial: "Editorial", nav_install: "Install", nav_faq: "FAQ",
           nav_dl: "Download v1.0.4",
           hero_eyebrow: "Dragon's Dogma 2 • Standalone Narrative Expansion • v1.0.4",
@@ -1556,6 +1626,11 @@
           trust_3: "Standalone F7 Chronicle", trust_4: "Save-Safe & NG+",
           m1_label: "Modular Lua Scripts", m2_label: "Moral Confrontations",
           m3_label: "Verified EN / IT Pages", m4_label: "Chapters & Climax Routes",
+          tr_kicker: "Official Trailer",
+          tr_title: "Watch the Story Unfold",
+          tr_lead: "A spoiler-free 75-second introduction to the memory, the Rift, and the choices ahead.",
+          tr_meta: "English narration • Optional English & Italian subtitles (CC)",
+          tr_yt: "Watch on YouTube ↗",
           story_kicker: "The Vision",
           story_title: "A Companion With a Will of Their Own",
           story_lead: "Your Main Pawn crosses worlds to bleed beside you. This expansion finally gives that bond memory, voice, agency, and lasting consequence.",
@@ -1644,7 +1719,7 @@
           footer_rights: "All Rights Reserved."
         },
         it: {
-          nav_story: "Storia", nav_chapters: "Capitoli", nav_features: "Sistemi",
+          nav_trailer: "Trailer", nav_story: "Storia", nav_chapters: "Capitoli", nav_features: "Sistemi",
           nav_gallery: "Galleria", nav_editorial: "Qualità", nav_install: "Installa", nav_faq: "FAQ",
           nav_dl: "Scarica v1.0.4",
           hero_eyebrow: "Dragon's Dogma 2 • Espansione Narrativa Standalone • v1.0.4",
@@ -1657,6 +1732,11 @@
           trust_3: "Cronaca F7 Standalone", trust_4: "Save-Safe & NG+",
           m1_label: "Script Lua Modulari", m2_label: "Confronti Morali",
           m3_label: "Pagine IT / EN Verificate", m4_label: "Capitoli & Percorsi Finali",
+          tr_kicker: "Trailer Ufficiale",
+          tr_title: "Guarda il Trailer Ufficiale",
+          tr_lead: "Un'anteprima di 75 secondi priva di spoiler tra memoria, Faglia e scelte che restano.",
+          tr_meta: "Voce narrante in inglese • Sottotitoli opzionali Italiano & English (CC)",
+          tr_yt: "Guarda su YouTube ↗",
           story_kicker: "La Visione",
           story_title: "Una Compagna Con una Volontà Propria",
           story_lead: "La tua Pedina principale attraversa i mondi per sanguinare al tuo fianco. Questa espansione dà finalmente a quel legame memoria, voce, iniziativa e conseguenze reali.",

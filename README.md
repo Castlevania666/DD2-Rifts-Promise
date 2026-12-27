@@ -14,6 +14,7 @@
 **Rift's Promise — Main Pawn Romance & Narrative Expansion (v1.0.4)** is a standalone **Dragon's Dogma 2** **REFramework** mod with **zero external mod frameworks required**.
 
 > **Official Showcase Website (EN / IT):** [**castlevania666.github.io/DD2-Rifts-Promise**](https://castlevania666.github.io/DD2-Rifts-Promise/) *(interactive bilingual presentation, lightbox gallery & quick install)*  
+> **Official Trailer (YouTube):** [**Watch the Trailer in 1080p (`youtu.be/jpbrKfjVvYI`)**](https://youtu.be/jpbrKfjVvYI) *(EN audio with optional EN / IT subtitles)*  
 > **Download:** Grab **`DD2_Rifts_Promise_v1.0.4_Fluffy.zip`** from [**Releases → Latest (`v1.0.4`)**](https://github.com/Castlevania666/DD2-Rifts-Promise/releases/latest) *(verify integrity with `MANIFEST_v1.0.4_SHA256.json`)*.  
 > **New to modding DD2?** Do **not** click the green `<> Code → Download ZIP` button — jump to [**First-Time Setup & Official Download Links ↓**](#first-time-setup--official-download-links-en--it) *(includes REFramework & Fluffy Mod Manager)*.
 
@@ -221,7 +222,8 @@ Press `Insert` → **Script Generated UI** → **Romance Affinity v1.0.4** → s
   </a>
 </p>
 
-> **Sito Vetrina Ufficiale (IT / EN):** [**castlevania666.github.io/DD2-Rifts-Promise**](https://castlevania666.github.io/DD2-Rifts-Promise/) *(pagina dedicata in italiano e inglese con galleria e installazione rapida)*
+> **Sito Vetrina Ufficiale (IT / EN):** [**castlevania666.github.io/DD2-Rifts-Promise**](https://castlevania666.github.io/DD2-Rifts-Promise/) *(pagina dedicata in italiano e inglese con galleria e installazione rapida)*  
+> **Trailer Ufficiale (YouTube):** [**Guarda il Trailer in 1080p (`youtu.be/jpbrKfjVvYI`)**](https://youtu.be/jpbrKfjVvYI) *(audio inglese con sottotitoli opzionali IT / EN)*
 
 **Rift's Promise — Main Pawn Romance & Narrative Expansion (v1.0.4)** include localizzazione **completa in Italiano e Inglese** selezionabile direttamente dal menu REFramework (`Insert` → **Romance Affinity v1.0.4**). Richiede **esclusivamente REFramework** (zero dipendenze esterne) ed è compatibile con **Fluffy Mod Manager** e installazione manuale.
 
