@@ -1,4 +1,4 @@
-# Rift's Promise — Dragon's Dogma 2 Main Pawn Romance Expansion Mod (REFramework)
+# Rift's Promise — Dragon's Dogma 2 Main Pawn Romance Quest Chain & Expansion Mod (REFramework)
 
 <p align="center">
   <a href="https://castlevania666.github.io/DD2-Rifts-Promise/">
@@ -7,11 +7,11 @@
 </p>
 
 <p align="center">
-  <em>A grounded, lore-faithful narrative and relationship expansion for your Main Pawn in Dragon's Dogma 2.</em><br />
+  <em>A grounded, lore-faithful romance quest chain and narrative expansion for your Main Pawn in Dragon's Dogma 2.</em><br />
   <sub>Full English & Italian Localization • From-Scratch Standalone Pawn Chronicle (<code>F7</code>) • Procedural FK/IK Animations • Endgame & NG+ Continuity</sub>
 </p>
 
-**Rift's Promise (v1.0.5)** is a standalone **Dragon's Dogma 2 Main Pawn romance expansion mod** for **REFramework** with **zero external mod frameworks required**.
+**Rift's Promise (v1.0.5)** is a standalone **Dragon's Dogma 2 Main Pawn romance quest chain and narrative expansion mod** for **REFramework** with **zero external mod frameworks required**.
 
 > **Official Showcase Website (EN / IT):** [**castlevania666.github.io/DD2-Rifts-Promise**](https://castlevania666.github.io/DD2-Rifts-Promise/) *(interactive bilingual presentation, lightbox gallery & quick install)*  
 > **Official Trailer (YouTube):** [**Watch the Trailer in 1080p (`youtu.be/nbwaqTy2e-c`)**](https://youtu.be/nbwaqTy2e-c) *(EN audio with optional EN / IT subtitles)*  
