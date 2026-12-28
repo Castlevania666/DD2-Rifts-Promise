@@ -38,7 +38,7 @@
 
 In *Dragon's Dogma 2*, your Main Pawn walks every mile at your side — bleeding for you, remembering the road, and slowly discovering a will of their own — yet the vanilla game offers almost no room for that bond to grow into something personal.
 
-**Rift's Promise — Main Pawn Romance & Narrative Expansion** transforms your Main Pawn from a silent combat asset into a companion with memory, agency, and weight. Built to feel indistinguishable from the base game, it weaves together dynamic combat-driven affinity, a multi-chapter narrative questline tracked inside a 100% from-scratch Standalone Pawn Chronicle (`F7` and Radial Wheel), moral confrontations tied to your Main Quest choices, branching outcomes (including true Romance, lasting Friendship, Voluntary Separation, and Reconciliation), custom procedural FK/IK animations, and full continuity into the Dark World and the Unmoored World.
+**Rift's Promise — Main Pawn Romance & Narrative Expansion** transforms your Main Pawn from a silent combat asset into a companion with memory, agency, and weight. Through a **new quest line** built to feel indistinguishable from the base game, it weaves together dynamic combat-driven affinity, a multi-chapter narrative questline tracked inside a 100% from-scratch Standalone Pawn Chronicle (`F7` and Radial Wheel), moral confrontations tied to your Main Quest choices, branching outcomes (including true Romance, lasting Friendship, Voluntary Separation, and Reconciliation), custom procedural FK/IK animations, and full continuity into the Dark World and the Unmoored World.
 
 No intrusive menus. No out-of-character gimmicks. Every scene, choice, and silence respects the tone of Vermund and Battahl.
 
