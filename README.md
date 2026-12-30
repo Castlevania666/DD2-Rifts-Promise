@@ -11,11 +11,11 @@
   <sub>Full English & Italian Localization • From-Scratch Standalone Pawn Chronicle (<code>F7</code>) • Procedural FK/IK Animations • Endgame & NG+ Continuity</sub>
 </p>
 
-**Rift's Promise (v1.0.7)** is a standalone **Dragon's Dogma 2 Main Pawn romance quest chain and narrative expansion mod** for **REFramework** with **zero external mod frameworks required**.
+**Rift's Promise (v1.0.8)** is a standalone **Dragon's Dogma 2 Main Pawn romance quest chain and narrative expansion mod** for **REFramework** with **zero external mod frameworks required**.
 
 > **Official Showcase Website (EN / IT):** [**castlevania666.github.io/DD2-Rifts-Promise**](https://castlevania666.github.io/DD2-Rifts-Promise/) *(interactive bilingual presentation, lightbox gallery & quick install)*  
 > **Official Trailer (YouTube):** [**Watch the Trailer in 1080p (`youtu.be/nbwaqTy2e-c`)**](https://youtu.be/nbwaqTy2e-c) *(EN audio with optional EN / IT subtitles)*  
-> **Download:** Grab **`DD2_Rifts_Promise_v1.0.7_Fluffy.zip`** from [**Releases → Latest (`v1.0.7`)**](https://github.com/Castlevania666/DD2-Rifts-Promise/releases/latest) *(verify integrity with `MANIFEST_v1.0.7_SHA256.json`)*.  
+> **Download:** Grab **`DD2_Rifts_Promise_v1.0.8_Fluffy.zip`** from [**Releases → Latest (`v1.0.8`)**](https://github.com/Castlevania666/DD2-Rifts-Promise/releases/latest) *(verify integrity with `MANIFEST_v1.0.8_SHA256.json`)*.  
 > **New to modding DD2?** Do **not** click the green `<> Code → Download ZIP` button — jump to [**First-Time Setup & Official Download Links ↓**](#first-time-setup--official-download-links-en--it) *(includes REFramework & Fluffy Mod Manager)*.
 
 ---
@@ -51,12 +51,12 @@ No intrusive menus. No out-of-character gimmicks. Every scene, choice, and silen
 - Your bond grows organically through real gameplay — not just gift spam: timely rescues, breaking enemy grabs, felling large monsters together, surviving multi-kill skirmishes, and enduring prolonged hardships.
 - Includes gradual inactivity decay if the bond is neglected, plus an independent toggle in the REFramework menu so you can enable or disable the affinity module separately at any time.
 
-### 2. A Multi-Act Narrative Questline & Standalone Pawn Chronicle (`v1.0.7`)
+### 2. A Multi-Act Narrative Questline & Standalone Pawn Chronicle (`v1.0.8`)
 - **Chapter I — Nameless Village:** Follow fragments of a forgotten past to a quiet house where your Pawn begins to question what belongs to them beyond the Arisen's will.
 - **Chapter II — Sacred Arbor:** Beneath the elven boughs, share a quiet turning point where unspoken feelings first take shape.
 - **Chapter III — Harve:** Standing where the broken tower meets the sea, decide whether what you share is duty, devotion, or a promise worth risking a future for.
 - **Chapter IV — Medusa & The Choice (Two Divergent Routes):** Face the cavern of stone in Battahl and deal with the consequences of every decision you made along the way — whether through the full romantic ordeal (**Route A**) or the alternate path where your Pawn chooses to depart on their own terms (**Route B**).
-- **100% From-Scratch Standalone Pawn Chronicle Engine (`v1.0.7`):** Self-contained quest tracking with **zero external quest frameworks** and **zero hooks on `app.QuestLogManager`**:
+- **100% From-Scratch Standalone Pawn Chronicle Engine (`v1.0.8`):** Self-contained quest tracking with **zero external quest frameworks** and **zero hooks on `app.QuestLogManager`**:
   - **Keyboard-first `F7` reader:** Open or close anytime in gameplay (also closes cleanly while the `Insert` overlay is open), browse all active, completed, and interrupted chapters with **`↑ / ↓`** (or **`← / →`**) — no mouse needed. Under `Insert`, mouse **`< Previous`**, **`Next >`**, and **`Close`** buttons are also available.
   - **Radial Wheel access:** As soon as the first quest starts, **`Quest Journal`** (`Diario Missioni`) appears on the contextual Radial Wheel whenever the wheel opens.
   - **Crisp centered HUD update banners:** Rendered via REFramework's `draw` surface cleanly below the *Power of Love* bar (`6.5s` display, safely queued while dialogues are open and shown immediately once the dialogue finishes).
@@ -98,7 +98,7 @@ In many commercial RPGs, companion relationships are optional systems that exist
 
 ---
 
-## The Scale Behind `v1.0.7`
+## The Scale Behind `v1.0.8`
 
 What originally began as an affinity overhaul grew into an extensive, interconnected RPG narrative expansion engineered with rigorous automated testing and save-state protection:
 
@@ -145,12 +145,12 @@ Before the `v1.0.0` release freeze, a dedicated AI-assisted editorial review eva
 ## Installation
 
 ### Fluffy Mod Manager (Recommended)
-1. Download **`DD2_Rifts_Promise_v1.0.7_Fluffy.zip`** from [**Releases → Latest (`v1.0.7`)**](https://github.com/Castlevania666/DD2-Rifts-Promise/releases/latest) and drop it into `FluffyModManager\Games\DragonsDogma2\Mods\` (or drag-and-drop it onto Fluffy Mod Manager).
+1. Download **`DD2_Rifts_Promise_v1.0.8_Fluffy.zip`** from [**Releases → Latest (`v1.0.8`)**](https://github.com/Castlevania666/DD2-Rifts-Promise/releases/latest) and drop it into `FluffyModManager\Games\DragonsDogma2\Mods\` (or drag-and-drop it onto Fluffy Mod Manager).
 2. Refresh your mod list and enable **Rift's Promise - Main Pawn Romance & Narrative Expansion**.
-3. Launch the game. Press `Insert` → **Script Generated UI** → **Romance Affinity v1.0.7** to switch language (EN / IT) or adjust optional toggles.
+3. Launch the game. Press `Insert` → **Script Generated UI** → **Romance Affinity v1.0.8** to switch language (EN / IT) or adjust optional toggles.
 
 ### Manual Installation
-Extract the `reframework/` and `natives/` folders from `DD2_Rifts_Promise_v1.0.7_Fluffy.zip` directly into your *Dragon's Dogma 2* root directory (next to `DD2.exe`).
+Extract the `reframework/` and `natives/` folders from `DD2_Rifts_Promise_v1.0.8_Fluffy.zip` directly into your *Dragon's Dogma 2* root directory (next to `DD2.exe`).
 
 ---
 
@@ -167,11 +167,11 @@ Extract the `reframework/` and `natives/` folders from `DD2_Rifts_Promise_v1.0.7
 **Is this the same project as "Beyond the Rift", "Pawn Romance Mod — Quest Chain", "Pawn Affinity (Johanne edition)", or "Romance Affinity"?**  
 Yes. **Rift's Promise** supersedes the earlier standalone affinity mod *Pawn Affinity (Johanne edition)* — whose full dynamic combat affinity module is built in here with its own independent toggle — as well as the earlier titles *Beyond the Rift — Main Pawn Romance Narrative Expansion* and *Pawn Romance Mod — Quest Chain* (and internally *Romance Affinity — Main Pawn*). From `v1.0.1` onward, it was rebuilt as a 100% standalone from-scratch release officially hosted and maintained here on GitHub.
 
-**Can I install or update to `v1.0.7` mid-playthrough on an existing save?**  
+**Can I install or update to `v1.0.8` mid-playthrough on an existing save?**  
 Yes. It supports existing saves (including `v1.0.0` playthroughs with `10/10` exact quest-state parity) as well as full New Game Plus (NG+) continuity. For the most natural pacing, starting earlier in a playthrough is recommended.
 
 **Can I enable only Affinity or only the Romance expansion?**  
-Yes. Both modules have independent toggles inside the REFramework menu (`Insert` → **Script Generated UI** → **Romance Affinity v1.0.7**).
+Yes. Both modules have independent toggles inside the REFramework menu (`Insert` → **Script Generated UI** → **Romance Affinity v1.0.8**).
 
 **Does it work with any Arisen or Main Pawn gender?**  
 Yes. Dialogue dynamically adapts to your Main Pawn's name and gender.
@@ -186,13 +186,13 @@ Press **`F7`** to open/close (works even if the `Insert` overlay is open), and u
 The radial-wheel *Kiss* option is exclusive to the **Romance** ending (not the Friendship ending). It unlocks in the Dark World / Unmoored World at high affinity (950+) with a 12–24h in-game cooldown. In the normal world, Pawn-initiated declarations occur spontaneously in safe camps, taverns, and homes while radial-wheel gifts remain available.
 
 **Do I need any external quest, dialogue, or script framework?**  
-No. **REFramework is the ONLY requirement.** This mod ships with its own 100% from-scratch Standalone Pawn Chronicle Engine (`v1.0.7`).
+No. **REFramework is the ONLY requirement.** This mod ships with its own 100% from-scratch Standalone Pawn Chronicle Engine (`v1.0.8`).
 
 **Is it safe for my save / safe to uninstall?**  
 Yes. Vanilla save files are never edited directly. All mod data lives under `reframework/data/` and is aligned cleanly via Cold-Boot SaveSync.
 
 **How do I switch language between English and Italian?**  
-Press `Insert` → **Script Generated UI** → **Romance Affinity v1.0.7** → select **English** or **Italiano**.
+Press `Insert` → **Script Generated UI** → **Romance Affinity v1.0.8** → select **English** or **Italiano**.
 
 ---
 
@@ -201,12 +201,12 @@ Press `Insert` → **Script Generated UI** → **Romance Affinity v1.0.7** → s
 ### Quick Checks First
 - Make sure **REFramework** is up to date and loaded cleanly.
 - After installing or updating, always perform a **full Cold Boot** (close `DD2.exe` completely and relaunch — do not rely on REFramework *Reset Scripts* mid-session).
-- Confirm that **Affinity** and/or **Romance** are enabled under **Romance Affinity v1.0.7**.
+- Confirm that **Affinity** and/or **Romance** are enabled under **Romance Affinity v1.0.8**.
 - If a chronicle entry or buff looks temporarily locked right after reloading a save, wait a few seconds in safe gameplay (outside menus, combat, or cutscenes) so cold-boot SaveSync alignment can finish.
 
 ### How to Export Diagnostics (REQUIRED for Every Bug Report)
 1. **Do NOT close the game and do NOT reload a save** after encountering the issue — export immediately while the live state is still in memory.
-2. Press `Insert` to open the **REFramework** overlay → **Script Generated UI** → **Romance Affinity v1.0.7**.
+2. Press `Insert` to open the **REFramework** overlay → **Script Generated UI** → **Romance Affinity v1.0.8**.
 3. Expand **`Diagnostics and advanced settings [may contain spoilers]`** *(IT: `Diagnostica e impostazioni avanzate [può contenere spoiler]`)*.
 4. Click **`Export diagnostics (read-only game inspection)`** *(IT: `Esporta diagnostica (sola lettura del gioco)`)*.
 5. If the status says *"Export requested"*, close the REFramework overlay (`Insert`) for 1–2 seconds so the game processes a frame and writes the file, then reopen it to confirm the *"saved"* message.
@@ -227,14 +227,14 @@ Press `Insert` → **Script Generated UI** → **Romance Affinity v1.0.7** → s
 > **Sito Vetrina Ufficiale (IT / EN):** [**castlevania666.github.io/DD2-Rifts-Promise**](https://castlevania666.github.io/DD2-Rifts-Promise/) *(pagina dedicata in italiano e inglese con galleria e installazione rapida)*  
 > **Trailer Ufficiale (YouTube):** [**Guarda il Trailer in 1080p (`youtu.be/nbwaqTy2e-c`)**](https://youtu.be/nbwaqTy2e-c) *(audio inglese con sottotitoli opzionali IT / EN)*
 
-**Rift's Promise — Main Pawn Romance & Narrative Expansion (v1.0.7)** include localizzazione **completa in Italiano e Inglese** selezionabile direttamente dal menu REFramework (`Insert` → **Romance Affinity v1.0.7**). Richiede **esclusivamente REFramework** (zero dipendenze esterne) ed è compatibile con **Fluffy Mod Manager** e installazione manuale.
+**Rift's Promise — Main Pawn Romance & Narrative Expansion (v1.0.8)** include localizzazione **completa in Italiano e Inglese** selezionabile direttamente dal menu REFramework (`Insert` → **Romance Affinity v1.0.8**). Richiede **esclusivamente REFramework** (zero dipendenze esterne) ed è compatibile con **Fluffy Mod Manager** e installazione manuale.
 
 - **Funzionalità principali:** Affinità dinamica (combattimento, prese, mostri grandi, decadimento graduale, toggle separato), questline in **4 Capitoli** (*Villaggio senza nome*, *Selva Sacra*, *Harve*, *Medusa* con **Percorso A** e **Percorso B**), **5 livelli emotivi** e **41 riflessioni morali** (`2.208` combinazioni IT/EN, `2.760` pagine verificate), ruota contestuale + iniziativa spontanea della Pedina (Normale, Norgan, Unmoored World), animazioni procedurali **FK/IK** con lip-servo, *Bridal Carry* & *Free Hug*, anello *Mother's Promise* e buff *Potere dell'Amore* (riduzione *Loss Gauge*), continuità Endgame e **New Game Plus**.
-- **Cronaca della Pedina standalone (`v1.0.7`):** **`89` script Lua modulari** (`92` file verificati), **zero hook su `app.QuestLogManager`**, marcatori gialli nativi su mappa, minimappa e bussola per tutti i capitoli, banner HUD centrati via `draw` (`6.5s`, in coda durante i dialoghi), lettore **`F7`** navigabile con **`↑ / ↓`** (o **`← / →`**) senza mouse, bottoni **`< Precedente` / `Successivo >`** aprendo `Insert`, voce **`Diario Missioni`** sulla ruota radiale (che resta sempre accessibile su `F` finché c'è almeno una missione attiva, incluse quelle a tempo) e badge discreto **`[A TEMPO HHh MMm]`** con countdown cromatico sulle promesse a tempo.
+- **Cronaca della Pedina standalone (`v1.0.8`):** **`89` script Lua modulari** (`92` file verificati), **zero hook su `app.QuestLogManager`**, marcatori gialli nativi su mappa, minimappa e bussola per tutti i capitoli, banner HUD centrati via `draw` (`6.5s`, in coda durante i dialoghi), lettore **`F7`** navigabile con **`↑ / ↓`** (o **`← / →`**) senza mouse, bottoni **`< Precedente` / `Successivo >`** aprendo `Insert`, voce **`Diario Missioni`** sulla ruota radiale (che resta sempre accessibile su `F` finché c'è almeno una missione attiva, incluse quelle a tempo) e badge discreto **`[A TEMPO HHh MMm]`** con countdown cromatico sulle promesse a tempo.
 - **Valutazione editoriale interna (assistita da IA):** **`9,2 / 10`** complessivo (**`9,5 / 10`** su identità della Pedina, progressione romantica, profondità emotiva, localizzazione EN/IT e continuità Endgame/persistenza; **`9,0 / 10`** su Medusa, libertà interpretativa dell'Arisen, percorso A, percorso B, confronti morali e interazioni giornaliere/ripetibili). *Valutazione qualitativa interna di sviluppo, non una recensione esterna.*
 - **FAQ — È lo stesso progetto di *"Beyond the Rift"*, *"Pawn Romance Mod — Quest Chain"*, *"Pawn Affinity (Johanne edition)"* o *"Romance Affinity"*?** Sì: **Rift's Promise** (*Promessa della Faglia*) sostituisce la precedente mod standalone *Pawn Affinity (Johanne edition)* — il cui intero modulo di affinità dinamica da combattimento è integrato qui con toggle indipendente — oltre ai titoli precedenti *Beyond the Rift — Main Pawn Romance Narrative Expansion* e *Pawn Romance Mod — Quest Chain* (e internamente *Romance Affinity — Main Pawn*). Dalla `v1.0.1` in poi è stata ricostruita al 100% come release standalone indipendente ospitata e aggiornata ufficialmente qui su GitHub.
 
-**Segnalazione bug (obbligatorio):** se riscontri un problema, **non chiudere il gioco e non ricaricare**: apri `Insert` → **Script Generated UI** → **Romance Affinity v1.0.7** → **`Diagnostica e impostazioni avanzate [può contenere spoiler]`** → **`Esporta diagnostica (sola lettura del gioco)`** e allega `reframework/data/JohanneRomance_diagnostics.json` (preferibilmente compresso in `.zip`). Le segnalazioni prive di diagnostica esportata non possono essere verificate né risolte.
+**Segnalazione bug (obbligatorio):** se riscontri un problema, **non chiudere il gioco e non ricaricare**: apri `Insert` → **Script Generated UI** → **Romance Affinity v1.0.8** → **`Diagnostica e impostazioni avanzate [può contenere spoiler]`** → **`Esporta diagnostica (sola lettura del gioco)`** e allega `reframework/data/JohanneRomance_diagnostics.json` (preferibilmente compresso in `.zip`). Le segnalazioni prive di diagnostica esportata non possono essere verificate né risolte.
 
 ---
 
@@ -247,7 +247,7 @@ Press `Insert` → **Script Generated UI** → **Romance Affinity v1.0.7** → s
 - **Human authorship & AI transparency:** While AI tools were used strictly as a technical development aid — without which this work would not have been possible — to turn the author's ideas into a concrete, playable mod, the creative vision, storyline, character arc, branching choices, dialogues, event design, pacing, and gameplay rules are entirely the author's own creation, not the product of AI.
 - **Permissions & All Rights Reserved:** Reusing, copying, extracting, adapting, translating, mirroring, re-uploading, or redistributing the story, dialogues, scripts, event triggers, gameplay mechanics, narrative sequences, or custom assets elsewhere is strictly prohibited without the author's explicit prior written permission. The scripts are protected not only because they contain the author's original texts, but also because they embody the bespoke events, interaction rules, progression structure, and narrative choreography of this mod. See [`LICENSE`](LICENSE) for full terms.
 - **Original narrative & localization:** All quest chapters, branching romance and friendship routes, moral reflections, camp/tavern/endgame dialogues, and full English & Italian texts are original works written specifically for this mod.
-- **From-scratch Standalone Pawn Chronicle & SaveSync engine:** The built-in Standalone Pawn Chronicle engine (`v1.0.7`), `draw`-based HUD banner integration, cold-boot SaveSync verification, and New Game Plus cycle handling are independently engineered from scratch — zero external quest frameworks, zero `app.QuestLogManager` hooks, and zero copied third-party script libraries.
+- **From-scratch Standalone Pawn Chronicle & SaveSync engine:** The built-in Standalone Pawn Chronicle engine (`v1.0.8`), `draw`-based HUD banner integration, cold-boot SaveSync verification, and New Game Plus cycle handling are independently engineered from scratch — zero external quest frameworks, zero `app.QuestLogManager` hooks, and zero copied third-party script libraries.
 - **Original gameplay & procedural systems:** The real-time combat/rescue affinity module, contextual radial wheel, procedural FK/IK embrace and kiss routines, *Bridal Carry* / *Free Hug*, *Power of Love* blessing, and custom ring icon texture are original implementations containing zero third-party code, animation packs, or copied assets.
 - **Native engine interfaces:** The mod interacts solely with **REFramework** and standard *Dragon's Dogma 2* / RE Engine runtime classes, methods, and fields verified through independent in-game inspection and public engine metadata. Native engine interfaces, class names, and game identifiers belong to the game's runtime and do not establish ownership by any third-party mod author.
 - **Community conduct:** Constructive feedback and good-faith technical inquiries (accompanied by exported diagnostics) are always welcome via GitHub Issues. Harassment, knowingly false accusations, or abusive messages will be blocked and reported.
@@ -264,26 +264,26 @@ New to modding *Dragon's Dogma 2* on PC or visiting this GitHub page for the fir
 | :--- | :--- | :--- | :--- |
 | **REFramework** (*Dragon's Dogma 2*) | **Required** | [GitHub Official Releases](https://github.com/praydog/REFramework/releases) • [Nightly Builds *(after game patches)*](https://github.com/praydog/REFramework-nightly/releases) | Extract **ONLY `dinput8.dll`** into your *Dragon's Dogma 2* folder (next to `DD2.exe`). |
 | **Fluffy Mod Manager** | Recommended *(optional)* | [Official Direct Download (`modmanager.zip`)](https://fluffyquack.com/tools/modmanager.zip) • [Nexus Mods Page](https://www.nexusmods.com/site/mods/818) | Extract outside `Program Files`, launch `modmanager.exe`, and select *Dragon's Dogma 2*. |
-| **Rift's Promise (`v1.0.7`)** | **This Mod** | [Download `DD2_Rifts_Promise_v1.0.7_Fluffy.zip` *(Latest Release)*](https://github.com/Castlevania666/DD2-Rifts-Promise/releases/latest) | Drop the `.zip` into Fluffy Mod Manager (or extract `reframework/` + `natives/` next to `DD2.exe`). |
+| **Rift's Promise (`v1.0.8`)** | **This Mod** | [Download `DD2_Rifts_Promise_v1.0.8_Fluffy.zip` *(Latest Release)*](https://github.com/Castlevania666/DD2-Rifts-Promise/releases/latest) | Drop the `.zip` into Fluffy Mod Manager (or extract `reframework/` + `natives/` next to `DD2.exe`). |
 
 ### English — Quick Start (4 Steps)
 1. **Download the mod package from Releases (NOT the green `Code` button):**  
-   Never click GitHub's green `<> Code → Download ZIP` button. Always download **`DD2_Rifts_Promise_v1.0.7_Fluffy.zip`** from [**Releases → Latest (`v1.0.7`)**](https://github.com/Castlevania666/DD2-Rifts-Promise/releases/latest) (also visible on the right sidebar under **Releases**).
+   Never click GitHub's green `<> Code → Download ZIP` button. Always download **`DD2_Rifts_Promise_v1.0.8_Fluffy.zip`** from [**Releases → Latest (`v1.0.8`)**](https://github.com/Castlevania666/DD2-Rifts-Promise/releases/latest) (also visible on the right sidebar under **Releases**).
 2. **Install REFramework (required):**  
    Download the *Dragon's Dogma 2* build from [praydog/REFramework Releases](https://github.com/praydog/REFramework/releases) (use [REFramework-nightly](https://github.com/praydog/REFramework-nightly/releases) if a recent game patch broke compatibility). Extract **only `dinput8.dll`** into your game root folder (next to `DD2.exe`, e.g. `Steam\steamapps\common\Dragons Dogma 2\`).
 3. **Install Rift's Promise:**  
-   - **Recommended (Fluffy Mod Manager):** Download [modmanager.zip](https://fluffyquack.com/tools/modmanager.zip) (or grab it on [Nexus Mods](https://www.nexusmods.com/site/mods/818)), extract it outside `Program Files`, open `modmanager.exe`, select *Dragon's Dogma 2*, drag-and-drop **`DD2_Rifts_Promise_v1.0.7_Fluffy.zip`** onto the window, refresh, and toggle it **ON**.  
-   - **Manual:** Extract the `reframework/` and `natives/` folders from `DD2_Rifts_Promise_v1.0.7_Fluffy.zip` directly into your *Dragon's Dogma 2* root folder (next to `DD2.exe`).
+   - **Recommended (Fluffy Mod Manager):** Download [modmanager.zip](https://fluffyquack.com/tools/modmanager.zip) (or grab it on [Nexus Mods](https://www.nexusmods.com/site/mods/818)), extract it outside `Program Files`, open `modmanager.exe`, select *Dragon's Dogma 2*, drag-and-drop **`DD2_Rifts_Promise_v1.0.8_Fluffy.zip`** onto the window, refresh, and toggle it **ON**.  
+   - **Manual:** Extract the `reframework/` and `natives/` folders from `DD2_Rifts_Promise_v1.0.8_Fluffy.zip` directly into your *Dragon's Dogma 2* root folder (next to `DD2.exe`).
 4. **Launch & Play:**  
-   Start the game (full Cold Boot). Press **`Insert`** → **Script Generated UI** → **Romance Affinity v1.0.7** to choose **English / Italiano** or adjust toggles. Press **`F7`** anytime in gameplay to open the **Pawn Chronicle** (use **`↑ / ↓`** to browse chapters; timed promises display a discreet `[TIMED HHh MMm]` badge and countdown).
+   Start the game (full Cold Boot). Press **`Insert`** → **Script Generated UI** → **Romance Affinity v1.0.8** to choose **English / Italiano** or adjust toggles. Press **`F7`** anytime in gameplay to open the **Pawn Chronicle** (use **`↑ / ↓`** to browse chapters; timed promises display a discreet `[TIMED HHh MMm]` badge and countdown).
 
 ### Italiano — Guida rapida per chi apre la pagina per la prima volta
 1. **Scarica il pacchetto dalla sezione Releases (NON dal pulsante verde `Code`):**  
-   Non cliccare il pulsante verde `<> Code → Download ZIP` di GitHub. Scarica sempre **`DD2_Rifts_Promise_v1.0.7_Fluffy.zip`** da [**Releases → Latest (`v1.0.7`)**](https://github.com/Castlevania666/DD2-Rifts-Promise/releases/latest) (lo trovi anche nella barra laterale destra sotto **Releases**).
+   Non cliccare il pulsante verde `<> Code → Download ZIP` di GitHub. Scarica sempre **`DD2_Rifts_Promise_v1.0.8_Fluffy.zip`** da [**Releases → Latest (`v1.0.8`)**](https://github.com/Castlevania666/DD2-Rifts-Promise/releases/latest) (lo trovi anche nella barra laterale destra sotto **Releases**).
 2. **Installa REFramework (obbligatorio):**  
    Scarica la build per *Dragon's Dogma 2* da [praydog/REFramework Releases](https://github.com/praydog/REFramework/releases) (oppure [REFramework-nightly](https://github.com/praydog/REFramework-nightly/releases) dopo un aggiornamento del gioco). Estrai **solo `dinput8.dll`** nella cartella principale del gioco (accanto a `DD2.exe`, es. `Steam\steamapps\common\Dragons Dogma 2\`).
 3. **Installa Rift's Promise:**  
-   - **Consigliata (Fluffy Mod Manager):** Scarica [modmanager.zip](https://fluffyquack.com/tools/modmanager.zip) (o da [Nexus Mods](https://www.nexusmods.com/site/mods/818)), estrailo fuori da `Program Files`, avvia `modmanager.exe`, seleziona *Dragon's Dogma 2*, trascina **`DD2_Rifts_Promise_v1.0.7_Fluffy.zip`** nella finestra, aggiorna la lista e attiva la mod.  
-   - **Manuale:** Estrai le cartelle `reframework/` e `natives/` da `DD2_Rifts_Promise_v1.0.7_Fluffy.zip` direttamente nella cartella principale di *Dragon's Dogma 2* (accanto a `DD2.exe`).
+   - **Consigliata (Fluffy Mod Manager):** Scarica [modmanager.zip](https://fluffyquack.com/tools/modmanager.zip) (o da [Nexus Mods](https://www.nexusmods.com/site/mods/818)), estrailo fuori da `Program Files`, avvia `modmanager.exe`, seleziona *Dragon's Dogma 2*, trascina **`DD2_Rifts_Promise_v1.0.8_Fluffy.zip`** nella finestra, aggiorna la lista e attiva la mod.  
+   - **Manuale:** Estrai le cartelle `reframework/` e `natives/` da `DD2_Rifts_Promise_v1.0.8_Fluffy.zip` direttamente nella cartella principale di *Dragon's Dogma 2* (accanto a `DD2.exe`).
 4. **Avvia e gioca:**  
-   Avvia il gioco da zero (Cold Boot). Premi **`Insert`** → **Script Generated UI** → **Romance Affinity v1.0.7** per scegliere la lingua (**Italiano / English**) o regolare i toggle. Premi **`F7`** in qualsiasi momento per aprire la **Cronaca della Pedina** (usa **`↑ / ↓`** per scorrere i capitoli; le promesse a tempo mostrano il badge discreto `[A TEMPO HHh MMm]` con il countdown).
+   Avvia il gioco da zero (Cold Boot). Premi **`Insert`** → **Script Generated UI** → **Romance Affinity v1.0.8** per scegliere la lingua (**Italiano / English**) o regolare i toggle. Premi **`F7`** in qualsiasi momento per aprire la **Cronaca della Pedina** (usa **`↑ / ↓`** per scorrere i capitoli; le promesse a tempo mostrano il badge discreto `[A TEMPO HHh MMm]` con il countdown).
